@@ -4,7 +4,8 @@
 //  - Ao entrar numa terra (ou no servidor), aparece um título na tela.
 //  - Com bússola ou mapa na mão, a barra de ação mostra a terra o tempo todo.
 //  - Barra no topo da tela (estilo bossbar) com o nome da terra, o tempo todo no Overworld (some no Nether/End).
-//  Jogador identificado por p.username (do KubeJS): getStringUUID não é visível no Rhino.
+//  No Rhino do KubeJS, p.level é o mundo (propriedade) e getStringUUID não existe:
+//  usamos p.username, p.level.getDimension() e item.getId(), como os outros scripts.
 
 const AvisoServerTick = Java.loadClass('net.neoforged.neoforge.event.tick.ServerTickEvent$Post')
 const AvisoComponent = Java.loadClass('net.minecraft.network.chat.Component')
@@ -50,8 +51,8 @@ function avisoTerraDe(x, z) {
   return melhor
 }
 function avisoSegura(p) {
-  let a = String(AvisoRegistries.ITEM.getKey(p.getMainHandItem().getItem()))
-  let b = String(AvisoRegistries.ITEM.getKey(p.getOffhandItem().getItem()))
+  let a = String(p.getMainHandItem().getId())
+  let b = String(p.getOffhandItem().getId())
   return AVISO_ITENS[a] || AVISO_ITENS[b]
 }
 
@@ -67,7 +68,7 @@ NativeEvents.onEvent(AvisoServerTick, event => { try {
     let p = jogadores.get(i)
     let id = String(p.username)
     vistos[id] = true
-    if (String(p.level().dimension().location()) != 'minecraft:overworld') {
+    if (String(p.level.getDimension()) != 'minecraft:overworld') {
       avisoUltima[id] = null
       terraDe[id] = null
       continue
