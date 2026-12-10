@@ -41,6 +41,9 @@ ServerEvents.recipes(event => {
   event.shaped('caeldun:glistering_marrow', ['NNN', 'NMN', 'NNN'],
     { N: 'minecraft:gold_nugget', M: 'caeldun:marrow_chunk' })
   event.shaped('caeldun:diamondium_horse_armor', ['I I', 'III', 'I I'], { I: I })
+  // Sela: o vanilla não tem receita. 5 couros, 1 linha e 2 barras de ferro (fivelas).
+  event.shaped('minecraft:saddle', ['LLL', 'LSL', 'F F'],
+    { L: 'minecraft:leather', S: 'minecraft:string', F: 'minecraft:iron_ingot' })
 
   // despensa: água do mar (o balde de água volta vazio), que ferve e vira sal
   event.shapeless('caeldun:salt_water_bucket', ['minecraft:water_bucket', 'minecraft:kelp'])
