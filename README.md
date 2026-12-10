@@ -84,6 +84,9 @@ Depois de mudar uma config: suba o `version.txt` e dê push. O servidor e os jog
 
 ## Pendências conhecidas
 
+- **Streams Reflowing desligado para chunks novos** (só na host, `config/streamsreflowing.properties`: `generateStreams=false`, `generateLakes=false`). O mapa já está pré-gerado, então os rios dele não mudam. Os únicos chunks novos são os do Sable, que guarda navios, contraptions e árvores com física (Tree Physics) a ~20.480.000 blocos. O Streams Reflowing travava a thread principal planejando rios lá (dez/2026: árvore derrubada saiu voando e o servidor parou de responder). Não ligue de volta.
+- `max-tick-time=-1` no `server.properties`: com isso, quando o servidor trava, não sai crash report com o estado das threads. Para investigar um travamento, ponha `60000` temporariamente.
+
 
 - O enxofre e o cinábrio da doc não existem em nenhum mod do pack.
 - O In Control loga `Error writing areas.json` no boot. Não usamos áreas dele, então é inofensivo.
