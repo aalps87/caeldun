@@ -8,7 +8,8 @@
 //  - Outro minério: em CONVERTE% dos chunks vira o minério típico da terra, senão vira pedra
 //    (ou deepslate). A decisão é por chunk e por tipo, para os veios ficarem inteiros.
 //  - Pedras listradas do Create (crimsite, asurine, ochrum, veridium) só ficam na terra delas.
-//  - O trabalho vai numa fila com limite de tempo por tick, para não travar o servidor.
+//  - O trabalho vai numa fila com limite de tempo por tick (4 ms) e pausa quando o servidor
+//    está atrasado, para não piorar o lag.
 
 const OreChunkLoad = Java.loadClass('net.neoforged.neoforge.event.level.ChunkEvent$Load')
 const OreServerTick = Java.loadClass('net.neoforged.neoforge.event.tick.ServerTickEvent$Post')
@@ -75,7 +76,8 @@ const ORE_TIPICO = {
 }
 const ORE_CONVERTE = 0.35
 
-const ORE_ORCAMENTO_MS = 12 // por tick
+const ORE_ORCAMENTO_MS = 4 // por tick (era 12; o spark mostrou o servidor já no limite com 4 jogadores)
+const ORE_LAG_MS = 60       // se o tick anterior passou disso, este tick não troca minério
 const ORE_FILA_MAX = 20000
 
 const oreEstado = { pronto: false, mapa: null, stone: null, deepslate: null, barreira: null,
@@ -219,6 +221,7 @@ function oreAvancar(level, job, limite) {
 
 const MineriosErros = { n: 0 } // erro num handler não pode derrubar o servidor
 const oreAtual = { job: null }
+const oreRitmo = { ultimo: 0 } // hora do tick anterior, para saber se o servidor está atrasado
 
 NativeEvents.onEvent(OreChunkLoad, event => { try {
   let level = event.getLevel()
@@ -233,7 +236,10 @@ NativeEvents.onEvent(OreChunkLoad, event => { try {
 } catch (e) { if (MineriosErros.n++ < 20) console.error('[minerios] erro: ' + e) } })
 
 NativeEvents.onEvent(OreServerTick, event => { try {
+  let antes = oreRitmo.ultimo
+  oreRitmo.ultimo = Date.now()
   if (oreFila.length == 0 && oreAtual.job == null && !oreEstado.sujo) return
+  if (antes > 0 && oreRitmo.ultimo - antes > ORE_LAG_MS) return // servidor atrasado: espera folga
   if (!oreEstado.pronto) orePreparar()
   let level = event.getServer().overworld()
   let inicio = Date.now()

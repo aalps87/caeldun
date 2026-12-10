@@ -85,6 +85,7 @@ Depois de mudar uma config: suba o `version.txt` e dê push. O servidor e os jog
 ## Pendências conhecidas
 
 - **Streams Reflowing desligado para chunks novos** (só na host, `config/streamsreflowing.properties`: `generateStreams=false`, `generateLakes=false`). O mapa já está pré-gerado, então os rios dele não mudam. Os únicos chunks novos são os do Sable, que guarda navios, contraptions e árvores com física (Tree Physics) a ~20.480.000 blocos. O Streams Reflowing travava a thread principal planejando rios lá (dez/2026: árvore derrubada saiu voando e o servidor parou de responder). Não ligue de volta.
+- **Lag (dez/2026, spark):** com 4 jogadores o tick ficava em ~40 ms de mediana e caía para 10 TPS; 44% era atualização de mobs. Na host: `simulation-distance=6` (era 8) e `view-distance=10` (era 12). O script de minérios usa no máximo 4 ms por tick e pausa quando o servidor está atrasado. A inicialização usa `-Xms128M -Xmx15115M` sem flags de GC: para mudar, é preciso pedir à BlazeHosting em *Inicialização → Solicitar alteração*.
 - `max-tick-time=-1` no `server.properties`: com isso, quando o servidor trava, não sai crash report com o estado das threads. Para investigar um travamento, ponha `60000` temporariamente.
 
 
