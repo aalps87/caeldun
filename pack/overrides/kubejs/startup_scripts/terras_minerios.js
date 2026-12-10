@@ -1,0 +1,272 @@
+// Minérios por terra (só no Overworld). Terra = ilha mais próxima do centro do chunk.
+// O mundo foi gerado com os minérios normais. Na primeira vez que cada chunk carrega, este
+// script troca os minérios que não pertencem àquela terra. O chunk processado ganha uma
+// barreira na camada mais baixa (canto 0,0 do chunk, dentro da bedrock) e nunca é refeito.
+//
+//  - Minério da terra: fica.
+//  - Carvão, cobre e ferro fora da terra deles: ficam em ~25% dos chunks (traços).
+//  - Outro minério: em CONVERTE% dos chunks vira o minério típico da terra, senão vira pedra
+//    (ou deepslate). A decisão é por chunk e por tipo, para os veios ficarem inteiros.
+//  - Pedras listradas do Create (crimsite, asurine, ochrum, veridium) só ficam na terra delas.
+//  - O trabalho vai numa fila com limite de tempo por tick, para não travar o servidor.
+
+const OreChunkLoad = Java.loadClass('net.neoforged.neoforge.event.level.ChunkEvent$Load')
+const OreServerTick = Java.loadClass('net.neoforged.neoforge.event.tick.ServerTickEvent$Post')
+const OreRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+const OreRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const OreBlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+const OreIdMap = Java.loadClass('java.util.IdentityHashMap')
+
+const ORE_ILHAS = [
+  [623, -1876, 'spider'], [-4197, 2535, 'outer'], [1598, 3470, 'bread'],
+  [6590, 5354, 'north'], [-4606, 9337, 'rain'],
+]
+function oreTerraDe(x, z) {
+  let melhor = null, dmin = Infinity
+  for (let i = 0; i < ORE_ILHAS.length; i++) {
+    let dx = x - ORE_ILHAS[i][0], dz = z - ORE_ILHAS[i][1]
+    let d = dx * dx + dz * dz
+    if (d < dmin) { dmin = d; melhor = ORE_ILHAS[i][2] }
+  }
+  return melhor
+}
+
+// tipo: [minério normal, minério deepslate]
+const ORE_TIPOS = {
+  coal: ['minecraft:coal_ore', 'minecraft:deepslate_coal_ore'],
+  iron: ['minecraft:iron_ore', 'minecraft:deepslate_iron_ore'],
+  copper: ['minecraft:copper_ore', 'minecraft:deepslate_copper_ore'],
+  gold: ['minecraft:gold_ore', 'minecraft:deepslate_gold_ore'],
+  redstone: ['minecraft:redstone_ore', 'minecraft:deepslate_redstone_ore'],
+  lapis: ['minecraft:lapis_ore', 'minecraft:deepslate_lapis_ore'],
+  diamond: ['minecraft:diamond_ore', 'minecraft:deepslate_diamond_ore'],
+  emerald: ['minecraft:emerald_ore', 'minecraft:deepslate_emerald_ore'],
+  zinc: ['create:zinc_ore', 'create:deepslate_zinc_ore'],
+  quartz: ['minecraft:nether_quartz_ore', 'minecraft:nether_quartz_ore'],
+}
+// blocos crus dos veios grandes: [tipo, bloco que fica no lugar]
+const ORE_CRUS = {
+  'minecraft:raw_iron_block': ['iron', 'minecraft:tuff'],
+  'minecraft:raw_copper_block': ['copper', 'minecraft:granite'],
+}
+// pedra listrada do Create: terras onde fica
+const ORE_LISTRADAS = {
+  'create:crimsite': { rain: true, north: true },
+  'create:asurine': { spider: true },
+  'create:ochrum': { outer: true },
+  'create:veridium': { bread: true },
+}
+
+const ORE_FICA = {
+  rain: { iron: true },
+  north: { coal: true, iron: true, quartz: true },
+  bread: { copper: true, emerald: true },
+  outer: { gold: true, diamond: true, redstone: true },
+  spider: { lapis: true, zinc: true },
+}
+const ORE_TRACOS = { coal: 0.25, copper: 0.25, iron: 0.25 }
+// minério típico quando converte: [lista p/ camada de pedra, lista p/ camada de deepslate]
+const ORE_TIPICO = {
+  rain: [['iron'], ['iron']],
+  north: [['coal'], ['quartz']],
+  bread: [['copper'], ['copper']],
+  outer: [['gold', 'redstone'], ['gold', 'redstone']],
+  spider: [['lapis', 'zinc'], ['lapis', 'zinc']],
+}
+const ORE_CONVERTE = 0.35
+
+const ORE_ORCAMENTO_MS = 12 // por tick
+const ORE_FILA_MAX = 20000
+
+const oreEstado = { pronto: false, mapa: null, stone: null, deepslate: null, barreira: null,
+  tipoEstado: {}, pred: null, feitos: 0, pulados: 0, mudados: 0, ms: 0, ultimoLog: 0, sujo: false }
+const oreInfos = [] // mapa guarda o índice aqui (objetos JS dentro de mapa Java viram outra coisa)
+const oreFila = []
+const oreNaFila = {}
+
+function oreBloco(id) {
+  return OreRegistries.BLOCK.get(OreRL.parse(id))
+}
+
+function orePreparar() {
+  let mapa = new OreIdMap()
+  let poe = (id, info) => {
+    let b = oreBloco(id)
+    if (b == null || String(OreRegistries.BLOCK.getKey(b)) != id) {
+      console.warn('[minerios] bloco não encontrado: ' + id)
+      return
+    }
+    let estados = b.getStateDefinition().getPossibleStates()
+    oreInfos.push(info)
+    let idx = oreInfos.length - 1
+    for (let i = 0; i < estados.size(); i++) mapa.put(estados.get(i), idx)
+  }
+  for (let tipo in ORE_TIPOS) {
+    if (tipo == 'quartz') continue
+    poe(ORE_TIPOS[tipo][0], { tipo: tipo, fundo: false })
+    poe(ORE_TIPOS[tipo][1], { tipo: tipo, fundo: true })
+    oreEstado.tipoEstado[tipo] = [oreBloco(ORE_TIPOS[tipo][0]).defaultBlockState(),
+      oreBloco(ORE_TIPOS[tipo][1]).defaultBlockState()]
+  }
+  oreEstado.tipoEstado.quartz = [oreBloco('minecraft:nether_quartz_ore').defaultBlockState(),
+    oreBloco('minecraft:nether_quartz_ore').defaultBlockState()]
+  for (let id in ORE_CRUS) {
+    poe(id, { tipo: ORE_CRUS[id][0], cru: oreBloco(ORE_CRUS[id][1]).defaultBlockState() })
+  }
+  for (let id in ORE_LISTRADAS) poe(id, { listrada: ORE_LISTRADAS[id] })
+  oreEstado.mapa = mapa
+  oreEstado.stone = oreBloco('minecraft:stone').defaultBlockState()
+  oreEstado.deepslate = oreBloco('minecraft:deepslate').defaultBlockState()
+  oreEstado.barreira = oreBloco('minecraft:barrier').defaultBlockState()
+  oreEstado.pred = s => mapa.containsKey(s)
+  oreEstado.pronto = true
+  console.info('[minerios] pronto: ' + mapa.size() + ' estados de bloco vigiados')
+}
+
+// decide o que fazer com um tipo neste chunk (cache por chunk): null = fica, senão estado novo
+function oreDecidir(info, terra, cache) {
+  if (info.listrada) {
+    return info.listrada[terra] ? null : 'pedra'
+  }
+  let chave = info.tipo + (info.cru ? '|cru' : info.fundo ? '|fundo' : '|raso')
+  if (chave in cache) return cache[chave]
+  let r
+  if (ORE_FICA[terra][info.tipo]) r = null
+  else if (ORE_TRACOS[info.tipo] && Math.random() < ORE_TRACOS[info.tipo]) r = null
+  else if (info.cru) r = info.cru
+  else if (Math.random() < ORE_CONVERTE) {
+    let lista = ORE_TIPICO[terra][info.fundo ? 1 : 0]
+    let alvo = lista[Math.floor(Math.random() * lista.length)]
+    r = oreEstado.tipoEstado[alvo][info.fundo ? 1 : 0]
+  } else r = 'pedra'
+  cache[chave] = r
+  return r
+}
+
+// A seção tem algum minério que precisa trocar neste chunk? (olha só a paleta, sem varrer)
+function oreSecaoPrecisa(sec, job) {
+  if (sec == null || sec.hasOnlyAir()) return false
+  let states = sec.getStates()
+  if (!states.maybeHas(oreEstado.pred)) return false
+  let precisa = false
+  try {
+    states.count((st, n) => {
+      if (precisa) return
+      let idx = oreEstado.mapa.get(st)
+      if (idx != null && oreDecidir(oreInfos[Number(idx)], job.terra, job.cache) != null) precisa = true
+    })
+  } catch (e) {
+    return true // sem a contagem, varre a seção inteira
+  }
+  return precisa
+}
+
+// Começa um chunk. Devolve null se ele já foi feito (tem a barreira).
+function oreIniciar(level, chunk) {
+  let cpos = chunk.getPos()
+  let x0 = cpos.x * 16, z0 = cpos.z * 16
+  let minY = level.getMinBuildHeight()
+  if (chunk.getBlockState(new OreBlockPos(x0, minY, z0)) == oreEstado.barreira) return null
+  return { cx: cpos.x, cz: cpos.z, x0: x0, z0: z0, minY: minY, terra: oreTerraDe(x0 + 8, z0 + 8),
+    cache: {}, si: 0, y: 0, secOk: false, n: 0 }
+}
+
+// Avança o chunk até acabar ou estourar o tempo. 'perdido' = o chunk descarregou no meio.
+// O trabalho vai por camada (16x16 blocos), então nenhum tick passa muito do limite.
+function oreAvancar(level, job, limite) {
+  let fonte = level.getChunkSource()
+  let chunk = fonte.getChunkNow(job.cx, job.cz)
+  if (chunk == null) return 'perdido'
+  let mapa = oreEstado.mapa
+  let secoes = chunk.getSections()
+  while (job.si < secoes.length) {
+    let sec = secoes[job.si]
+    if (!job.secOk) {
+      if (!oreSecaoPrecisa(sec, job)) { job.si++; continue }
+      job.secOk = true
+      job.y = 0
+    }
+    let y = job.y
+    let baseY = job.minY + job.si * 16
+    for (let z = 0; z < 16; z++) {
+      for (let x = 0; x < 16; x++) {
+        let idx = mapa.get(sec.getBlockState(x, y, z))
+        if (idx == null) continue
+        let info = oreInfos[Number(idx)]
+        let novo = oreDecidir(info, job.terra, job.cache)
+        if (novo == null) continue
+        if (typeof novo == 'string') novo = (info.fundo || (info.listrada && baseY + y < 0)) ? oreEstado.deepslate : oreEstado.stone
+        // Grava direto na seção (sem Level.setBlock): o setBlock dispara o Sable (física do
+        // Aeronautics), que lê chunks vizinhos e trava o servidor na borda da área carregada.
+        sec.setBlockState(x, y, z, novo, false)
+        fonte.blockChanged(new OreBlockPos(job.x0 + x, baseY + y, job.z0 + z)) // avisa quem já tem o chunk
+        job.n++
+      }
+    }
+    chunk.setUnsaved(true)
+    job.y++
+    if (job.y >= 16) { job.si++; job.secOk = false }
+    if (Date.now() >= limite) return false
+  }
+  // marca o chunk como feito: barreira no canto 0,0 da camada mais baixa (dentro da bedrock)
+  if (secoes[0] != null) {
+    secoes[0].setBlockState(0, 0, 0, oreEstado.barreira, false)
+    fonte.blockChanged(new OreBlockPos(job.x0, job.minY, job.z0))
+  }
+  chunk.setUnsaved(true)
+  return true
+}
+
+const MineriosErros = { n: 0 } // erro num handler não pode derrubar o servidor
+const oreAtual = { job: null }
+
+NativeEvents.onEvent(OreChunkLoad, event => { try {
+  let level = event.getLevel()
+  if (level.isClientSide()) return
+  if (String(level.getDimension()) != 'minecraft:overworld') return
+  if (oreFila.length >= ORE_FILA_MAX) return
+  let p = event.getChunk().getPos()
+  let k = p.x + ',' + p.z
+  if (oreNaFila[k]) return
+  oreNaFila[k] = true
+  oreFila.push([p.x, p.z])
+} catch (e) { if (MineriosErros.n++ < 20) console.error('[minerios] erro: ' + e) } })
+
+NativeEvents.onEvent(OreServerTick, event => { try {
+  if (oreFila.length == 0 && oreAtual.job == null && !oreEstado.sujo) return
+  if (!oreEstado.pronto) orePreparar()
+  let level = event.getServer().overworld()
+  let inicio = Date.now()
+  let limite = inicio + ORE_ORCAMENTO_MS
+  while (Date.now() < limite) {
+    if (oreAtual.job == null) {
+      if (oreFila.length == 0) break
+      let p = oreFila.shift()
+      delete oreNaFila[p[0] + ',' + p[1]]
+      let chunk = level.getChunkSource().getChunkNow(p[0], p[1])
+      if (chunk == null) continue // descarregou antes; volta para a fila quando carregar de novo
+      oreAtual.job = oreIniciar(level, chunk)
+      if (oreAtual.job == null) { oreEstado.pulados++; continue }
+    }
+    let r
+    try {
+      r = oreAvancar(level, oreAtual.job, limite)
+    } catch (e) {
+      console.error('[minerios] erro no chunk ' + oreAtual.job.cx + ',' + oreAtual.job.cz + ': ' + e)
+      r = 'perdido'
+    }
+    if (r === false) break
+    if (r === true) { oreEstado.feitos++; oreEstado.mudados += oreAtual.job.n }
+    oreEstado.sujo = true
+    oreAtual.job = null
+  }
+  oreEstado.ms += Date.now() - inicio
+  let agora = Date.now()
+  let ocioso = oreFila.length == 0 && oreAtual.job == null
+  if (oreEstado.feitos > 0 && (agora - oreEstado.ultimoLog > 60000 || (ocioso && agora - oreEstado.ultimoLog > 10000))) {
+    oreEstado.ultimoLog = agora
+    oreEstado.sujo = false
+    console.info('[minerios] chunks: ' + oreEstado.feitos + ' (+' + oreEstado.pulados + ' já feitos), blocos trocados: '
+      + oreEstado.mudados + ', ms/chunk: ' + (oreEstado.ms / oreEstado.feitos).toFixed(1) + ', na fila: ' + oreFila.length)
+  }
+} catch (e) { if (MineriosErros.n++ < 20) console.error('[minerios] erro: ' + e) } })

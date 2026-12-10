@@ -1,0 +1,24 @@
+{
+ "_leia": "Pastas de textura (Packed Packs): cada pasta vira UM item travado no menu de texturas. Lista de slugs do Modrinth, do topo (maior prioridade) para a base. Nenhuma vem ativada.",
+ "Caeldun - Excalibur": [
+  "excalibur-create-support",
+  "excalibur-farmers-delight-support",
+  "brewin-and-chewin-excalibur-support",
+  "excalibur-serene-seasons-support",
+  "excalibur-fresh-animations",
+  "fresh-animations",
+  "excal"
+ ],
+ "Caeldun - Ashen": [
+  "farmers-delight-refabricated-ashen-compat",
+  "lets-do-brewery-ashen-compat",
+  "serene-seasons-ashen-compat",
+  "ashen-16x-tough-as-nails-addon",
+  "ashen-corpse-compat",
+  "emi-ashen-compatibility",
+  "ashen-emissive-ores",
+  "ashen-custom-mobs-x-fresh-animations",
+  "fresh-animations",
+  "ashen"
+ ]
+}

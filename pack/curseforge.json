@@ -1,0 +1,24 @@
+{
+ "_leia": "Mods que só existem no CurseForge para NeoForge 1.21.1. id do projeto no CurseForge; 'file' fixa um arquivo (id), sem ele pega o mais novo. Vão no .mrpack como overrides/mods (MineColonies & cia: GPL-3; FTB Quests/Library/Teams: licença própria da FTB, uso em modpack liberado).",
+ "minecolonies": {
+  "project": 245506
+ },
+ "structurize": {
+  "project": 298744
+ },
+ "blockui": {
+  "project": 522992
+ },
+ "domum-ornamentum": {
+  "project": 527361
+ },
+ "ftb-quests": {
+  "project": 289412
+ },
+ "ftb-library": {
+  "project": 404465
+ },
+ "ftb-teams": {
+  "project": 404468
+ }
+}

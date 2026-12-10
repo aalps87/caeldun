@@ -1,0 +1,30 @@
+# A cada push na main: gera o pack no formato packwiz e publica na branch `pack`.
+# Os jogadores apontam o packwiz-installer para
+#   https://raw.githubusercontent.com/<dono>/<repo>/pack/pack.toml
+name: pack
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gera o pack
+        run: |
+          curl -fsSL -o /tmp/packwiz-installer-bootstrap.jar \
+            https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
+          python3 tools/packwiz.py \
+            --url "https://raw.githubusercontent.com/${{ github.repository }}/pack" \
+            --bootstrap /tmp/packwiz-installer-bootstrap.jar
+      - name: Publica na branch pack
+        run: |
+          cd build/packwiz
+          git init -q -b pack
+          git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com \
+            commit -qm "pack $(cat ../../pack/version.txt) (${GITHUB_SHA::7})"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pack

@@ -1,0 +1,54 @@
+# Mods do Caeldun (Modrinth slugs). Dependências obrigatórias entram sozinhas.
+# --- base: Create e física
+create
+create-aeronautics
+sable
+create-big-cannons
+tree-physics
+# --- colônias: MineColonies vem do CurseForge, veja pack/curseforge.json
+# --- terras, guildas, economia
+open-parties-and-claims
+open-parties-and-claims-warfare
+# --- exército: soldados contratáveis (territórios dele desligados; OPAC manda nos claims)
+villager-recruits
+lightmans-currency
+# --- sobrevivência (peso, nutrição, sede, comida, morte, tochas)
+encumbered-player-weight
+diet-appleseed-edition
+tough-as-nails
+spoiled
+corpse
+simple-burnout-torch
+# --- terreno (geração natural: continentes, ilhas, biomas, riachos)
+tectonic
+terralith
+streams-reflowing
+chunky
+# --- mundo, estações, agricultura, fauna
+serene-seasons
+farmers-delight
+naturalist
+in-control
+wescraft-desire-paths
+gold-panning
+# --- cervejaria
+lets-do-brewery-farmcharm-compat
+brewin-and-chewin
+# --- configuração e scripts
+kubejs
+# --- social e mapa
+simple-voice-chat
+bluemap
+discord-integration-di
+# --- interface
+emi
+packed-packs  # pastas de textura (Caeldun - Excalibur / Ashen), veja pack/resourcepacks.json
+jade
+# --- desempenho
+spark
+modernfix
+ferrite-core
+sodium
+# --- visual (cliente)
+entity-model-features
+entitytexturefeatures

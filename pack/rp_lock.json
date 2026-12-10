@@ -1,0 +1,159 @@
+{
+ "Caeldun - Excalibur": [
+  {
+   "slug": "excalibur-create-support",
+   "version": "v2.1",
+   "file": "Excalibur_Create Addon_Forge_v2.1.zip",
+   "url": "https://cdn.modrinth.com/data/Q2PKUcvo/versions/qGcwoPro/Excalibur_Create%20Addon_Forge_v2.1.zip",
+   "sha1": "c99ca41aed6c250ebe81c678a064efeb9949d76c",
+   "sha512": "2bf538ee0aa43ca2a585220c8e654dbf2b4ce30f2b2275e8436274e66494662621944693f2b8a5bcf0cf9448ecc91076f459c7e67349228eac8903623971c379",
+   "size": 2030212
+  },
+  {
+   "slug": "excalibur-farmers-delight-support",
+   "version": "1.1.1",
+   "file": "FarnersDelightExcaliburSupport_1.21.1.zip",
+   "url": "https://cdn.modrinth.com/data/nvZcjWQN/versions/FldWrwyn/FarnersDelightExcaliburSupport_1.21.1.zip",
+   "sha1": "534237e086d7c7dc88b4d27bf0a9cbf7524b8dc8",
+   "sha512": "b44dfce35499cbbbfa61b6a2904d21ceaade17b4ba998b79f180369e58da8ae35439cc6ba3012c50aca90593f1f34300af5b73d7c0a9950b9d5971ad01c8386d",
+   "size": 1166849
+  },
+  {
+   "slug": "brewin-and-chewin-excalibur-support",
+   "version": "1.1",
+   "file": "BrewinAndChewin-Excalibur_Support_1.21_v1.1.zip",
+   "url": "https://cdn.modrinth.com/data/J4JZ8Vsr/versions/r4CA6YOh/BrewinAndChewin-Excalibur_Support_1.21_v1.1.zip",
+   "sha1": "56b816d4ba2447be9720ab4a3c252619bd46036d",
+   "sha512": "0f044b338c5f3a6df087785c8ef86073e19523513af61d2742ea0efda0c108431acdd9060e7fbbb0d2ef6ee6606b960940ff864b1f2faffb24363d2177ca85dd",
+   "size": 165957
+  },
+  {
+   "slug": "excalibur-serene-seasons-support",
+   "version": "1.0",
+   "file": "Excalibur Serene Seasons.zip",
+   "url": "https://cdn.modrinth.com/data/6MVgyKAh/versions/W70lRYhe/Excalibur%20Serene%20Seasons.zip",
+   "sha1": "48e261fb6edd791256019d70c3fb59abbd108781",
+   "sha512": "84458fc70dbd761ece2940e6ef1bb881d61aa20da66667fd5121686960d9fd84eb3401125a9ce7ff725581acea6fd01604b57509053de3e82e551e466a29aba2",
+   "size": 27455
+  },
+  {
+   "slug": "excalibur-fresh-animations",
+   "version": "1.10.4_3",
+   "file": "EFA_1.10.4 Hotfix 3.zip",
+   "url": "https://cdn.modrinth.com/data/yiTthr0O/versions/FzKDA24C/EFA_1.10.4%20Hotfix%203.zip",
+   "sha1": "fea61bf23409605025b77bed01d14dc441f12ab2",
+   "sha512": "820a2c37329ee78ece58ba2f334723271150d34b40e4a1db96f2c0af94f2d4fe7a74ae31abb7cfc7782f82ae4f6fc869d1788ac0e4d13440215f1b6db38a3d05",
+   "size": 1805045
+  },
+  {
+   "slug": "fresh-animations",
+   "version": "1.11.2",
+   "file": "FreshAnimations_v1.11.2_1.20+.zip",
+   "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+   "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
+   "sha512": "e64c2fc73d2c61f6814d1223ac2a2bb1dda7ed55edb75efef23449475140a42ef2a490c4789f42e022eca96ffa6b50b63de70a2858fc7b257421b36aab5c10b3",
+   "size": 742790
+  },
+  {
+   "slug": "excal",
+   "version": "26.3_01",
+   "file": "Excalibur_V26.3_01.zip",
+   "url": "https://cdn.modrinth.com/data/hJAzl1Bs/versions/lk2oxwrP/Excalibur_V26.3_01.zip",
+   "sha1": "97348d602be6def05fdfa9eee339ac64be5badd6",
+   "sha512": "d69b094493c9a55f607c64293a8acccc3365bf5519601d37300359ac3053a39e5aad62bf33bff5412644703fa2b71e8aa667dee7793871eeeb3258ea171c062d",
+   "size": 20792055
+  }
+ ],
+ "Caeldun - Ashen": [
+  {
+   "slug": "farmers-delight-refabricated-ashen-compat",
+   "version": "2.0.3",
+   "file": "Farmer's Delight Refabricated Ashen Compat.zip",
+   "url": "https://cdn.modrinth.com/data/dd3llRe9/versions/6AYL7JGD/Farmer%27s%20Delight%20Refabricated%20Ashen%20Compat.zip",
+   "sha1": "89a34beafba7bdd5006fa5cab92ed6b78e990e72",
+   "sha512": "7e57f622ae60fadf4444f2b370bf8a79e9399b87061e5f0053b211d74776178da5b4779044baba930a21657dd6db7876607f955169a2c902cf89e3c1a54a2129",
+   "size": 280917
+  },
+  {
+   "slug": "lets-do-brewery-ashen-compat",
+   "version": "1.0.1",
+   "file": "Let's Do Brewery Ashen Compat.zip",
+   "url": "https://cdn.modrinth.com/data/6ksoEv0C/versions/8T4ckdHp/Let%27s%20Do%20Brewery%20Ashen%20Compat.zip",
+   "sha1": "9bbd921702e5fe25d7b400f5a56d1d4da1e485a4",
+   "sha512": "c53ad09cfa8097207c646b5825749b0b7aa74da47229dfad8358ad05087d7d606106f68eba8a63b96c9d46537c0ad921500894351a3174597b25c94b3cfb5d48",
+   "size": 178489
+  },
+  {
+   "slug": "serene-seasons-ashen-compat",
+   "version": "1.0.0",
+   "file": "Serene Seasons Ashen Compat.zip",
+   "url": "https://cdn.modrinth.com/data/iaqwO9xy/versions/iNfmSJkO/Serene%20Seasons%20Ashen%20Compat.zip",
+   "sha1": "5e6acf547c2e0e7b3cd64eefe70684699be75421",
+   "sha512": "76118454bb2294207fb9bb9d11418e9c9c0d555e4ed662d4827d0884f9c5b9a1e022278fb4f5502dbf93cc4610481ea8d72f4001e1fe812e6c1c2fe05d9596ef",
+   "size": 24094
+  },
+  {
+   "slug": "ashen-16x-tough-as-nails-addon",
+   "version": "1.4.2",
+   "file": "Ashen 16x + Tough As Nails.zip",
+   "url": "https://cdn.modrinth.com/data/gw3imKg1/versions/5vG4Olus/Ashen%2016x%20%2B%20Tough%20As%20Nails.zip",
+   "sha1": "700ffa89c6975c6d8323b45b043d7ba30c79363a",
+   "sha512": "4df4df13e2626a9b01e76cd4e6fcc10a6a4b18b381c3a1ac5e6e913acc9d7dc1720ea4585fa54c5e9613124b54d20666ff6f85c68475602a755aad63b5f1c357",
+   "size": 339114
+  },
+  {
+   "slug": "ashen-corpse-compat",
+   "version": "1.0",
+   "file": "Ashen - Corpse Compat.zip",
+   "url": "https://cdn.modrinth.com/data/cWCofxRA/versions/X0C6ShyT/Ashen%20-%20Corpse%20Compat.zip",
+   "sha1": "ea986f9b44691271a54d3d9b0dd849923a0ba7d2",
+   "sha512": "5bd77c1f805f419914be2c5bf47bd66ebd6866978f2d561273613de439b135f48dfad6a783cfea8f523038cb73eb6cfdc53c74b5cf26a4dcbaf53875786bb623",
+   "size": 13919
+  },
+  {
+   "slug": "emi-ashen-compatibility",
+   "version": "1.0",
+   "file": "EMI_Addon.zip",
+   "url": "https://cdn.modrinth.com/data/8DXgxYaX/versions/wm2rjPNb/EMI_Addon.zip",
+   "sha1": "534fb82906e65c4dea8089ecb1295ab0009c531f",
+   "sha512": "ff47cf92dfe6499091f104c364a7c61325da64ebf87d51da77f27897249c8f2b633838047c7e4ad3861fd48fe31d62cd9111e22da3597fd095ec527cae85df9c",
+   "size": 78042
+  },
+  {
+   "slug": "ashen-emissive-ores",
+   "version": "1.0",
+   "file": "Ashen_Emissive_Ores.zip",
+   "url": "https://cdn.modrinth.com/data/UfUPgvmI/versions/hr44Uvck/Ashen_Emissive_Ores.zip",
+   "sha1": "d2475cb1f3bf3f7e7abd1661a778deb528a24f38",
+   "sha512": "6f7a69f992c1fb02641fc0beada4fbbcf37d5b9af2428c275aedd9ec9eab20b1a738085e5557832596c5430f336c9de9b6aafa62c0860000a46882243cbe2a9e",
+   "size": 32967
+  },
+  {
+   "slug": "ashen-custom-mobs-x-fresh-animations",
+   "version": "1.3",
+   "file": "Ashen_Custom_Mobs_x_Fresh_Animations.zip",
+   "url": "https://cdn.modrinth.com/data/rpaqVyiI/versions/iuyrtcku/Ashen_Custom_Mobs_x_Fresh_Animations.zip",
+   "sha1": "e0f50e82f534e269540876cd6201c6d0062bc5c6",
+   "sha512": "2f5fe222f6088602932068d13aa8d54392687a27e6cfda7ca3e9781a1866d767e82b64936aa731a6e99e72e2be67c0342970ac995eba000bfcf3af7fc6a72f4c",
+   "size": 84041
+  },
+  {
+   "slug": "fresh-animations",
+   "version": "1.11.2",
+   "file": "FreshAnimations_v1.11.2_1.20+.zip",
+   "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+   "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
+   "sha512": "e64c2fc73d2c61f6814d1223ac2a2bb1dda7ed55edb75efef23449475140a42ef2a490c4789f42e022eca96ffa6b50b63de70a2858fc7b257421b36aab5c10b3",
+   "size": 742790
+  },
+  {
+   "slug": "ashen",
+   "version": "1.18",
+   "file": "Ashen_16x.zip",
+   "url": "https://cdn.modrinth.com/data/LSmohupN/versions/vnhD7NTy/Ashen_16x.zip",
+   "sha1": "3e5445059463a2ede01ee74fdbc3462c8704aa11",
+   "sha512": "83f70d765328f4bae7f7eb66136a93e9755864a5289e575aebba6afbd11398dc5507c68478118ca96d8a7ba701c223a7298573168e5017373d67404e71751074",
+   "size": 12679007
+  }
+ ]
+}

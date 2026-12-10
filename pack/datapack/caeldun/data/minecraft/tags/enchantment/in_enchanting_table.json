@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [],
+  "remove": [
+    "minecraft:mending",
+    "minecraft:looting",
+    {
+      "id": "lightmanscurrency:money_mending",
+      "required": false
+    }
+  ]
+}

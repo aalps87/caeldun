@@ -1,0 +1,20 @@
+{
+  "minecraft:windswept_hills": "caeldun:fearnmuir",
+  "minecraft:windswept_gravelly_hills": "caeldun:dunbarra",
+  "minecraft:badlands": "caeldun:burning_isle",
+  "minecraft:taiga": "caeldun:ardveil",
+  "minecraft:old_growth_spruce_taiga": "caeldun:dunross",
+  "minecraft:jagged_peaks": "caeldun:sgorrachan",
+  "minecraft:snowy_taiga": "caeldun:ardcarran",
+  "minecraft:dark_forest": "caeldun:ruannis",
+  "minecraft:old_growth_birch_forest": "caeldun:maigor",
+  "minecraft:birch_forest": "caeldun:cannoch",
+  "minecraft:savanna": "caeldun:colvane",
+  "minecraft:plains": "caeldun:tirwenn",
+  "minecraft:forest": "caeldun:morvethan",
+  "minecraft:windswept_forest": "caeldun:ionfarr",
+  "minecraft:flower_forest": "caeldun:ardnamor",
+  "minecraft:ocean": "caeldun:mar_raso",
+  "minecraft:deep_ocean": "caeldun:abismo",
+  "minecraft:river": "caeldun:rio"
+}
