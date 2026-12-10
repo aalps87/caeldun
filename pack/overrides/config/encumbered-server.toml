@@ -2,11 +2,11 @@
 	# Threshold 1 (Encumbered)
 	# Debuffs: cannot sprint
 	# Default: 50.0
-	threshold1 = 50.0
+	threshold1 = 150.0
 	# Threshold 2 (Overencumbered)
 	# Debuffs: cannot sprint, jump, or swim and movement speed is decreased
 	# Default: 100.0
-	threshold2 = 100.0
+	threshold2 = 300.0
 
 [debufs]
 	# Disable Sinking Debuf When Overencumbered
