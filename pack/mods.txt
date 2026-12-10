@@ -5,6 +5,7 @@ create-aeronautics
 sable
 create-big-cannons
 tree-physics
+# create: high seas (flutuação e alagamento de navios do Aeronautics) vem do CurseForge, veja pack/curseforge.json
 # --- colônias: MineColonies vem do CurseForge, veja pack/curseforge.json
 # --- terras, guildas, economia
 open-parties-and-claims

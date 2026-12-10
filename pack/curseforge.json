@@ -1,5 +1,5 @@
 {
- "_leia": "Mods que só existem no CurseForge para NeoForge 1.21.1. id do projeto no CurseForge; 'file' fixa um arquivo (id), sem ele pega o mais novo. Vão no .mrpack como overrides/mods (MineColonies & cia: GPL-3; FTB Quests/Library/Teams: licença própria da FTB, uso em modpack liberado).",
+ "_leia": "Mods que só existem no CurseForge para NeoForge 1.21.1. id do projeto no CurseForge; 'file' fixa um arquivo (id), sem ele pega o mais novo. Vão no .mrpack como overrides/mods (MineColonies & cia: GPL-3; FTB Quests/Library/Teams: licença própria da FTB, uso em modpack liberado; Create: High Seas: All Rights Reserved, link direto do CurseForge).",
  "minecolonies": {
   "project": 245506
  },
@@ -20,5 +20,9 @@
  },
  "ftb-teams": {
   "project": 404468
+ },
+ "create-high-seas": {
+  "project": 1539377,
+  "file": 8741659
  }
 }

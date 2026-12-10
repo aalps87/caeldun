@@ -7,7 +7,7 @@ Modpack NeoForge 1.21.1 (Modrinth), servidor e regras do mundo. O mapa é feito 
 | Caminho | O que é |
 |---|---|
 | `pack/mods.txt` | Lista de mods (slugs do Modrinth). `pack/lock.json` = versões travadas |
-| `pack/curseforge.json` | Mods que só existem no CurseForge (MineColonies e dependências). `pack/cf_lock.json` = versões travadas. Vão no `.mrpack` dentro de `overrides/mods` |
+| `pack/curseforge.json` | Mods que só existem no CurseForge (MineColonies e dependências, Create: High Seas). `pack/cf_lock.json` = versões travadas. Vão no `.mrpack` dentro de `overrides/mods` |
 | `pack/overrides/` | Vai para o cliente e o servidor: configs dos mods e scripts KubeJS |
 | `pack/datapack/caeldun/` | Gerado: 18 biomas, minérios por terra, tags, regras. **Não edite à mão** |
 | `tools/gen_worldgen.py` | Gera biomas e minérios do datapack |
