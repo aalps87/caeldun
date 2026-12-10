@@ -3,6 +3,7 @@
 // Terralith, que não tem nada a ver com a terra.
 //  - Ao entrar numa terra (ou no servidor), aparece um título na tela.
 //  - Com bússola ou mapa na mão, a barra de ação mostra a terra o tempo todo.
+//  - Barra no topo da tela (estilo bossbar) com o nome da terra, sempre visível no Overworld.
 
 const AvisoServerTick = Java.loadClass('net.neoforged.neoforge.event.tick.ServerTickEvent$Post')
 const AvisoComponent = Java.loadClass('net.minecraft.network.chat.Component')
@@ -10,6 +11,10 @@ const AvisoTitulo = Java.loadClass('net.minecraft.network.protocol.game.Clientbo
 const AvisoSubtitulo = Java.loadClass('net.minecraft.network.protocol.game.ClientboundSetSubtitleTextPacket')
 const AvisoTempos = Java.loadClass('net.minecraft.network.protocol.game.ClientboundSetTitlesAnimationPacket')
 const AvisoRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+const AvisoBarra = Java.loadClass('net.minecraft.server.level.ServerBossEvent')
+const AvisoCor = Java.loadClass('net.minecraft.world.BossEvent$BossBarColor')
+const AvisoEstilo = Java.loadClass('net.minecraft.world.BossEvent$BossBarOverlay')
+const AvisoLista = Java.loadClass('java.util.ArrayList')
 
 const AVISO_ILHAS = [
   [623, -1876, 'spider'], [-4197, 2535, 'outer'], [1598, 3470, 'bread'],
@@ -22,6 +27,13 @@ const AVISO_NOMES = {
   north: ['§b', 'Northlands', 'carvão e quartzo'],
   rain: ['§a', 'Rainlands', 'ferro'],
 }
+const AVISO_CORES = { spider: 'PURPLE', outer: 'WHITE', bread: 'YELLOW', north: 'BLUE', rain: 'GREEN' }
+const avisoBarras = {}  // terra -> ServerBossEvent (uma por terra; cada jogador vê só a da terra onde está)
+Object.keys(AVISO_NOMES).forEach(t => {
+  let b = new AvisoBarra(AvisoComponent.literal(AVISO_NOMES[t][0] + AVISO_NOMES[t][1]), AvisoCor.valueOf(AVISO_CORES[t]), AvisoEstilo.PROGRESS)
+  b.setProgress(1.0)
+  avisoBarras[t] = b
+})
 const AVISO_ITENS = {
   'minecraft:compass': true, 'minecraft:recovery_compass': true,
   'minecraft:filled_map': true, 'minecraft:map': true,
@@ -49,16 +61,19 @@ NativeEvents.onEvent(AvisoServerTick, event => { try {
   if (++Aviso.tick % 20 != 0) return
   let jogadores = event.getServer().getPlayerList().getPlayers()
   let vistos = {}
+  let terraDe = {}  // uuid -> terra (null fora do Overworld)
   for (let i = 0; i < jogadores.size(); i++) {
     let p = jogadores.get(i)
     let id = String(p.getStringUUID())
     vistos[id] = true
     if (String(p.level().dimension().location()) != 'minecraft:overworld') {
       avisoUltima[id] = null
+      terraDe[id] = null
       continue
     }
     let terra = avisoTerraDe(p.getX(), p.getZ())
     let n = AVISO_NOMES[terra]
+    terraDe[id] = terra
     if (avisoUltima[id] != terra) {
       avisoUltima[id] = terra
       let con = p.connection
@@ -72,4 +87,17 @@ NativeEvents.onEvent(AvisoServerTick, event => { try {
     }
   }
   Object.keys(avisoUltima).forEach(k => { if (!vistos[k]) delete avisoUltima[k] })
+  // barras: cada jogador só na barra da terra dele; quem saiu do servidor ou do Overworld sai das barras
+  Object.keys(avisoBarras).forEach(t => {
+    let b = avisoBarras[t]
+    let nela = new AvisoLista(b.getPlayers())
+    for (let i = 0; i < nela.size(); i++) {
+      let q = nela.get(i)
+      if (terraDe[String(q.getStringUUID())] !== t || !jogadores.contains(q)) b.removePlayer(q)
+    }
+    for (let i = 0; i < jogadores.size(); i++) {
+      let q = jogadores.get(i)
+      if (terraDe[String(q.getStringUUID())] === t && !b.getPlayers().contains(q)) b.addPlayer(q)
+    }
+  })
 } catch (e) { if (Aviso.erros++ < 20) console.error('[aviso] erro: ' + e) } })
