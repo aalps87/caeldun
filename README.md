@@ -46,6 +46,7 @@ URL do pack: `https://raw.githubusercontent.com/<dono>/<repo>/pack/pack.toml`
 | Launcher | Como configurar (uma vez só) |
 |---|---|
 | **Prism** (recomendado) | Baixe o `Caeldun-Prism.zip` da branch `pack` e arraste para a janela do Prism. A instância já traz o comando que atualiza tudo sempre que você clica em Jogar |
+| **TLauncher** | Baixe o `Caeldun-TLauncher.bat` da branch `pack` e rode antes de jogar (pode ficar na área de trabalho). Na primeira vez ele baixa o Java 21, instala o NeoForge e guarda mods de outros modpacks em `mods-antigos`. No TLauncher: entre com a conta Microsoft, escolha `neoforge-21.1.268` e ponha 6 GB de RAM nas configurações |
 | **CurseForge** | Crie um perfil NeoForge 1.21.1 (21.1.268). Em *Open Folder*, coloque o `atualizar.bat` da branch `pack` e rode antes de jogar. Precisa do Java 21 instalado |
 | **Outros** | Mesma ideia: `atualizar.bat` (Windows) ou `atualizar.sh` (Linux/Mac) na pasta do jogo da instância |
 
