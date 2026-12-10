@@ -28,8 +28,8 @@ MARCA = "/.caeldun-deploy"
 DATAPACK_DST = "world/datapacks/caeldun"
 
 
-def api(method, path, body=None, raw=None, ok404=False):
-    url = f"{URL}/api/client/servers/{SERVER}{path}"
+def api(method, path, body=None, raw=None, ok404=False, raiz=False):
+    url = f"{URL}/api/client{path}" if raiz else f"{URL}/api/client/servers/{SERVER}{path}"
     data, ctype = None, "application/json"
     if body is not None:
         data = json.dumps(body).encode()
@@ -52,8 +52,8 @@ def api(method, path, body=None, raw=None, ok404=False):
         return out
 
 
-def listar(pasta):
-    r = api("GET", "/files/list?" + urllib.parse.urlencode({"directory": pasta}), ok404=True)
+def listar(pasta, ok404=False):
+    r = api("GET", "/files/list?" + urllib.parse.urlencode({"directory": pasta}), ok404=ok404)
     return [] if r is None else [f["attributes"] for f in r["data"]]
 
 
@@ -123,6 +123,15 @@ if not KEY:
         sys.exit(0)
     raise SystemExit("falta PTERO_KEY")
 
+# --- confere o acesso antes de tudo
+if api("GET", "/resources", ok404=True) is None:
+    vistos = api("GET", "", raiz=True).get("data", [])
+    print(f"servidor '{SERVER}' não encontrado para esta chave. Servidores que ela enxerga:")
+    for v in vistos:
+        a = v["attributes"]
+        print(f"  identifier={a['identifier']} uuid={a['uuid']} nome={a['name']!r}")
+    raise SystemExit("ajuste PTERO_SERVER (variável do repositório) ou gere a chave na conta dona do servidor")
+
 # --- o que a host tem
 na_host = {f["name"] for f in listar("/mods") if f["is_file"] and f["name"].endswith(".jar")}
 sair = sorted(na_host - set(mods))
@@ -158,7 +167,7 @@ for f, dados in novos.items():
     enviar("/mods", f, dados)
 if mudou_cfg:
     pai, nome = DATAPACK_DST.rsplit("/", 1)
-    if any(f["name"] == nome for f in listar("/" + pai)):
+    if any(f["name"] == nome for f in listar("/" + pai, ok404=True)):
         api("POST", "/files/delete", {"root": "/" + pai, "files": [nome]})
     nome_zip = f"caeldun-deploy-{versao}.zip"
     enviar("/", nome_zip, buf.getvalue())

@@ -24,7 +24,7 @@ jobs:
         env:
           PTERO_KEY: ${{ secrets.PTERO_KEY }}
           PTERO_URL: https://painel.blazebr.com
-          PTERO_SERVER: 147e8315
+          PTERO_SERVER: ${{ vars.PTERO_SERVER || '147e8315' }}
         run: |
           if [ -z "$PTERO_KEY" ]; then echo "::warning::secret PTERO_KEY não configurado; deploy pulado"; exit 0; fi
           flags=""
