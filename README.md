@@ -11,6 +11,7 @@ Modpack NeoForge 1.21.1 (Modrinth), servidor e regras do mundo. O mapa é feito 
 | `pack/overrides/` | Vai para o cliente e o servidor: configs dos mods e scripts KubeJS |
 | `pack/datapack/caeldun/` | Gerado: 18 biomas, minérios por terra, tags, regras. **Não edite à mão** |
 | `tools/gen_worldgen.py` | Gera biomas e minérios do datapack |
+| `tools/gen_loot.py` | Gera tabelas e modificadores de loot (pesca, bichos, grama, folhas, cipó, ametista, diamante) que dão os itens do Caeldun. Escreve em `kubejs/data/`, não no datapack |
 | `tools/gen_rules.py` | Gera regras: sem mending e looting, sem olho do ender, nerf de duplicação do Create |
 | `tools/build.py` | Resolve mods, baixa, monta o `.mrpack` e o servidor |
 | `tools/texturas.py` | Gera as texturas dos itens do Settlers sem equivalente nos mods (recolor das vanilla) em `kubejs/assets/caeldun`. Itens em `kubejs/startup_scripts/itens_settlers.js`, receitas em `server_scripts/receitas_settlers.js` |
@@ -23,6 +24,7 @@ Modpack NeoForge 1.21.1 (Modrinth), servidor e regras do mundo. O mapa é feito 
 
 ```bash
 python3 tools/gen_worldgen.py <pasta data do jar vanilla>   # datapack: biomas e minérios
+python3 tools/gen_loot.py                                    # loot dos itens do Caeldun
 python3 tools/gen_rules.py <jar do create>                  # datapack: regras
 python3 tools/build.py --download --mrpack --deploy
 ```
@@ -67,7 +69,8 @@ Configuração (uma vez): no painel, em *Configurações da conta → Credenciai
 
 | Regra | Onde |
 |---|---|
-| Minérios por terra; zinco só em Spiderholme; quartzo só nas Northlands | datapack, `gen_worldgen.py` |
+| Minérios por terra (no mundo seed 17: o jogo gera os minérios normais e o script troca por terra na primeira carga do chunk). Os modificadores de bioma que tiram minérios ficam em `docs/so_mapa_worldpainter/` e **não** podem ir para o mundo seed 17 | `kubejs/startup_scripts/terras_minerios.js` |
+| Nome da terra na tela ao entrar nela; com bússola ou mapa na mão, aparece na barra de ação | `kubejs/startup_scripts/terras_aviso.js` |
 | Blazes só na Burning Isle; ovelhas só em Fearnmuir e Dunbarra | spawns dos biomas, `gen_worldgen.py` |
 | Plantação por terra: trigo no Breadbasket (Rainlands 1%), abóbora em Spiderholme, batata e beterraba em tudo (Outer 20%), céu aberto, 70% por passo | `kubejs/startup_scripts/plantacoes.js` |
 | Voo (balões, queimador, levitita) travado até a data combinada | `kubejs/config/caeldun.json`: `voo_liberado: true` e depois `/reload` |

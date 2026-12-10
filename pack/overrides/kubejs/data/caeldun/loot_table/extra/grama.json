@@ -1,0 +1,79 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:mugwort",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:marrow_chunk",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:braeleaf",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:raw_snail_meat",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:lesser_celandine",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:thrift",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:foxglove",
+          "weight": 10,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#minecraft:is_forest"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:wood_anemone",
+          "weight": 10,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#minecraft:is_forest"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:bluebell",
+          "weight": 10,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#minecraft:is_forest"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -4,3 +4,6 @@ __pycache__/
 .env
 *-auth-state.json
 .rcon-env
+
+# script local de envio ao host (o oficial é tools/deploy_host.py)
+tools/envia_host_local.py

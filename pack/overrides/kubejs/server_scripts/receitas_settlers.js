@@ -40,4 +40,32 @@ ServerEvents.recipes(event => {
   event.shapeless('caeldun:marrow_seeds', ['caeldun:marrow_chunk'])
   event.shaped('caeldun:glistering_marrow', ['NNN', 'NMN', 'NNN'],
     { N: 'minecraft:gold_nugget', M: 'caeldun:marrow_chunk' })
+  event.shaped('caeldun:diamondium_horse_armor', ['I I', 'III', 'I I'], { I: I })
+
+  // despensa: água do mar (o balde de água volta vazio), que ferve e vira sal
+  event.shapeless('caeldun:salt_water_bucket', ['minecraft:water_bucket', 'minecraft:kelp'])
+  event.smelting('3x caeldun:salt', 'caeldun:salt_water_bucket').xp(0.1)
+  event.campfireCooking('3x caeldun:salt', 'caeldun:salt_water_bucket')
+  event.shapeless('caeldun:curdled_milk', ['minecraft:milk_bucket', 'caeldun:salt'])
+
+  // cervejaria: mosto (garrafa + grãos) e vinho (garrafa + uvas)
+  let B = 'minecraft:glass_bottle'
+  let mostos = {
+    grain: ['minecraft:wheat', 'minecraft:wheat', 'minecraft:wheat'],
+    white: ['farmersdelight:rice', 'farmersdelight:rice', 'farmersdelight:rice'],
+    golden: ['farm_and_charm:barley', 'farm_and_charm:barley', 'farm_and_charm:barley'],
+    red: ['minecraft:sweet_berries', 'minecraft:sweet_berries', 'minecraft:sweet_berries'],
+    brown: ['farm_and_charm:oat', 'farm_and_charm:oat', 'farm_and_charm:oat'],
+    dark: ['minecraft:wheat', 'minecraft:wheat', 'minecraft:cocoa_beans'],
+  }
+  Object.keys(mostos).forEach(c =>
+    event.shapeless(`caeldun:${c}_slurry`, [B].concat(mostos[c])))
+  event.shapeless('caeldun:light_wine', [B, '3x caeldun:white_grapes'])
+  event.shapeless('caeldun:wine', [B, '3x caeldun:red_grapes'])
+  event.shapeless('caeldun:wine', [B, '3x caeldun:grapes']).id('caeldun:wine_from_grapes')
+  event.shapeless('caeldun:molotov_cocktail', ['caeldun:light_wine', 'minecraft:string', 'caeldun:blubber'])
+
+  // construção
+  event.shapeless('2x caeldun:bog_sand', ['minecraft:sand', 'minecraft:mud'])
+  event.shapeless('3x caeldun:cob', ['minecraft:mud', 'minecraft:mud', 'farmersdelight:straw'])
 })

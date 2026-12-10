@@ -218,10 +218,11 @@ TAGS = {
 
 # ---------------------------------------------------------------- overrides de outros mods
 
-OVERRIDES = {
-    # Create: zinco sai do mundo todo; volta só em Spiderholme (spider_zinc)
-    "create/neoforge/biome_modifier/zinc_ore.json": {"type": "neoforge:none"},
-}
+# O mundo do servidor é o da seed 17 (Terralith), não o mapa do WorldPainter: ele gera os
+# minérios normais e o kubejs/startup_scripts/terras_minerios.js troca por terra. Os biome
+# modifiers que tiram minérios (zinco do Create, minérios vanilla, pedras listradas) deixariam
+# os chunks novos sem minério nenhum. Eles ficam em docs/so_mapa_worldpainter/, só para o mapa.
+OVERRIDES = {}
 
 
 def write(rel, obj):

@@ -3,11 +3,11 @@
 	#Determines the spoilrate in specific containers [Syntax: tileentity:spoil_rate]
 	#Examples: "minecraft:shulker_box,0" would make shulker boxes not spoil food
 	#"cookingforblockheads:fridge,0.2" would make a cooking for blockheads fridge spoil at 20% of the usual spoilrate
-	containerModifier = ["minecraft:shulker_box,0"]
+	containerModifier = ["minecraft:barrel,0.25", "farmersdelight:cabinet,0.5"]
 	#Determines the spoilrate in specific item containers [Syntax: modid:item_id]
 	#Examples: "minecraft:shulker_box,0" would make shulker boxes not spoil food
 	#
-	itemContainerModifier = ["minecraft:shulker_box,0"]
+	itemContainerModifier = []
 	#Defines the default total amount of spoiling updates for each food item 
 	#(For example, a defaultSpoilTime of 40 means any default food item will have 40 total updates before it spoils. 
 	#This can be altered when custom food spoiling is set using a datapack) [default: 30]

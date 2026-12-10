@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:red_willow_cutting",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:raw_mackerel",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:raw_wrasse",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:raw_gurnard",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:raw_dogfish",
+          "weight": 10
+        }
+      ]
+    }
+  ]
+}
