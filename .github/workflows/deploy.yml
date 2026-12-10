@@ -29,4 +29,4 @@ jobs:
           if [ -z "$PTERO_KEY" ]; then echo "::warning::secret PTERO_KEY não configurado; deploy pulado"; exit 0; fi
           flags=""
           if [ "${{ inputs.reiniciar }}" = "false" ]; then flags="--sem-reiniciar"; fi
-          python3 tools/deploy_host.py $flags
+          python3 -u tools/deploy_host.py $flags

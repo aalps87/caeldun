@@ -72,14 +72,22 @@ def estado():
     return api("GET", "/resources")["attributes"]["current_state"]
 
 
-def esperar(alvo, limite=600):
+def desligar(limite=180):
+    """Espera o servidor fechar. Servidor com mods às vezes salva tudo e trava ao sair:
+    passado o limite, força o encerramento (o mundo já foi salvo no 'stop')."""
     t = time.time()
     while time.time() - t < limite:
-        s = estado()
-        if s == alvo:
+        if estado() == "offline":
             return
         time.sleep(5)
-    raise SystemExit(f"o servidor não chegou em '{alvo}' em {limite}s (está '{s}')")
+    print(f"o servidor não fechou em {limite}s depois do stop: forçando (kill)")
+    api("POST", "/power", {"signal": "kill"})
+    t = time.time()
+    while time.time() - t < 60:
+        if estado() == "offline":
+            return
+        time.sleep(3)
+    raise SystemExit("o servidor não desligou nem com kill")
 
 
 def baixar(m):
@@ -152,13 +160,16 @@ if DRY:
 # baixa antes de derrubar o servidor, para a parada ser curta
 novos = {f: baixar(mods[f]) for f in entrar}
 
-ligado = estado() in ("running", "starting")
+agora = estado()
+ligado = agora in ("running", "starting", "stopping")
+print("estado do servidor:", agora)
 if ligado and RESTART:
-    if AVISO > 0:
+    if agora == "running" and AVISO > 0:
         api("POST", "/command", {"command": f"say Atualização do pack {versao}: o servidor reinicia em {AVISO} segundos."})
         time.sleep(AVISO)
-    api("POST", "/power", {"signal": "stop"})
-    esperar("offline")
+    if agora != "stopping":
+        api("POST", "/power", {"signal": "stop"})
+    desligar()
 
 if sair:
     api("POST", "/files/delete", {"root": "/mods", "files": sair})
