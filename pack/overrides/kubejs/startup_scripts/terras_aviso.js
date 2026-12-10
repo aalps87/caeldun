@@ -3,7 +3,8 @@
 // Terralith, que não tem nada a ver com a terra.
 //  - Ao entrar numa terra (ou no servidor), aparece um título na tela.
 //  - Com bússola ou mapa na mão, a barra de ação mostra a terra o tempo todo.
-//  - Barra no topo da tela (estilo bossbar) com o nome da terra, sempre visível no Overworld.
+//  - Barra no topo da tela (estilo bossbar) com o nome da terra, o tempo todo no Overworld (some no Nether/End).
+//  Jogador identificado por p.username (do KubeJS): getStringUUID não é visível no Rhino.
 
 const AvisoServerTick = Java.loadClass('net.neoforged.neoforge.event.tick.ServerTickEvent$Post')
 const AvisoComponent = Java.loadClass('net.minecraft.network.chat.Component')
@@ -54,17 +55,17 @@ function avisoSegura(p) {
   return AVISO_ITENS[a] || AVISO_ITENS[b]
 }
 
-const avisoUltima = {}  // uuid -> terra
+const avisoUltima = {}  // nome -> terra
 const Aviso = { tick: 0, erros: 0 }
 
 NativeEvents.onEvent(AvisoServerTick, event => { try {
   if (++Aviso.tick % 20 != 0) return
   let jogadores = event.getServer().getPlayerList().getPlayers()
   let vistos = {}
-  let terraDe = {}  // uuid -> terra (null fora do Overworld)
+  let terraDe = {}  // nome -> terra (null fora do Overworld)
   for (let i = 0; i < jogadores.size(); i++) {
     let p = jogadores.get(i)
-    let id = String(p.getStringUUID())
+    let id = String(p.username)
     vistos[id] = true
     if (String(p.level().dimension().location()) != 'minecraft:overworld') {
       avisoUltima[id] = null
@@ -93,11 +94,11 @@ NativeEvents.onEvent(AvisoServerTick, event => { try {
     let nela = new AvisoLista(b.getPlayers())
     for (let i = 0; i < nela.size(); i++) {
       let q = nela.get(i)
-      if (terraDe[String(q.getStringUUID())] !== t || !jogadores.contains(q)) b.removePlayer(q)
+      if (terraDe[String(q.username)] !== t || !jogadores.contains(q)) b.removePlayer(q)
     }
     for (let i = 0; i < jogadores.size(); i++) {
       let q = jogadores.get(i)
-      if (terraDe[String(q.getStringUUID())] === t && !b.getPlayers().contains(q)) b.addPlayer(q)
+      if (terraDe[String(q.username)] === t && !b.getPlayers().contains(q)) b.addPlayer(q)
     }
   })
 } catch (e) { if (Aviso.erros++ < 20) console.error('[aviso] erro: ' + e) } })
