@@ -14,6 +14,7 @@ Modpack NeoForge 1.21.1 (Modrinth), servidor e regras do mundo. O mapa é feito 
 | `tools/gen_rules.py` | Gera regras: sem mending e looting, sem olho do ender, nerf de duplicação do Create |
 | `tools/build.py` | Resolve mods, baixa, monta o `.mrpack` e o servidor |
 | `tools/texturas.py` | Gera as texturas dos itens do Settlers sem equivalente nos mods (recolor das vanilla) em `kubejs/assets/caeldun`. Itens em `kubejs/startup_scripts/itens_settlers.js`, receitas em `server_scripts/receitas_settlers.js` |
+| `tools/deploy_host.py` | Sobe mods, configs e datapack para o servidor na host pela API do painel (roda no GitHub Actions) |
 | `tools/fix_leveldat.py` | Põe os biomas caeldun na fonte de biomas do `level.dat` do mapa |
 | `tools/converte_mapa.py` | Troca os biomas marcadores pelos caeldun (`docs/biomas_marcador.json`), volta os chunks para `carvers` para o jogo gerar os minérios e roda o `fix_leveldat` |
 | `docs/minerios.md` | Tabela de minérios por terra |
@@ -50,7 +51,17 @@ URL do pack: `https://raw.githubusercontent.com/<dono>/<repo>/pack/pack.toml`
 | **CurseForge** | Crie um perfil NeoForge 1.21.1 (21.1.268). Em *Open Folder*, coloque o `atualizar.bat` da branch `pack` e rode antes de jogar. Precisa do Java 21 instalado |
 | **Outros** | Mesma ideia: `atualizar.bat` (Windows) ou `atualizar.sh` (Linux/Mac) na pasta do jogo da instância |
 
-O servidor não usa isso: continua com `build.py --deploy` e o envio ao host. Mudou algo no pack? Suba o `pack/version.txt`, faça commit e push. Em cerca de 1 minuto todo mundo recebe.
+Mudou algo no pack? Suba o `pack/version.txt`, faça commit e push. Em cerca de 1 minuto todo mundo recebe.
+
+### Servidor na host (deploy automático)
+
+O workflow `.github/workflows/deploy.yml` roda `tools/deploy_host.py` a cada push na `main` que mexa em `pack/`. Pela API do painel (Pterodactyl, BlazeHosting) ele:
+
+1. compara os jars de `mods/` da host com `lock.json` + `cf_lock.json` e as configs/datapack com o último deploy (`/.caeldun-deploy` na host);
+2. se nada mudou, para aí;
+3. se mudou: avisa no chat, espera 60 s, desliga, apaga os jars que saíram, envia os novos, envia `pack/overrides` e recria `world/datapacks/caeldun`, e liga de novo.
+
+Configuração (uma vez): no painel, em *Configurações da conta → Credenciais de API*, gere uma chave (sem restrição de IP, porque o GitHub muda de IP). No GitHub, em *Settings → Secrets and variables → Actions*, crie o secret `PTERO_KEY` com ela. Para subir sem reiniciar, rode o workflow `deploy` à mão em *Actions* e desmarque *reiniciar*. Teste local: `PTERO_KEY=... python3 tools/deploy_host.py --dry-run` mostra o que mudaria sem alterar nada.
 
 ## Regras do jogo e onde ficam
 
@@ -66,7 +77,7 @@ O servidor não usa isso: continua com `build.py --deploy` e o envio ao host. Mu
 | Exército (Villager Recruits) sem territórios próprios: claims e guerra ficam com o OPAC. Limpeza de flechas desligada (batia no Sable e enchia o log) | `config/recruits-server.toml`: `AllowClaiming`, `AllowArrowCleaning` |
 | Peso (Encumbered), comida estraga (Spoiled), corpo no chão (Corpse) | configs padrão em `pack/overrides/config/` |
 
-Depois de mudar uma config: rode `build.py --deploy` para o servidor, suba o `version.txt` e dê push. Os jogadores recebem pela atualização automática.
+Depois de mudar uma config: suba o `version.txt` e dê push. O servidor e os jogadores recebem sozinhos.
 
 ## Pendências conhecidas
 

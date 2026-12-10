@@ -1,0 +1,32 @@
+# A cada push na main que mexa no pack: sobe mods, configs e datapack para o servidor na host
+# (tools/deploy_host.py). Se nada mudou para o servidor, não reinicia.
+# Precisa do secret PTERO_KEY (chave de API de cliente do painel). Sem ele, o job só avisa e sai.
+name: deploy
+on:
+  push:
+    branches: [main]
+    paths: ["pack/**", "tools/deploy_host.py"]
+  workflow_dispatch:
+    inputs:
+      reiniciar:
+        description: "Reiniciar o servidor (com aviso de 60 s no chat)"
+        type: boolean
+        default: true
+concurrency:
+  group: deploy-host
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sobe para a host
+        env:
+          PTERO_KEY: ${{ secrets.PTERO_KEY }}
+          PTERO_URL: https://painel.blazebr.com
+          PTERO_SERVER: 147e8315
+        run: |
+          if [ -z "$PTERO_KEY" ]; then echo "::warning::secret PTERO_KEY não configurado; deploy pulado"; exit 0; fi
+          flags=""
+          if [ "${{ inputs.reiniciar }}" = "false" ]; then flags="--sem-reiniciar"; fi
+          python3 tools/deploy_host.py $flags
