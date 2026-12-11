@@ -310,7 +310,7 @@ C.append(("create", "Create", "create:cogwheel",
         "",
         "Hélices e velas estão liberadas desde o começo. Navio é o jeito de levar carga de uma terra para outra.",
         "",
-        "As &eárvores caem&r quando você corta o tronco (Tree Physics). Cuidado onde fica.",
+        "Navio pesado demais afunda: ponha &eflutuadores&r (Floater) no casco. Submarino não existe no Caeldun.",
     ]),
 ]))
 

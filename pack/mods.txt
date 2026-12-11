@@ -4,8 +4,7 @@ create
 create-aeronautics
 sable
 create-big-cannons
-tree-physics
-# create: high seas (flutuação e alagamento de navios do Aeronautics) vem do CurseForge, veja pack/curseforge.json
+create-deep-seas  # barcos (traz o Create High Seas junto); peças de submarino sem receita, veja kubejs/server_scripts/eras.js
 # --- colônias: MineColonies vem do CurseForge, veja pack/curseforge.json
 # --- terras, guildas, economia
 open-parties-and-claims

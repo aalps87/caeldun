@@ -7,7 +7,7 @@ Modpack NeoForge 1.21.1 (Modrinth), servidor e regras do mundo. O mapa é feito 
 | Caminho | O que é |
 |---|---|
 | `pack/mods.txt` | Lista de mods (slugs do Modrinth). `pack/lock.json` = versões travadas |
-| `pack/curseforge.json` | Mods que só existem no CurseForge (MineColonies e dependências, Create: High Seas). `pack/cf_lock.json` = versões travadas. Vão no `.mrpack` dentro de `overrides/mods` |
+| `pack/curseforge.json` | Mods que só existem no CurseForge (MineColonies e dependências, FTB Quests). `pack/cf_lock.json` = versões travadas. Vão no `.mrpack` dentro de `overrides/mods` |
 | `pack/overrides/` | Vai para o cliente e o servidor: configs dos mods e scripts KubeJS |
 | `pack/datapack/caeldun/` | Gerado: 18 biomas, minérios por terra, tags, regras. **Não edite à mão** |
 | `tools/gen_worldgen.py` | Gera biomas e minérios do datapack |
@@ -73,6 +73,7 @@ Configuração (uma vez): no painel, em *Configurações da conta → Credenciai
 | Nome da terra na tela ao entrar nela; com bússola ou mapa na mão, aparece na barra de ação | `kubejs/startup_scripts/terras_aviso.js` |
 | Blazes só na Burning Isle; ovelhas só em Fearnmuir e Dunbarra | spawns dos biomas, `gen_worldgen.py` |
 | Plantação por terra: trigo no Breadbasket (Rainlands 1%), abóbora em Spiderholme, batata e beterraba em tudo (Outer 20%), céu aberto, 70% por passo | `kubejs/startup_scripts/plantacoes.js` |
+| Submarino (Create Deep Seas: lastro, propulsor submarino, oxigênio, pressão, escafandro) sem receita, para sempre. Barcos, velas, âncora e flutuadores liberados | `kubejs/server_scripts/eras.js`, `ITENS_DE_SUBMARINO` |
 | Voo (balões, queimador, levitita) travado até a data combinada | `kubejs/config/caeldun.json`: `voo_liberado: true` e depois `/reload` |
 | Estações: 1 estação = 2 dias reais (servidor 24 h) | `config/sereneseasons/seasons.toml`, `sub_season_duration = 48` |
 | Só sede, sem temperatura; beber com a mão | `config/toughasnails/` |
@@ -84,7 +85,7 @@ Depois de mudar uma config: suba o `version.txt` e dê push. O servidor e os jog
 
 ## Pendências conhecidas
 
-- **Streams Reflowing desligado para chunks novos** (só na host, `config/streamsreflowing.properties`: `generateStreams=false`, `generateLakes=false`). O mapa já está pré-gerado, então os rios dele não mudam. Os únicos chunks novos são os do Sable, que guarda navios, contraptions e árvores com física (Tree Physics) a ~20.480.000 blocos. O Streams Reflowing travava a thread principal planejando rios lá (dez/2026: árvore derrubada saiu voando e o servidor parou de responder). Não ligue de volta.
+- **Streams Reflowing desligado para chunks novos** (só na host, `config/streamsreflowing.properties`: `generateStreams=false`, `generateLakes=false`). O mapa já está pré-gerado, então os rios dele não mudam. Os únicos chunks novos são os do Sable, que guarda navios e contraptions a ~20.480.000 blocos. O Streams Reflowing travava a thread principal planejando rios lá (dez/2026: uma árvore do Tree Physics, já removido, saiu voando e o servidor parou de responder). Não ligue de volta.
 - **Lag (dez/2026, spark):** com 4 jogadores o tick ficava em ~40 ms de mediana e caía para 10 TPS; 44% era atualização de mobs. Na host: `simulation-distance=6` (era 8) e `view-distance=10` (era 12). O script de minérios usa no máximo 4 ms por tick e pausa quando o servidor está atrasado. A inicialização usa `-Xms128M -Xmx15115M` sem flags de GC: para mudar, é preciso pedir à BlazeHosting em *Inicialização → Solicitar alteração*.
 - `max-tick-time=-1` no `server.properties`: com isso, quando o servidor trava, não sai crash report com o estado das threads. Para investigar um travamento, ponha `60000` temporariamente.
 

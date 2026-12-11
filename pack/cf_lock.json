@@ -54,13 +54,5 @@
   "size": 308430,
   "url": "https://edge.forgecdn.net/files/9434/081/ftb-teams-neoforge-2101.1.12.jar",
   "sha512": "c2c8853615c1ec97e0ace07c320db8f0ad4a18c59746e1d30c86f7af0e6ad36d9bbfe0ca6a365aa63d29244e1690323296fb29d99a38bab97e2c19181a57e376"
- },
- "create-high-seas": {
-  "project": 1539377,
-  "file_id": 8741659,
-  "file": "highseas-0.2.2.jar",
-  "size": 52088,
-  "url": "https://edge.forgecdn.net/files/8741/659/highseas-0.2.2.jar",
-  "sha512": "eee18b74b6d78445c9bad4fcdc9a4dedb84f582bff75c33d731a88bc0db6c385fdd241d8506ff4a078d9a42e749b837c7e01b0c4a2836c43fdf74b7ff4d9baa4"
  }
 }

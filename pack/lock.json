@@ -51,19 +51,6 @@
   "size": 3771506,
   "dep_of": null
  },
- "tree-physics": {
-  "title": "Tree Physics",
-  "version": "neoforge-2.4",
-  "type": "release",
-  "client": "required",
-  "server": "required",
-  "file": "treephysics-neoforge-1.21.1-2.4.jar",
-  "url": "https://cdn.modrinth.com/data/AlVH5pr8/versions/nRQrvQIW/treephysics-neoforge-1.21.1-2.4.jar",
-  "sha1": "3f7f2c9058876865aa5c7d8d0bb7467df3d94499",
-  "sha512": "5afefda3cc910f02b099b32360bc742f12ef3816c14e264671c8077bf67159c5239f66b0aadf2c9e53b916390a9b8baf791aa76668ce416513257f50a9a43479",
-  "size": 450891,
-  "dep_of": null
- },
  "open-parties-and-claims": {
   "title": "Open Parties and Claims",
   "version": "neoforge-1.21.1-0.34.1",
@@ -635,5 +622,18 @@
   "sha512": "05b5cdad948d1735eab7a67a16aaf32814678c392014ec2ada61b8341c0ed1c1ac181cab1de9da3f2c4632592f4a1a5db254bd0543e6778897c8ccd260894142",
   "size": 37653,
   "dep_of": "dependência"
+ },
+ "create-deep-seas": {
+  "title": "Create Deep Seas [BETA]",
+  "version": "3.4.8",
+  "type": "beta",
+  "client": "required",
+  "server": "required",
+  "file": "create_submarine-3.4.8.jar",
+  "url": "https://cdn.modrinth.com/data/mva5q4qZ/versions/ZL3n46XL/create_submarine-3.4.8.jar",
+  "sha1": "5c1ae9efd408e8be0d373b36e37a0416ba4b2a19",
+  "sha512": "5e573aee265da263ddf183dc809c5ccb4fdd2b9d66663ba1edde17df8152ee3cae65d7c89f756282bdf4bdce4d87c607df8eeccd20354a069aef95ca3ee2e6c7",
+  "size": 12435647,
+  "dep_of": null
  }
 }

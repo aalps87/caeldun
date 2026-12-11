@@ -459,7 +459,7 @@
 		""
 		"Hélices e velas estão liberadas desde o começo. Navio é o jeito de levar carga de uma terra para outra."
 		""
-		"As &eárvores caem&r quando você corta o tronco (Tree Physics). Cuidado onde fica."
+		"Navio pesado demais afunda: ponha &eflutuadores&r (Floater) no casco. Submarino não existe no Caeldun."
 	]
 	quest.691F5910EC22F671.quest_subtitle: "Create Aeronautics e Sable"
 	quest.691F5910EC22F671.title: "Navios e física"
