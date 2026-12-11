@@ -1,0 +1,12 @@
+name = "structurize"
+filename = "structurize-1.0.840-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9680/037/structurize-1.0.840-1.21.1.jar"
+hash-format = "sha512"
+hash = "4628b6d2a2df295f3e63331b5e27ba400fb4b0e5e18a74f7c1bd9536fc79d4c4f277712a3ee9e45f7723abf5382d97871bf275d82fd882d94c4f2f42a90495cd"
+
+[update.curseforge]
+project-id = 298744
+file-id = 9680037

@@ -1,0 +1,133 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sobrevivencia"
+	group: ""
+	icon: {
+		id: "minecraft:potion"
+		count: 1
+	}
+	id: "2901D89C864CDFEB"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2B6C031412E97171"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:potion"
+				count: 1
+			}
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "65578B047D69A019"
+					type: "ftbquests:checkmark"
+				}
+			]
+		}
+		{
+			id: "5B88D02E04A81B36"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:chest"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6DC509EC1779192A"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"2B6C031412E97171"
+			]
+		}
+		{
+			id: "3B78B6489AFA0FBA"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "minecraft:golden_carrot"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "739C37699BD7582F"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"5B88D02E04A81B36"
+			]
+		}
+		{
+			id: "7FAD36D671A4741E"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				id: "minecraft:rotten_flesh"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "50A184263BB28B85"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"3B78B6489AFA0FBA"
+			]
+		}
+		{
+			id: "27774D652A1BE305"
+			x: 0.0d
+			y: 6.0d
+			icon: {
+				id: "minecraft:torch"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3861B2C715FB0153"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"7FAD36D671A4741E"
+			]
+		}
+		{
+			id: "1FF49FDCEE1D3DBD"
+			x: 2.0d
+			y: 7.5d
+			icon: {
+				id: "minecraft:skeleton_skull"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7CDE3F4ADB0FCAEA"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"27774D652A1BE305"
+			]
+		}
+	]
+	images: [ ]
+}

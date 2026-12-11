@@ -1,0 +1,93 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guildas"
+	group: ""
+	icon: {
+		id: "minecraft:white_banner"
+		count: 1
+	}
+	id: "2960A29ECF70CC46"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2EFD349F0FF3BABE"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:white_banner"
+				count: 1
+			}
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4A6210B6362DDC33"
+					type: "ftbquests:checkmark"
+				}
+			]
+		}
+		{
+			id: "0F7967FC5C9584EC"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:map"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "10E10BF2B813F3FA"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"2EFD349F0FF3BABE"
+			]
+		}
+		{
+			id: "67B6DF2BD735E33A"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "minecraft:iron_sword"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7B5A1801E9EF2A31"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"0F7967FC5C9584EC"
+			]
+		}
+		{
+			id: "20F7EEC956D82115"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				id: "minecraft:emerald"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3C3CC0F0D9AD5765"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"67B6DF2BD735E33A"
+			]
+		}
+	]
+	images: [ ]
+}

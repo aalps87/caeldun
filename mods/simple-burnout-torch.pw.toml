@@ -1,0 +1,12 @@
+name = "Simple Burnout Torch"
+filename = "simple_burnout_torch-neoforge-1.21.1-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MqJnLmSS/versions/HlnP3jvS/simple_burnout_torch-neoforge-1.21.1-1.0.8.jar"
+hash-format = "sha512"
+hash = "dc5762c82708da761c1ad5b0a6c97caa53786bd4b4eb390a2c5228197339cd703379aeec35e8cb708759f706e7dfa81758b96acb9ffe018f5c22ba31011e9044"
+
+[update.modrinth]
+mod-id = "MqJnLmSS"
+version = "HlnP3jvS"

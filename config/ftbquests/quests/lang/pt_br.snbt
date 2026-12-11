@@ -1,0 +1,511 @@
+{
+	chapter.06ACB54122D40FE4.chapter_subtitle: [
+		"Máquinas movidas a rotação. O coração do Caeldun."
+	]
+	chapter.06ACB54122D40FE4.title: "Create"
+	chapter.08FDCAEC13DE053C.chapter_subtitle: [
+		"O que libera o quê, e por que você vai precisar dos vizinhos."
+	]
+	chapter.08FDCAEC13DE053C.title: "Eras e voo"
+	chapter.14A03ABB575399D4.chapter_subtitle: [
+		"O que planta onde, e quando."
+	]
+	chapter.14A03ABB575399D4.title: "Agricultura e estações"
+	chapter.2901D89C864CDFEB.chapter_subtitle: [
+		"Sede, peso, dieta, comida que estraga, tochas e morte."
+	]
+	chapter.2901D89C864CDFEB.title: "Sobrevivência"
+	chapter.2960A29ECF70CC46.chapter_subtitle: [
+		"Partidos, claims, guerra e exército."
+	]
+	chapter.2960A29ECF70CC46.title: "Guildas, terras e guerra"
+	chapter.4A5953A9B87B1B0B.chapter_subtitle: [
+		"Moedas e lojas do Lightman's Currency."
+	]
+	chapter.4A5953A9B87B1B0B.title: "Economia"
+	chapter.5A108F8B700E95BC.chapter_subtitle: [
+		"Comece por aqui: o que muda em relação ao Minecraft que você conhece."
+	]
+	chapter.5A108F8B700E95BC.title: "Bem-vindo ao Caeldun"
+	chapter.5ED36EBC6C9718D8.chapter_subtitle: [
+		"Itens próprios do servidor e como fazê-los."
+	]
+	chapter.5ED36EBC6C9718D8.title: "Itens do Caeldun"
+	chapter.662DFB3DD1DBC904.chapter_subtitle: [
+		"Cada terra tem os seus minérios e bichos."
+	]
+	chapter.662DFB3DD1DBC904.title: "Terras e recursos"
+	chapter.75F4AA83B57AC1D2.chapter_subtitle: [
+		"MineColonies: cidadãos que trabalham para você."
+	]
+	chapter.75F4AA83B57AC1D2.title: "Colônias"
+	quest.09C2090984B00794.quest_desc: [
+		"As máquinas mais avançadas do Create precisam de &elatão&r (cobre + zinco) e de &equartzo&r."
+		""
+		"&5Zinco&r só existe em Spiderholme."
+		"&bQuartzo&r só existe nas Northlands."
+		""
+		"Ninguém começa com os dois. Para chegar aqui, sua terra vai ter que negociar, se aliar ou conquistar."
+	]
+	quest.09C2090984B00794.quest_subtitle: "Travada pela geografia"
+	quest.09C2090984B00794.title: "Era industrial"
+	quest.0B87237707485F1F.quest_desc: [
+		"&eOuro&r no fundo (abaixo de Y 32, com mais perto de Y -16)."
+		""
+		"&bDiamante&r abaixo de Y 16, com mais perto de Y -24."
+		""
+		"&cRedstone&r abaixo de Y 15."
+		""
+		"Valem para Fearnmuir, Dunbarra e a Burning Isle."
+	]
+	quest.0B87237707485F1F.quest_subtitle: "Fundo, frio e valioso"
+	quest.0B87237707485F1F.title: "Outer Isles: ouro, diamante e redstone"
+	quest.0E7A19A9821011DD.quest_desc: [
+		"Cada planta tem as estações em que cresce bem. A dica do item da semente mostra quais são."
+		""
+		"&cFora da estação ela cresce devagar.&r Plante na época certa."
+	]
+	quest.0E7A19A9821011DD.quest_subtitle: "Fora de época cresce devagar"
+	quest.0E7A19A9821011DD.title: "Planta tem estação"
+	quest.0F66E71E753671C5.quest_desc: [
+		"&cSem Mending e sem Looting&r: não aparecem na mesa de encantamento, nos aldeões nem no loot. O conserto por moedas do Lightman's também foi tirado."
+		""
+		"&cSem End&r: o olho do ender não tem receita."
+		""
+		"&cSem minérios vanilla espalhados&r: cada terra tem os seus (veja a aba &eTerras e recursos&r)."
+		""
+		"&cSem dungeons&r (salas de spawner) e sem saqueadores (pillagers)."
+		""
+		"&cMoer e lavar no Create não dá bônus&r: veja a aba &eCreate&r."
+	]
+	quest.0F66E71E753671C5.quest_subtitle: "Regras que valem para todo mundo"
+	quest.0F66E71E753671C5.title: "O que foi tirado do vanilla"
+	quest.0F7967FC5C9584EC.quest_desc: [
+		"Você pode &eproteger chunks&r. Nos chunks protegidos ninguém de fora quebra, coloca ou abre nada."
+		""
+		"Faça os claims pelo mapa do menu do mod. Dá para proteger chunks até &e5 chunks de distância&r de onde você está."
+	]
+	quest.0F7967FC5C9584EC.quest_subtitle: "Seus chunks, suas regras"
+	quest.0F7967FC5C9584EC.title: "Proteger terras (claims)"
+	quest.1255E1663A28E341.quest_desc: [
+		"Balões, envelopes, queimadores e levitita &cnão têm receita por enquanto&r."
+		""
+		"O voo é liberado pelo admin numa data combinada com todo mundo. Até lá, o mundo se conecta por mar."
+		""
+		"Hélices e velas continuam liberadas para navios na água."
+	]
+	quest.1255E1663A28E341.quest_subtitle: "Travado até a data combinada"
+	quest.1255E1663A28E341.title: "Voo"
+	quest.139EA96CC452FDD3.quest_desc: [
+		"&bCarvão&r em abundância, mais ainda nas montanhas (acima de Y 136)."
+		""
+		"&bQuartzo&r em pedra comum, entre Y -48 e 128, com mais perto de Y 40. &eÉ o único lugar do mundo com quartzo&r, e o Create precisa dele para a era industrial."
+		""
+		"Também tem ferro e geodos de ametista."
+		""
+		"&bArdcarran&r (a península no nordeste) ainda tem &9lápis&r (abaixo de Y 64) e &aesmeralda&r."
+	]
+	quest.139EA96CC452FDD3.quest_subtitle: "A única fonte de quartzo"
+	quest.139EA96CC452FDD3.title: "Northlands: carvão e quartzo"
+	quest.17CB17B08D91007E.quest_desc: [
+		"&eEMI&r (a lista de itens do lado do inventário): passe o mouse num item e aperte &eR&r para ver a receita ou &eU&r para ver onde ele é usado. É a resposta para quase todo \"como eu faço X?\"."
+		""
+		"&eJade&r: a caixinha no topo da tela mostra o bloco ou bicho que você está olhando e de que mod ele vem."
+		""
+		"&eSimple Voice Chat&r: chat de voz por proximidade. A tecla &eV&r abre o menu de voz."
+		""
+		"&eBlueMap&r: o servidor tem um mapa 3D no navegador. Pergunte o endereço para o admin."
+	]
+	quest.17CB17B08D91007E.quest_subtitle: "EMI, Jade, voz e mapa"
+	quest.17CB17B08D91007E.title: "Ferramentas de interface"
+	quest.1929116FEEFD765D.quest_desc: [
+		"Rodas d'água, moedores, prensas, esteiras e navios. Tudo isso dá para fazer com o que tem em qualquer terra."
+	]
+	quest.1929116FEEFD765D.quest_subtitle: "Livre desde o começo"
+	quest.1929116FEEFD765D.title: "Era mecânica"
+	quest.1CD740A926134B2B.quest_desc: [
+		"A &eliga de andesito&r (andesito + ferro ou zinco) é a base das primeiras máquinas: moedor, prensa, misturador, serra, esteira."
+		""
+		"Essa é a &aera mecânica&r: liberada desde o início, em qualquer terra."
+	]
+	quest.1CD740A926134B2B.quest_subtitle: "A primeira peça"
+	quest.1CD740A926134B2B.title: "Liga de andesito"
+	quest.1FF49FDCEE1D3DBD.quest_desc: [
+		"Seus itens não se espalham no chão: ficam num &ecorpo&r deitado onde você morreu. Clique nele para pegar tudo de volta."
+		""
+		"&cQualquer pessoa pode abrir o seu corpo.&r Volte rápido, ou leve amigos."
+		""
+		"Depois de um tempo o corpo vira esqueleto, mas os itens continuam lá. Ele não cai no vazio e a lava não o destrói."
+	]
+	quest.1FF49FDCEE1D3DBD.quest_subtitle: "Corpse"
+	quest.1FF49FDCEE1D3DBD.title: "Quando você morre"
+	quest.20F7EEC956D82115.quest_desc: [
+		"Você pode &econtratar soldados&r e pagar em &aesmeralda&r:"
+		""
+		"&7-&r Recruta: 4"
+		"&7-&r Arqueiro: 6"
+		"&7-&r Besteiro: 8"
+		"&7-&r Escudeiro: 10"
+		"&7-&r Nômade: 19"
+		"&7-&r Cavaleiro: 20"
+		""
+		"Depois de contratados eles não cobram salário. Eles comem, ganham experiência, sobem de nível e obedecem a ordens (seguir, ficar, atacar, patrulhar). Cada jogador pode ter até 100."
+		""
+		"Às vezes aparecem patrulhas de recrutas pelo mapa."
+	]
+	quest.20F7EEC956D82115.quest_subtitle: "Villager Recruits"
+	quest.20F7EEC956D82115.title: "Exército"
+	quest.234ED970DFEC93F4.quest_desc: [
+		"O &econstrutor&r ergue os outros prédios. Construa a cabana dele primeiro."
+		""
+		"Para cada obra ele pede materiais. Coloque no baú da cabana do construtor o que ele pedir. A prancheta (clipboard) mostra os pedidos da colônia."
+	]
+	quest.234ED970DFEC93F4.quest_subtitle: "Primeiro prédio de todos"
+	quest.234ED970DFEC93F4.title: "O construtor"
+	quest.24200C82F489368C.quest_desc: [
+		"&fOvelhas&r só nascem nas Outer Isles (Fearnmuir e Dunbarra) e nas montanhas de Sgorrachan e Ionfarr. Lã é mercadoria."
+		""
+		"&cBlazes&r só na Burning Isle."
+		""
+		"Os outros bichos (do vanilla e do &eNaturalist&r) seguem o clima de cada região."
+	]
+	quest.24200C82F489368C.quest_subtitle: "Ovelha não está em todo lugar"
+	quest.24200C82F489368C.title: "Bichos por terra"
+	quest.246128F7C7D35A73.quest_desc: [
+		"Os minérios vanilla &cnão&r aparecem do jeito normal. Em todas as terras tem só um pouco de &7carvão, cobre e ferro&r, o suficiente para começar."
+		""
+		"O resto depende de onde você cava. Leia as próximas quests ou consulte esta lista:"
+		""
+		"&bNorthlands&r: carvão, quartzo, ferro, ametista"
+		"&bArdcarran&r: tudo das Northlands, mais lápis e esmeralda"
+		"&aRainlands&r: muito ferro"
+		"&6Breadbasket&r: cobre e esmeralda"
+		"&5Spiderholme&r: zinco e lápis"
+		"&fOuter Isles&r: ouro, diamante e redstone"
+	]
+	quest.246128F7C7D35A73.quest_subtitle: "O mapa decide o que você minera"
+	quest.246128F7C7D35A73.title: "Minério depende da terra"
+	quest.2703E2419E7194D1.quest_desc: [
+		"Além da estação, &ecada planta só cresce em certas terras&r:"
+		""
+		"&6Trigo&r: Breadbasket. Nas Rainlands quase não cresce."
+		"&6Cenoura, cana-de-açúcar e melancia&r: só Breadbasket."
+		"&6Abóbora&r: só Spiderholme."
+		"&6Batata e beterraba&r: em todas as terras. Nas Outer Isles crescem bem devagar."
+		"&6Plantações dos mods&r (Farmer's Delight etc.): só Breadbasket."
+		""
+		"&cNa Burning Isle nada cresce.&r"
+		""
+		"Frutinhas, cacto, bambu e kelp não seguem essa regra."
+	]
+	quest.2703E2419E7194D1.quest_subtitle: "O que cresce em cada lugar"
+	quest.2703E2419E7194D1.title: "Planta tem terra"
+	quest.27774D652A1BE305.quest_desc: [
+		"&cA tocha comum apaga sozinha&r com o tempo e vira uma tocha apagada, sem luz."
+		""
+		"Para reacender, clique nela com uma &epederneira&r (ou outro acendedor). O acendedor é gasto."
+		""
+		"&aLanternas&r e outras fontes de luz não apagam. Para iluminar a base de vez, use lanternas."
+	]
+	quest.27774D652A1BE305.quest_subtitle: "Simple Burnout Torch"
+	quest.27774D652A1BE305.title: "Tochas apagam"
+	quest.2B6C031412E97171.quest_desc: [
+		"Além da fome, você tem uma barra de &bsede&r. Ela cai quando você se cansa (correr, pular, quebrar blocos)."
+		""
+		"&cCom sede você não corre e a vida não regenera.&r"
+		""
+		"Dá para beber direto da fonte: &eagache e clique com a mão vazia na água&r. Cada gole mata pouca sede, então carregue garrafas de água para a viagem."
+		""
+		"A &7temperatura&r do Tough as Nails está &cdesligada&r: frio e calor não te machucam."
+	]
+	quest.2B6C031412E97171.quest_subtitle: "Tough as Nails, só a sede"
+	quest.2B6C031412E97171.title: "Sede"
+	quest.2B928529666A56B2.quest_desc: [
+		"Há peixes e carnes próprios do Caeldun: &etruta, lúcio, perca, cavala, bodião, cabrinha, cação, lula, caracol, rã-touro e cavalo&r."
+		""
+		"&ePescando&r: no mar e na praia saem cavala, bodião, cabrinha e cação. Em rio e lago saem truta, perca e lúcio."
+		""
+		"&eCaçando&r: cavalo, burro e mula dão carne de cavalo; lula dá carne de lula; sapo dá rã-touro; golfinho dá banha. O &ecaracol&r sai às vezes ao quebrar grama."
+		""
+		"Todos cru e cozido. Cozinhe na fornalha, no defumador ou na fogueira. Cozido alimenta bem mais."
+		""
+		"&aCaracol&r e &acavalo&r são os mais nutritivos. &cLula&r alimenta pouco."
+	]
+	quest.2B928529666A56B2.quest_subtitle: "Truta, lúcio, cavala e companhia"
+	quest.2B928529666A56B2.title: "Peixes e carnes"
+	quest.2CE2C307B1C5AEC0.quest_desc: [
+		"&eBiscoito de bordo&r (hardtack): pão assado de novo na fornalha. Alimenta mais que o pão. Bom para levar no navio."
+		""
+		"&eAbóbora-menina&r (marrow): o pedaço come cru e vira semente. Com 8 pepitas de ouro em volta vira a versão dourada."
+	]
+	quest.2CE2C307B1C5AEC0.quest_subtitle: "Comida de viagem"
+	quest.2CE2C307B1C5AEC0.title: "Despensa"
+	quest.2DCC26E8708A8D2C.quest_desc: [
+		"O Caeldun é um servidor inspirado no &6Settlers&r, com &6Create&r no centro."
+		""
+		"O mapa foi feito à mão: &e5 terras&r separadas por um &9abismo&r de mar fundo. Cada terra tem minérios, plantações e bichos diferentes. &lNenhuma terra é autossuficiente&r: para crescer você vai precisar comerciar, se aliar ou guerrear."
+		""
+		"Este livro explica só o que &enão é vanilla&r. Cada aba é um assunto. Marque as quests que você já leu para acompanhar o progresso."
+	]
+	quest.2DCC26E8708A8D2C.quest_subtitle: "Um mundo de terras que precisam umas das outras"
+	quest.2DCC26E8708A8D2C.title: "O que é o Caeldun"
+	quest.2EE3D7C6F32B4DFF.quest_desc: [
+		"O servidor tem moedas: &6cobre, ferro, ouro, esmeralda, diamante e netherite&r, da menor para a maior."
+		""
+		"A &eCasa da Moeda&r (Coin Mint) transforma lingotes em moedas. A moeda de cada metal depende do metal, então cada terra cunha o que tem."
+		""
+		"Guarde as moedas numa &ecarteira&r, que junta e troca o valor automaticamente."
+	]
+	quest.2EE3D7C6F32B4DFF.quest_subtitle: "Dinheiro de verdade"
+	quest.2EE3D7C6F32B4DFF.title: "Moedas"
+	quest.2EFD349F0FF3BABE.quest_desc: [
+		"Junte-se aos amigos num &epartido&r. Quem é do mesmo partido divide as terras protegidas e não se machuca."
+		""
+		"O menu do mod abre com a tecla &e'&r (aspas simples). Também dá para usar &7/openpac-parties&r."
+	]
+	quest.2EFD349F0FF3BABE.quest_subtitle: "Open Parties and Claims"
+	quest.2EFD349F0FF3BABE.title: "Partido (guilda)"
+	quest.30DB399EE3C44CF4.quest_desc: [
+		"Passe o mouse em qualquer item do Create e &esegure W&r. Abre o &ePonder&r: uma animação que mostra como a peça funciona."
+		""
+		"É o melhor tutorial do Create. Use sempre."
+	]
+	quest.30DB399EE3C44CF4.quest_subtitle: "O Create se explica sozinho"
+	quest.30DB399EE3C44CF4.title: "Aprenda com o Ponder"
+	quest.34313135E305FDCA.quest_desc: [
+		"&eGrama&r: às vezes dá artemísia, abóbora-menina, braeleaf, caracol e flores nativas (algumas só em floresta)."
+		""
+		"&eFolhas&r: carvalho e bétula dão avelã; folhas no pântano dão muda de salgueiro. &eCipó&r dá uvas e muda de videira."
+		""
+		"&eAmetista&r: o cristal quebrado às vezes dá &elágrima cristalina&r."
+		""
+		"&eSal&r: balde de água + alga vira balde de água salgada; na fornalha vira sal. Leite + sal vira coalhada."
+		""
+		"&eMingaus&r: garrafa + 3 grãos (trigo, arroz, cevada, aveia, frutas vermelhas). &eVinho&r: garrafa + 3 uvas."
+		""
+		"Pesquise &7caeldun&r no EMI para ver todos e o que dá para fazer com cada um."
+	]
+	quest.34313135E305FDCA.quest_subtitle: "Pergunte ao EMI"
+	quest.34313135E305FDCA.title: "E o resto?"
+	quest.3AB984819DA42D81.quest_desc: [
+		"O &eFarmer's Delight&r traz panela, frigideira, tábua de corte e dezenas de pratos."
+		""
+		"Prato elaborado alimenta mais e conta para vários grupos da dieta ao mesmo tempo."
+	]
+	quest.3AB984819DA42D81.quest_subtitle: "Farmer's Delight"
+	quest.3AB984819DA42D81.title: "Cozinha"
+	quest.3B78B6489AFA0FBA.quest_desc: [
+		"A comida é dividida em grupos: &afrutas&r, &egrãos&r, &cproteínas&r, &2vegetais&r e &daçúcares&r."
+		""
+		"Comer de todos os grupos dá bônus. Comer sempre a mesma coisa faz os grupos caírem e tira esses bônus."
+		""
+		"O botão da dieta fica na tela do inventário. A dica do item (tooltip) mostra a que grupo ele pertence."
+	]
+	quest.3B78B6489AFA0FBA.quest_subtitle: "Diet: variar a comida dá bônus"
+	quest.3B78B6489AFA0FBA.title: "Dieta"
+	quest.3DD47245C1276932.quest_desc: [
+		"Quando você entra numa terra (ou entra no servidor), o &enome dela aparece no meio da tela&r, com o que ela produz."
+		""
+		"Segure uma &ebússola&r ou um &emapa&r na mão para ver a terra e as suas coordenadas na barra acima do inventário."
+		""
+		"O bioma do &eF3&r é o do Minecraft normal e não diz em que terra você está."
+	]
+	quest.3DD47245C1276932.quest_subtitle: "O nome da terra aparece na tela"
+	quest.3DD47245C1276932.title: "Onde eu estou?"
+	quest.426032D9BD6CD489.quest_desc: [
+		"Com a &ebateia&r você peneira cascalho e areia na água e tira &6pepitas&r e sílex."
+		""
+		"Como lavar e moer no Create não dá bônus aqui, a bateia é o jeito de conseguir pepitas sem minerar. Veja a receita no EMI."
+	]
+	quest.426032D9BD6CD489.quest_subtitle: "Gold Panning"
+	quest.426032D9BD6CD489.title: "Bateia"
+	quest.448A468D69DAC4A0.quest_desc: [
+		"Dá para fazer &ecerveja, cidra, hidromel&r e outras bebidas, além de queijos e petiscos."
+		""
+		"Os equipamentos e as receitas estão no EMI. Bebida é ótima mercadoria."
+	]
+	quest.448A468D69DAC4A0.quest_subtitle: "Brewery e Brewin' and Chewin'"
+	quest.448A468D69DAC4A0.title: "Cervejaria"
+	quest.4B74D3970725B842.quest_desc: [
+		"Cada terra é uma ilha grande. Os números são o centro dela (x, z):"
+		""
+		"&6Breadbasket&r: perto do meio do mapa, em &71600, 3470&r. Cobre, esmeralda e o trigo."
+		""
+		"&5Spiderholme Isles&r: ao norte, em &7620, -1880&r. Lápis, zinco e abóbora."
+		""
+		"&fOuter Isles&r: a oeste, em &7-4200, 2540&r. Ouro, diamante e redstone."
+		""
+		"&bNorthlands&r: a leste, em &76590, 5350&r. Carvão e quartzo."
+		""
+		"&aRainlands&r: bem ao sudoeste, em &7-4600, 9340&r. Ferro."
+		""
+		"Você pertence à terra cujo centro está &emais perto&r de onde você está."
+	]
+	quest.4B74D3970725B842.quest_subtitle: "Onde fica cada uma"
+	quest.4B74D3970725B842.title: "As 5 terras"
+	quest.559C8DC97A35FC2A.quest_desc: [
+		"Ilha vulcânica sozinha no sudoeste, cercada de abismo e de falésias de uns 60 blocos. Não chove e não tem água doce: leve água."
+		""
+		"Tem magma, blackstone e os minérios das Outer Isles."
+		""
+		"&cOs blazes só nascem aqui.&r Sem vara de blaze não tem blaze burner, e sem blaze burner não tem artilharia nem a parte quente do Create."
+	]
+	quest.559C8DC97A35FC2A.quest_subtitle: "A ilha de fogo"
+	quest.559C8DC97A35FC2A.title: "Burning Isle"
+	quest.55DE65D34779D747.quest_desc: [
+		"&6Cobre&r em veios grandes, com mais perto de Y 48."
+		""
+		"Tem até &epedregulhos de cobre na superfície&r, mais ou menos um a cada 12 chunks."
+		""
+		"&aEsmeralda&r, com mais perto de Y 92. A esmeralda é a moeda dos recrutas (aba &eGuildas, terras e guerra&r)."
+	]
+	quest.55DE65D34779D747.quest_subtitle: "Cobre até na superfície"
+	quest.55DE65D34779D747.title: "Breadbasket: cobre e esmeralda"
+	quest.570050EFBA263E59.quest_desc: [
+		"As Rainlands são a terra do &fferro&r."
+		""
+		"A maior parte fica &edentro das montanhas&r, com o pico perto de Y 232. Em Ionfarr as montanhas são altas e muito ricas."
+		""
+		"Também tem ferro em profundidade normal (por volta de Y 88) e no fundo (perto de Y 16)."
+	]
+	quest.570050EFBA263E59.quest_subtitle: "O ferro mora nas montanhas"
+	quest.570050EFBA263E59.title: "Rainlands: ferro"
+	quest.58A7D553568DA8DD.quest_desc: [
+		"Plantações &cprecisam de céu aberto&r. Fazenda no subsolo ou debaixo de telhado não cresce."
+		""
+		"Mesmo no lugar certo, tudo cresce &cmais ou menos 30% mais devagar&r que no vanilla."
+		""
+		"Resultado: comida vira comércio. O Breadbasket é o celeiro do mundo."
+	]
+	quest.58A7D553568DA8DD.quest_subtitle: "Nada de fazenda no subsolo"
+	quest.58A7D553568DA8DD.title: "Céu aberto e mais devagar"
+	quest.5B88D02E04A81B36.quest_desc: [
+		"Tudo o que você carrega pesa. Quanto mais pesado, mais lento você anda."
+		""
+		"&eAcima de 50&r de peso você já sente. &cAcima de 100&r fica muito lento, não consegue correr direito e afunda na água."
+		""
+		"Para mover muita coisa, use &ecavalos, burros, mulas, carroças e navios&r, ou deixe o Create transportar para você."
+	]
+	quest.5B88D02E04A81B36.quest_subtitle: "Encumbered"
+	quest.5B88D02E04A81B36.title: "Peso"
+	quest.5C65073D061D2002.quest_desc: [
+		"&eBraeleaf&r seca na fornalha. Com papel vira um rolo, e o rolo se acende numa fogueira."
+	]
+	quest.5C65073D061D2002.quest_subtitle: "Folha para curar e enrolar"
+	quest.5C65073D061D2002.title: "Braeleaf"
+	quest.5D9F93C2C4C41F9E.quest_desc: [
+		"&5Zinco&r do Create, entre Y -63 e 70. &eÉ o único lugar do mundo com zinco.&r Sem zinco não tem latão, e sem latão não tem a era industrial do Create."
+		""
+		"Também tem &9lápis&r perto de Y 0."
+	]
+	quest.5D9F93C2C4C41F9E.quest_subtitle: "O único zinco do mundo"
+	quest.5D9F93C2C4C41F9E.title: "Spiderholme: zinco e lápis"
+	quest.5E83DAB7DBBE78D7.quest_desc: [
+		"No Create padrão, moer minério dá minério extra. &cAqui não dá:&r o moedor devolve a mesma quantidade."
+		""
+		"Lavar minério moído também não dá pepitas extras, e lavar cascalho ou areia não tem receita."
+		""
+		"Para conseguir pepitas sem minerar, use a &ebateia&r (aba &eTerras e recursos&r)."
+	]
+	quest.5E83DAB7DBBE78D7.quest_subtitle: "Diferente do Create padrão"
+	quest.5E83DAB7DBBE78D7.title: "Moer e lavar não multiplicam"
+	quest.60CFFFA84F06A7C0.quest_desc: [
+		"Lenhador, minerador, fazendeiro, pescador, cozinheiro, guarda... cada cabana dá emprego a um cidadão."
+		""
+		"&eAs regras de terra valem para a colônia também&r: o fazendeiro só colhe o que cresce na sua terra, e o minerador só acha o que tem embaixo dela."
+		""
+		"A colônia é protegida: quem não é membro não pode quebrar nem colocar blocos dentro dela."
+	]
+	quest.60CFFFA84F06A7C0.quest_subtitle: "Cada prédio é uma profissão"
+	quest.60CFFFA84F06A7C0.title: "Trabalhos"
+	quest.62A73EA4BAB5DB7F.quest_desc: [
+		"Tudo no Create roda. A força vem de &eroda d'água, moinho de vento&r e mais tarde de motores a vapor."
+		""
+		"Eixos e engrenagens levam a rotação até as máquinas. Cada máquina gasta &eestresse&r (força). Se gastar mais do que a fonte gera, tudo para."
+		""
+		"Os &eóculos do engenheiro&r mostram a velocidade e o estresse quando você olha para a máquina."
+	]
+	quest.62A73EA4BAB5DB7F.quest_subtitle: "De onde vem a força"
+	quest.62A73EA4BAB5DB7F.title: "Rotação"
+	quest.6674C7E8FDCC6394.quest_desc: [
+		"Cada &bdiamante&r minerado dá também &bum lingote de diamondium&r. O diamante só existe nas &fOuter Isles&r. Com &cToque Suave&r o lingote não sai."
+		""
+		"Quem tiver sucata: &b4 sucatas de diamondium&r viram um minério. O minério vai à fornalha (ou alto-forno) e vira lingote."
+		""
+		"Com lingotes dá para fazer &eespada, lança, machado, picareta, pá, enxada, armadura completa e armadura de cavalo&r, todas no nível do diamante. A lança é exclusiva do diamondium."
+		""
+		"9 lingotes viram um bloco."
+	]
+	quest.6674C7E8FDCC6394.quest_subtitle: "Metal do nível do diamante"
+	quest.6674C7E8FDCC6394.title: "Diamondium"
+	quest.67B6DF2BD735E33A.quest_desc: [
+		"Partidos podem declarar guerra e tomar chunks uns dos outros."
+		""
+		"&cGuerra só das 19:00 às 00:30 (horário de Brasília).&r Fora desse horário as terras estão seguras. Uma guerra que já começou pode terminar depois da meia-noite e meia."
+		""
+		"Como funciona:"
+		"&7-&r Antes de começar tem &e5 minutos&r de preparação."
+		"&7-&r Uma guerra dura no máximo &e1 hora&r."
+		"&7-&r Disputa-se um setor de até &e4 chunks&r. Ficar no chunk vai capturando. Defensor presente segura a captura."
+		"&7-&r Cada lado tem &e3 vidas&r (aparece no placar da lateral)."
+		"&7-&r Depois de uma guerra, quem atacou espera &e2 horas&r para atacar de novo, e quem defendeu fica &e1 hora&r protegido."
+		""
+		"Todo o servidor é avisado quando uma guerra começa."
+	]
+	quest.67B6DF2BD735E33A.quest_subtitle: "Só em horário marcado"
+	quest.67B6DF2BD735E33A.title: "Guerra"
+	quest.691F5910EC22F671.quest_desc: [
+		"Com o &eCreate Aeronautics&r dá para montar &enavios&r de verdade: blocos que viram um veículo e navegam com hélice ou vela."
+		""
+		"Hélices e velas estão liberadas desde o começo. Navio é o jeito de levar carga de uma terra para outra."
+		""
+		"Navio pesado demais afunda: ponha &eflutuadores&r (Floater) no casco. Submarino não existe no Caeldun."
+	]
+	quest.691F5910EC22F671.quest_subtitle: "Create Aeronautics e Sable"
+	quest.691F5910EC22F671.title: "Navios e física"
+	quest.70B69B833AFBA33B.quest_desc: [
+		"O ano tem &aprimavera, &everão, &6outono e &binverno&r, cada um dividido em início, meio e fim."
+		""
+		"&eCada estação dura 2 dias reais&r, e o ano inteiro dura 8. O tempo passa mesmo com ninguém online."
+		""
+		"A cor da grama e das folhas muda, a chuva muda, e no inverno pode nevar e congelar."
+		""
+		"Para saber a estação, faça um &ecalendário&r (receita no EMI)."
+	]
+	quest.70B69B833AFBA33B.quest_subtitle: "Serene Seasons"
+	quest.70B69B833AFBA33B.title: "Estações"
+	quest.7180B03699B39AF0.quest_desc: [
+		"Os blocos de &eloja&r (vitrines, prateleiras, máquinas de venda) vendem e compram itens por moedas sozinhos, mesmo com você offline."
+		""
+		"Monte uma loja com o que a sua terra tem de sobra. É o jeito mais simples de comerciar com as outras terras."
+		""
+		"O &eterminal de comércio&r mostra as lojas de todo o servidor que aceitam vendas à distância."
+	]
+	quest.7180B03699B39AF0.quest_subtitle: "Venda sem estar online"
+	quest.7180B03699B39AF0.title: "Lojas"
+	quest.7AAC2107F6A461DD.quest_desc: [
+		"Uma colônia começa com um &eacampamento de suprimentos&r (em terra) ou um &enavio de suprimentos&r (na água). Coloque-o onde quer a cidade."
+		""
+		"Dentro dele vem a &eprefeitura&r (town hall). Coloque a prefeitura para fundar a colônia. Ela já começa com &e4 cidadãos&r."
+	]
+	quest.7AAC2107F6A461DD.quest_subtitle: "Acampamento ou navio de suprimentos"
+	quest.7AAC2107F6A461DD.title: "Fundando uma colônia"
+	quest.7C306E81A214C828.quest_desc: [
+		"O &eblaze burner&r é a fornalha forte do Create. Ele precisa de um blaze, e &cos blazes só existem na Burning Isle&r."
+		""
+		"Com ele vêm os canhões do &eCreate Big Cannons&r e o resto da metalurgia pesada."
+	]
+	quest.7C306E81A214C828.quest_subtitle: "Fogo vem da Burning Isle"
+	quest.7C306E81A214C828.title: "Era da artilharia"
+	quest.7FAD36D671A4741E.quest_desc: [
+		"Comida &cestraga com o tempo&r e vira carne podre. A dica do item mostra quanto falta."
+		""
+		"Fora da despensa, a comida dura &c1 dia&r. Pilhas de idades diferentes não se juntam."
+		""
+		"Na despensa ela dura mais: &e2 dias&r num &earmário&r (Farmer's Delight) e &e4 dias&r num &ebarril&r."
+		""
+		"Plante, crie animais e mantenha a despensa cheia: estocar demais ainda estraga."
+	]
+	quest.7FAD36D671A4741E.quest_subtitle: "Spoiled"
+	quest.7FAD36D671A4741E.title: "Comida estraga"
+}

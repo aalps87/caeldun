@@ -1,0 +1,113 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "itens"
+	group: ""
+	icon: {
+		id: "caeldun:diamondium_ingot"
+		count: 1
+	}
+	id: "5ED36EBC6C9718D8"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2B928529666A56B2"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "caeldun:cooked_trout"
+				count: 1
+			}
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0F3ED9E6EB9D9892"
+					type: "ftbquests:checkmark"
+				}
+			]
+		}
+		{
+			id: "2CE2C307B1C5AEC0"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				id: "caeldun:hardtack"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "62C1D3BFB5FC6D46"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"2B928529666A56B2"
+			]
+		}
+		{
+			id: "5C65073D061D2002"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "caeldun:braeleaf"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0B33A3FBE3DB1EA5"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"2CE2C307B1C5AEC0"
+			]
+		}
+		{
+			id: "6674C7E8FDCC6394"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				id: "caeldun:diamondium_ingot"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "079880E1B5EC3173"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"5C65073D061D2002"
+			]
+		}
+		{
+			id: "34313135E305FDCA"
+			x: 0.0d
+			y: 6.0d
+			icon: {
+				id: "minecraft:knowledge_book"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "59E070E94E7C2E60"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"6674C7E8FDCC6394"
+			]
+		}
+	]
+	images: [ ]
+}

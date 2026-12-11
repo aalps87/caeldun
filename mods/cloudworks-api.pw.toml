@@ -1,0 +1,12 @@
+name = "CloudWorks API"
+filename = "CloudWorksAPI-1.0.5-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tcetgI0m/versions/yxbzWnNK/CloudWorksAPI-1.0.5-1.21.1.jar"
+hash-format = "sha512"
+hash = "7a4aaca423a184d46eed17e3608eb581d8228dedfc1d0b72d62c4268cbd0400a072103c230d78668563e531039548bd270682db05d02b8882d9dd7b7dfb6ae3a"
+
+[update.modrinth]
+mod-id = "tcetgI0m"
+version = "yxbzWnNK"

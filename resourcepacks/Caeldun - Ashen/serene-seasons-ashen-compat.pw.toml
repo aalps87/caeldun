@@ -1,0 +1,8 @@
+name = "serene-seasons-ashen-compat"
+filename = "Serene Seasons Ashen Compat.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iaqwO9xy/versions/iNfmSJkO/Serene%20Seasons%20Ashen%20Compat.zip"
+hash-format = "sha512"
+hash = "76118454bb2294207fb9bb9d11418e9c9c0d555e4ed662d4827d0884f9c5b9a1e022278fb4f5502dbf93cc4610481ea8d72f4001e1fe812e6c1c2fe05d9596ef"

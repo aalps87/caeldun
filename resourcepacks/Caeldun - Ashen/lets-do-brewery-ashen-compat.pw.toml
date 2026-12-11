@@ -1,0 +1,8 @@
+name = "lets-do-brewery-ashen-compat"
+filename = "Let's Do Brewery Ashen Compat.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6ksoEv0C/versions/8T4ckdHp/Let%27s%20Do%20Brewery%20Ashen%20Compat.zip"
+hash-format = "sha512"
+hash = "c53ad09cfa8097207c646b5825749b0b7aa74da47229dfad8358ad05087d7d606106f68eba8a63b96c9d46537c0ad921500894351a3174597b25c94b3cfb5d48"

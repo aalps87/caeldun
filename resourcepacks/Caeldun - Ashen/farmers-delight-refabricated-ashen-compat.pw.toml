@@ -1,0 +1,8 @@
+name = "farmers-delight-refabricated-ashen-compat"
+filename = "Farmer's Delight Refabricated Ashen Compat.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/dd3llRe9/versions/6AYL7JGD/Farmer%27s%20Delight%20Refabricated%20Ashen%20Compat.zip"
+hash-format = "sha512"
+hash = "7e57f622ae60fadf4444f2b370bf8a79e9399b87061e5f0053b211d74776178da5b4779044baba930a21657dd6db7876607f955169a2c902cf89e3c1a54a2129"

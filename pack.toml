@@ -1,0 +1,12 @@
+name = "Caeldun"
+version = "0.2.13"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "76ab990dc7d8c807e29bd052ac801e2468c8b16e77b7ea0d980fa568c7aa2dcd"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

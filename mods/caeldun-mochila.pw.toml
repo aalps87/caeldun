@@ -1,0 +1,8 @@
+name = "Caeldun: mochila pela metade"
+filename = "caeldun-mochila-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/aalps87/caeldun/main/mods-proprios/caeldun-mochila-1.0.0.jar"
+hash-format = "sha512"
+hash = "dd2330ada73718746769a8d2ed61fd15af5d32f4d5c59090adf870a574ce0f3e255fc3de3fabf52ee3635f4a72ee3fcddd7ad54b0c4db7624bee31836e20bed2"

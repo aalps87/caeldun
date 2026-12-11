@@ -1,0 +1,12 @@
+name = "Encumbered (Player Weight)"
+filename = "encumbered-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TgzFvqFZ/versions/i9FA4wYi/encumbered-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "6a86d3c0d6171e53387ab1b4f5cc6bafa72e759608b3fa6f1e593773699f84ad1f16b5a38603d5157f6e562e8a8b775d087634ab4fbcb6f4bc87782b818559f4"
+
+[update.modrinth]
+mod-id = "TgzFvqFZ"
+version = "i9FA4wYi"

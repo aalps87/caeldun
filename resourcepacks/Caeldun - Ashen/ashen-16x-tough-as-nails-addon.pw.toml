@@ -1,0 +1,8 @@
+name = "ashen-16x-tough-as-nails-addon"
+filename = "Ashen 16x + Tough As Nails.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/gw3imKg1/versions/5vG4Olus/Ashen%2016x%20%2B%20Tough%20As%20Nails.zip"
+hash-format = "sha512"
+hash = "4df4df13e2626a9b01e76cd4e6fcc10a6a4b18b381c3a1ac5e6e913acc9d7dc1720ea4585fa54c5e9613124b54d20666ff6f85c68475602a755aad63b5f1c357"

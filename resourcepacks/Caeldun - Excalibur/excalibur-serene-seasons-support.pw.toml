@@ -1,0 +1,8 @@
+name = "excalibur-serene-seasons-support"
+filename = "Excalibur Serene Seasons.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6MVgyKAh/versions/W70lRYhe/Excalibur%20Serene%20Seasons.zip"
+hash-format = "sha512"
+hash = "84458fc70dbd761ece2940e6ef1bb881d61aa20da66667fd5121686960d9fd84eb3401125a9ce7ff725581acea6fd01604b57509053de3e82e551e466a29aba2"

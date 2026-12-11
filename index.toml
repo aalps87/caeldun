@@ -1,0 +1,933 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/corpse-server.toml"
+hash = "ccca6ca427eb813e81abe951caac1c37c8acc3fc55ba848eaef6bd2b303730c1"
+
+[[files]]
+file = "config/encumbered-server.toml"
+hash = "ff59b31bac907ff793697e9ef909fe1d36c022a6d9b652fee98bef7f41207bb7"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/agricultura.snbt"
+hash = "c5182ae8f03641260db2955f3d2f3bd6359b93978b9457b49dcd66217afa9789"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bem_vindo.snbt"
+hash = "0fc1b5719d4444d3a225be949e2bc5a66b8639e01b51ed02cf8c8f17b74b8d18"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/colonias.snbt"
+hash = "53647dad0f3d36fb311afbacdc40b607776d9a52bbc42b58d0239cbb3e21494b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create.snbt"
+hash = "60a5c4ea3264e1338e869a396c534af443688509b4720b229c9813bc51b3dfea"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/economia.snbt"
+hash = "7dde301d9a30d1333d5ed832aab52f69a35837ab9b5fbd91db1c3c319dbfa533"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/eras.snbt"
+hash = "6cdd404069a9316e5b3c3248202a3acac4657b2711da449a4bb0de89ac314147"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guildas.snbt"
+hash = "0d1eb2d6f984d4f21d8b075892b74ed887890e799a3eaf7f58aa7cdc0384d971"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/itens.snbt"
+hash = "04dc7cf7241637738d8740464e3ffc3669eae76fc87615811fb29062002f2f1b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/sobrevivencia.snbt"
+hash = "b722838fc2c9e7230e75ce04fb7108b2906f5b88cfdab388a00314eb90adb530"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/terras_recursos.snbt"
+hash = "a17cf8aeea8bc8fdc453344dd0826a85d1e35c1bb135cc460345579efec98391"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "491f42152d1245b0779d10b9b70130937aa5e050840dcd557c7c1431ce992de9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br.snbt"
+hash = "d39c893aebaf9bad33758ee02446e1c8a3b5ed83cb6826a8b405b57d56509101"
+
+[[files]]
+file = "config/opac_warfare-war.toml"
+hash = "643d4008b80dfd5a0ba4bea60f69d5d4d1194d66cace23c01be9688ffcf4b685"
+
+[[files]]
+file = "config/recruits-server.toml"
+hash = "a301b4331b44b8b2c41ea7db42432ac5e5ca2bfbc153dd0c179a596ab56bfe17"
+
+[[files]]
+file = "config/sereneseasons/fertility.toml"
+hash = "722f7545a5a592f0aed25ae8dd0a4f53f7abaf0bb53da96417d87e9096e75631"
+
+[[files]]
+file = "config/sereneseasons/seasons.toml"
+hash = "1ed7c3a7da0042ea92b4b436778a590ed3cf03c452ed37dd0f8cb4fec87fb174"
+
+[[files]]
+file = "config/spoiled-common.toml"
+hash = "ff2b15b89cf60929f3c7c61e601bdc10d3655c95507af563aa12f697eaf52be1"
+
+[[files]]
+file = "config/tectonic.json"
+hash = "b3ea0e9b5d942184b7588feb593911d0ed4160795b9fad9e44922ded73b5eb2c"
+
+[[files]]
+file = "config/terralith.json"
+hash = "cb8a5d8613fdcc2316654d573c1c06220b5db35802c8837f2dd4a11f1767bd4a"
+
+[[files]]
+file = "config/toughasnails/temperature.toml"
+hash = "3cba641f1b0c441b369ada5673bee301fcd9c90b4c8f2538b873724d63239c2c"
+
+[[files]]
+file = "config/toughasnails/thirst.toml"
+hash = "687fd1fd0c5615bcc376800cd03d3c06060d8cafd2bbefe1fbb36956d9a17da0"
+
+[[files]]
+file = "kubejs/assets/caeldun/lang/en_us.json"
+hash = "aef151ce6755784304b5c8728eb120196c99a2b8e59a4cbaad7d2cc76628e7d7"
+
+[[files]]
+file = "kubejs/assets/caeldun/lang/pt_br.json"
+hash = "e23c8805502f453ab6f2d5ff428bc0a852314b889b1010668796e44007457bd4"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/block/bog_sand.png"
+hash = "df2e456071c0f0e363f3e9c2d6edf727f1c1465408c4afef4bdb81713fdac07c"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/block/cob.png"
+hash = "f46f85c330b061600224504afa9aa10ff4e6479052dee0da9fb01b50d38b28ed"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/block/deepslate_diamondium_ore.png"
+hash = "c6a797fefd62d071cb75611327e8156ffe683f70186f949a0d1acaf17a85e20a"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/block/diamondium_block.png"
+hash = "4b7ebe1b9f68f9b7842fbc3f0c544411509178f46181366c2b7289f559c6e9b9"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/block/diamondium_ore.png"
+hash = "02213c262b7b94162a8ddd387a7d11db6cc7b9d5ef16bcc69a887af711782908"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/entity/horse/armor/horse_armor_diamondium.png"
+hash = "4492550bdd2f75377aa06c5023b0c31c2e0aa6eecaf1ec111b022576a96f3739"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/blubber.png"
+hash = "c06b3b8b72e2f11ca6db31469921c6ef85fde4c962bfc789e7b366b1160b3a83"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/bluebell.png"
+hash = "2afa0ce4bb287a14296288827900f9640a751feb7aa3d8ddb63279ee2aecbabb"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/braeleaf.png"
+hash = "601d34f6aa46ef9ea29d0080b1292f940b34d7f6b36fa318516b51e707530498"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/braeleaf_roll.png"
+hash = "5edd61f0b66fc89d93f3c23454ae400d18cd4f4f3b144ec8ba0f89302bf12786"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/brown_slurry.png"
+hash = "60eeffe64ce220b6eca996af9ebc9162a654ca2e006332bd70e6b6ac764f1724"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_bullfrog_meat.png"
+hash = "0b8221e5436e840364abfac403c72aa0fda05f2f282bb155f0a48f848cce0bb9"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_dogfish.png"
+hash = "6dfb56b30c8167353d626bf5d26e3ce27ed5f9dbce5e39b067b568a1255ca3f1"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_gurnard.png"
+hash = "4d0e454e35bc2c1d1908b10dcfba6d074c029123b7061944d96b1866d4fb15ee"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_horse_meat.png"
+hash = "0108db8419d568ab44107d5832c7dce3749519a8ee86c3674522318b24c59394"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_mackerel.png"
+hash = "cdb062e05929fa5952103a80eedd282964ad2888995ebda1eda5f6f3f9b31b35"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_perch.png"
+hash = "d29e46bbc3e6d513ad451ca704ede5c995046e741601d9484ac3850877af12ff"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_pike.png"
+hash = "98695373bba432a6f45d94bafb67382ac3da2f036422acb68e9b73582be2323f"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_snail_meat.png"
+hash = "9a815450943ea1f9759914ea15475bfb3333d737c9f00dd76b3785641e0affca"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_squid_meat.png"
+hash = "35ac42318946214ca8cae9f72a2c404991a1b34e3dfd0c68562fa3d08f563422"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_trout.png"
+hash = "3a75ce592e793e14f344e97dafc67e3d99cf3d22f42cf08f917253fb11d04667"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cooked_wrasse.png"
+hash = "0e142a48c9720365559c1d82bb400e98a25ae5570d0a53edf447a2584045bfb9"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/crystalline_tear.png"
+hash = "19a2c487f24012866e158f441f5856600d44fd614055fe3e43a3084ba09271ee"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/curdled_milk.png"
+hash = "83357ce43251c06e155fa3e27b7060e26cdf22b68d7b7596952d342b66c53f28"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/cured_braeleaf.png"
+hash = "d39c24c59cbf57d7af63f53fffeccd3b251b2306d68a9eafbdb33c842a8e4409"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/dark_slurry.png"
+hash = "cd42de34bc80bf9eff501a19bd34a4db6dc4aca696b3627f9d7762f1f8c7593e"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_axe.png"
+hash = "326282488e425de4027d0d3b0630cab47aa9b281b6c66a2de24d6e6f0a06c9d8"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_boots.png"
+hash = "2a1869c1e1ca8a4f6fd1cb0449cb4a7fda2f550aa7bd743fbc8bb1f347ebcbb5"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_chestplate.png"
+hash = "589cc8548ae4d24803ccfa44141e66aa7c153b8169286052a8a041ffc3cda9f6"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_helmet.png"
+hash = "56237cae6f0faf91a265d941d315984f26d36e7a2150301b93d31d0dbc812612"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_hoe.png"
+hash = "26d666d9e1e760bae27aca3c306fa6ad666a3819df3bfbaa5c4b6f5a0a06b44a"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_horse_armor.png"
+hash = "fcba23e01743020cfdeb02d461fd562684836a57c6de18760a0a277dcd8221f4"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_ingot.png"
+hash = "2b808ae85bdf54693ae929199a3044a693ebc59b8992ae6c98858ecfee2448bf"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_leggings.png"
+hash = "75ec52c92cb23f76cd8e44ee045b7dcbfbff23892910b70c211293e956f41105"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_pickaxe.png"
+hash = "53c1560d37560c4b76186cfb18a8525da3b7f4d43b27e96622526ee16bab6a52"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_scrap.png"
+hash = "bd68373abd388227129c30a54a3cf755ec382eb49f4de5caa3f3212301b819b1"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_shovel.png"
+hash = "a73bc0d391a41da4319b2000487075721e87d9170fe3bb721a18ea51d85eff4a"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_spear.png"
+hash = "b9e85e3a67a9a162418c127eb6ae816dc8f7fd88bb7868295831470743e5f176"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/diamondium_sword.png"
+hash = "fde824a73a1cb06cb30edefe32334400d4033f96a555732d12727a933708623e"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/foxglove.png"
+hash = "c174da2acbf82a0308c1ca07254e172e8989c610eeb12400388b411bc8ad8647"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/glistering_marrow.png"
+hash = "7f1f7e0f47cf22f06f97d43629d34d860067738fb71c13b25c7b7858de6bf541"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/golden_slurry.png"
+hash = "0514ba49f77918db5615c3bed41fc5a42f57501b658572d8e2b865fd71f95947"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/grain_slurry.png"
+hash = "86dc5ddf1c19938f65f3131fdbf8c24a7ca89edaa4d0887bf7a57f6b467a5421"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/grapes.png"
+hash = "1e28c46402d4e45bb430e86d165f7ad64a1997b137d61be5d611bfa027d64433"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/grapevine_cutting.png"
+hash = "60d3963600a697eb8eec24177af338d4b378681886e22df4c1d7f76924dbb457"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/hardtack.png"
+hash = "6ac32db3744ee8d4222bf1fffbc4ced21af7fb8297755396e352b1111ff25d89"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/hazel.png"
+hash = "56533f3a990e8fb14b7e43a502af0fe098fa7570c065eb6b755ae52a7c64652f"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/lesser_celandine.png"
+hash = "71e6cb0af227bf5230acda5b811684d3afd7d53e7e823803863a311028c712fa"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/light_wine.png"
+hash = "f34ee3d373ca49e0c698e87ad2d80e43ed54112d733beaedf5ffcb9178532510"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/lit_braeleaf_roll.png"
+hash = "40e8c07d23a7a3b6dfebd0b7f3ee5f927f8649b4357d7b3705afbbb1fb9793f0"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/marrow_chunk.png"
+hash = "e3294423907c3d6bac7ba630c3b7db6cc48fb04e8b909a8265e5acae8d21300c"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/marrow_seeds.png"
+hash = "7304be6fbdc3bf5940b5d3fa41d687895ab7db29c84c0245c16bfa4b9869256a"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/molotov_cocktail.png"
+hash = "556cb3b7ab996b03a4f5e93bcb5fdc5b23383ddf178e69c14e3db8eb7970c510"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/mugwort.png"
+hash = "08dd16fe4b8e778759c13d64b58ffd52c0785addec3c99fb0b1d491c989b4ba2"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_bullfrog_meat.png"
+hash = "387b09087de9d1d71da85f3f75e60021616ee4c38e19db07e1267991a7fa1df9"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_dogfish.png"
+hash = "07a978d64b9a53546a29bcc767883054567d43a52d7095005d5e66f4b221ee4f"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_gurnard.png"
+hash = "0409e3d6d090e9d37b9f8b56576d955ecba6cd62c2f819509b3e46d13dac0701"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_horse_meat.png"
+hash = "869613a4f7857c127aa8593077a9bc4ec36b0aa763d81da397750db04fc078a7"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_mackerel.png"
+hash = "f4d0e16f422dc1115fa2082d4b20d80d1aa82c693a6989d74d68f952ce9ff9a2"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_perch.png"
+hash = "b66c03626fe618a0fb6fcdf4ed84e418239e951a507fd681daf1104261998018"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_pike.png"
+hash = "3bdca522579ddd7e5909be8720a5ebef2fe5df89d6b003e3e1df6a82ea88b22a"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_snail_meat.png"
+hash = "bf494ec4b9626b59d1a3c6f453d2cf72828716b82f7fd6b7f73d63ac1f7e974e"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_squid_meat.png"
+hash = "76e82bcbb60b88a1cfb3a595905d3f70ae248e81d1634b74ee1e9a3300d71d02"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_trout.png"
+hash = "b8795613794146b9ead82c60e39f8a6c2e4bc76f2fb48decff3b05d25e1325b0"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/raw_wrasse.png"
+hash = "8816924e6c1ff59c66d046c7b74cda2a92c0bc3c82e1daf5743b7f1afd5918a6"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/red_grapes.png"
+hash = "7a986671a879c4985a26ba1498b1ed7fe858ded7379f3b3c9928798d34afac4b"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/red_slurry.png"
+hash = "02b7ada7d03218808190c72501f7d60c6ba8a241ed6915b12462167cdebb3783"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/red_willow_cutting.png"
+hash = "bd2cc39d0979fd902edac857d579cf58eb35f74b56c21e76a85db7b528094493"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/salt.png"
+hash = "93c4f3689e7221899bfc5324fdee82eb38452cbaff2ad4f189b7ca59009cf2c7"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/salt_water_bucket.png"
+hash = "4b74276b32a5151c153c75ac33c8a76fe5dee8a5f7699081e0819943acfa8146"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/thrift.png"
+hash = "3e904739694a3b684c9e923775d46245f6a83d1829f1022034b0da45ea5e12b1"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/white_grapes.png"
+hash = "5ccecb0a6999d97b0df78207c49b9ee818d4e18f1cd672c4fc1509a8303de91e"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/white_slurry.png"
+hash = "5e667ebc7880d65d2d5224904c216ff3fe83c556d49075905a401dee9a08bc3a"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/wine.png"
+hash = "db870153dd55bc860df1663142295c770b6e8509a98998fc4b0c68b4683c75c4"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/item/wood_anemone.png"
+hash = "c37508af8d960765bd97687fe5c981d5bd260a751d571a064b6465fd1a87901c"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/models/armor/diamondium_layer_1.png"
+hash = "47c9604c6fec2679058bf92b9cb236cfcc7c3f181f34d11b36e476e0f9727932"
+
+[[files]]
+file = "kubejs/assets/caeldun/textures/models/armor/diamondium_layer_2.png"
+hash = "502db4ab0e670137e9ad5fd88cdbc64d715c0d199751f86d78193bddf34b513b"
+
+[[files]]
+file = "kubejs/config/caeldun.json"
+hash = "b221c269e79eac34c3bc54278030cb66109e794dbbf2678ca9da36439ce07bfe"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/ametista.json"
+hash = "0f78a21d942776648e36260206d9773173146d8f304d66a3582b79b14e917cfc"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/aveleira.json"
+hash = "a07266f87c89454a4c9a9c78950c323db2338821ba5279104454c3de8e6bcac4"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/cavalo.json"
+hash = "f51aa6af2498c070e9a3e67314fdcc1fc03c3e589bc2d49ab2b6d9f6d0561177"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/diamante.json"
+hash = "f8a5e67b3fa86b649a0b61a9fa44c0b8ba986fd8755e2eb640ae230a41b9b86f"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/golfinho.json"
+hash = "fcdedf51a9165fde4fc41799d551c536741b09ab38b0be97e937358b571eb34c"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/grama.json"
+hash = "8e1159eea2577186849c66ce57327c9431b9b76a77bf779a7af82eac669316f3"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/lula.json"
+hash = "15403010f30585cf4272eb891a7e157f20ea30ec13ebb6be4b5bbe8c2b2ebaf4"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/pesca_doce.json"
+hash = "d38179687d02779d0abdce6d9056690a99a1bfda13c8b9db59a69dc388d73b1d"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/pesca_mar.json"
+hash = "99b469f9c80b5fafa598b05e6ca334b952f14241b648530d9a033c18c29b53a4"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/salgueiro.json"
+hash = "09363326ab9651aae4c267b5b2ee72904064e376727447766b56f50da6ca0a6f"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/sapo.json"
+hash = "617790f83971cbf64f565766b45f6fb74289f1d7c4f3275d3d6e13fc1c10973d"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_modifiers/trepadeira.json"
+hash = "b0e7bfd51d710c5fedb114cf821b6f916cd41913965d5fb08da757daa011ae9b"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/ametista.json"
+hash = "5ae911cc0d44e9a98c3858fbc2bbee09eab807fedf3a127b7380603d25879a38"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/bichos/cavalo.json"
+hash = "8c7b795e6c13a571ce66b1a462132629cda50133557c01fb098fb9ddc672881c"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/bichos/golfinho.json"
+hash = "d9d134a7465ad1d27646b132164ec16986fb2a4ff7ddd5d9404d9c8fbc8d066b"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/bichos/lula.json"
+hash = "7635a799b65c4aa4d8e474c28fe9b713b7a95fa96cc00529457ed7f3bd705410"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/bichos/sapo.json"
+hash = "2ecadd5779aaed2aad327703e41641021e491d1a67757b095c3778589922d4d4"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/diamante.json"
+hash = "6e3dfcaf606e7124b9f6d5f04025f473f0954c25be59376f6c0c0b750734844f"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/folhas/aveleira.json"
+hash = "1ca3491b87151be0b5f80cc7ee16cd850a3cf386c0d78bd851ca2dbbc60031ea"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/folhas/salgueiro.json"
+hash = "a070434b2da70dae0c4745a6d562e87896f50b4a9997af67b8ca426a4f77eb87"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/grama.json"
+hash = "12f45beb08147404c208568a2e4dce06d924c5d57c647f587b81c001054fa627"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/pesca/doce.json"
+hash = "c53450bc80ff1def58f69f4f55594d0ebfa0a761c041535f6f3ff11546fdb7fb"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/pesca/mar.json"
+hash = "10727b7071b5f85b9277b95a8dea40f2b7a9441fe457c928712ee0eb430b44d5"
+
+[[files]]
+file = "kubejs/data/caeldun/loot_table/extra/trepadeira.json"
+hash = "ae9b328ed672baffd7a494ebca057c75ed8264176e8d6a1f1e368393775384c1"
+
+[[files]]
+file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "3f7b42fe9f50ea1d5fbcd3e6c851d42ab14331a87146451b3f124531083c2092"
+
+[[files]]
+file = "kubejs/server_scripts/eras.js"
+hash = "fb66038788c3d1339aa4a2d80915b27527b34b8ca65baaec6828f625a9fe2902"
+
+[[files]]
+file = "kubejs/server_scripts/receitas_settlers.js"
+hash = "09d17fc0f92f6dda2b7a6dd042e90b0d2ab61b45c97b11175c2caa0399c3a0ec"
+
+[[files]]
+file = "kubejs/startup_scripts/itens_settlers.js"
+hash = "6c2e0cd9d06ae52c8aa1afa305857152ef001722f3a7349aae41d9ab4d04200c"
+
+[[files]]
+file = "kubejs/startup_scripts/plantacoes.js"
+hash = "1007a48e75821f1962d4974a88b119780f1084b3cbdecf5af27cff91ac5cfcfc"
+
+[[files]]
+file = "kubejs/startup_scripts/terras_aviso.js"
+hash = "ad0dd7d7510fed69cea0b07c686d84b5e67bf23cb46070f0b3b8d9a27075a6cc"
+
+[[files]]
+file = "kubejs/startup_scripts/terras_minerios.js"
+hash = "a98dcb0bdba181c7629861164d8c099336b68c4505d42709a63b253a5ae0f095"
+
+[[files]]
+file = "kubejs/startup_scripts/terras_mobs.js"
+hash = "253215fc2ee8109d189a2b3941084e0f8c22d6dee9a4d98dbea9bc4847a1954c"
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "c92e267b20cfa100ee167fb9ba77089ae254c997c036e4ced561a90239400eb9"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "4c1a0e9cc671e3f4e5c29922ced59f8f791e52e927eaa2526a01ba6e1cba303b"
+metafile = true
+
+[[files]]
+file = "mods/blockui.pw.toml"
+hash = "bcc0479dfa1139dfeed7cceb313f5038b32ae568f5548f0456fc671958fb92f2"
+metafile = true
+
+[[files]]
+file = "mods/bluemap.pw.toml"
+hash = "0feae4b916b4023aebdba81d928b7879f9937f93130c0b90d5e9203bf0a8f53b"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "d1a2a0c0bbefc267a890af171f2d2a407d99d97f2c98df9838708ce0f9ce8ca4"
+metafile = true
+
+[[files]]
+file = "mods/caeldun-mochila.pw.toml"
+hash = "1ec0a924421a5422d2b32fec5f236218e0e9a0975f1de59ff8e152e47fbfd612"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "a23c46daa4706cbfc2852f782893708a1ebe4ed2c27a635f785c515a159af568"
+metafile = true
+
+[[files]]
+file = "mods/cloudworks-api.pw.toml"
+hash = "764d3dfdcefb161003110948ddc3b44770d850302fb172be6dd3c541b5d31b94"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "8a48b9aef277dae61c31d6846fa92d85da9dd0ff07b8b51acbc8dbc27bbf9211"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics.pw.toml"
+hash = "bb766164c5698cc33aae154098b41f46d28d12c36a1f699b491c8d47cd2f8fe9"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons.pw.toml"
+hash = "e3aa9d25a0a47f060682d36e251a39f243cfa535563de8707cca20b17015bab5"
+metafile = true
+
+[[files]]
+file = "mods/create-deep-seas.pw.toml"
+hash = "fcdcc253b2f6385e1df1db7b18030690a32d0c2204baee9104db163c0ab02e74"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "067a87c37ba756516d5461b9c356130bbfa91a69b835f8e3738e218f9a5ed707"
+metafile = true
+
+[[files]]
+file = "mods/diet-appleseed-edition.pw.toml"
+hash = "1bdbc9a2c2b6df38aa9ccd59b28c99383421faafb6a0779886de60067efa189a"
+metafile = true
+
+[[files]]
+file = "mods/discord-integration-di.pw.toml"
+hash = "e94176c177415827af7644d83f5a6968d92ea907813ea09766f1ccff1fb619f5"
+metafile = true
+
+[[files]]
+file = "mods/domum-ornamentum.pw.toml"
+hash = "2711ac8bce74934ae3207263e4e3e8b173fc3888c291ba8d4d63bae472fea2b1"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "7234ab2d10c1f9379ee605b6491f0469842a7d4ad8604faba056613aa0fd9c49"
+metafile = true
+
+[[files]]
+file = "mods/encumbered-player-weight.pw.toml"
+hash = "d39fc7bae657487c4610e42afba29c29b6933d762dfd2119dff9df53d57acfc3"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "cec1d8474c6e75732ee011834af11bed2509cc353c9efa3ff95b0d1b7037cdc0"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "45e950681a1245edaf39a4b9bb60f74e646424fb9a451fddf5f8d72547b7092c"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "5a8259b2b2d862f163efd7d862c941bf7c140631c993b73c19badf2486981136"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "9eb90b689acf910b85ed636870deef8589aa00c002d29919918ffe2918c2443c"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "2a79a38e8e84ebd84a269b1db70027b15d4e8f5affaed630a88ee19c6a9a1d3e"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests.pw.toml"
+hash = "a3b1048142f90c1bffaf0700b12f54f240c2fcbe6bf8b785ae9ca8b29deb8d14"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "62835956f659455ce590897f8bce0ecbad4354cd92fd985547bce2b08932c626"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "167366d66c040b31070ffeffeaad2c8f2604d039669c01569843e8f2be8eec15"
+metafile = true
+
+[[files]]
+file = "mods/gold-panning.pw.toml"
+hash = "a7a9fd1b740774388c82c9f3490e4fc17f44e9be3f344de46e094e662a540818"
+metafile = true
+
+[[files]]
+file = "mods/in-control.pw.toml"
+hash = "3f540894a023ed7c760178a101e6ed95f9189af4fbd40822141a1d2690656030"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "5e5949e5d206854e3e40c6c4f3e27db0534df7eeb7c7a64ab177408e7a34fd63"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "4afde45f2c8e5f281f6631255e1124239d0b473998cec9c37d60d5069efbeac4"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-brewery-farmcharm-compat.pw.toml"
+hash = "d561166dc6d13f7e4dbfb1b43097d583b9c680168d66d20afd1f857b39a149f7"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-farm-charm.pw.toml"
+hash = "5ef7808cc570b40cb6c30a6869a4e8393815290f8199028d074d2b3c471f0a34"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-foundation.pw.toml"
+hash = "f4d367486106bb61013331112a3d52b4ddb0b77b1b97ed0fe304363ccbc6439d"
+metafile = true
+
+[[files]]
+file = "mods/lightmans-currency.pw.toml"
+hash = "971e3fe0c9156ce20eb18f2804077c1632ac87cff294cb1585924312bfc38034"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "e73ef95e450c2dec3364011df3717c89d5c11d3f71aa915b634e030ab7429061"
+metafile = true
+
+[[files]]
+file = "mods/minecolonies.pw.toml"
+hash = "5d383e52f3b9053670bec6fbf1a86ed2ac2139ba87469cceb26e2ab18a778722"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "8f535b8107c191dc78e34288edfcdc7068512f60e7ed49716c77891ac995ab2d"
+metafile = true
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "0d298aedae7625052006c4cb3e0de09056e5074fcf3353ed00710e283c485ad9"
+metafile = true
+
+[[files]]
+file = "mods/open-parties-and-claims-warfare.pw.toml"
+hash = "f800f236294546ddec64a82876bf7425b08091cb8e31083fc81d75279161f744"
+metafile = true
+
+[[files]]
+file = "mods/open-parties-and-claims.pw.toml"
+hash = "1936c5c11242bb321961b63566a2bb69ba637a3d3e5994d6912d1a9b6ed85d93"
+metafile = true
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "8af1cb730d22444d812ec0c77acfebda98a6a66451d8595a7ae5ba520ee323e8"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "1a5d3971c793daf3f3d5b62eaf95575eadc640331187f695f5deff2944990d24"
+metafile = true
+
+[[files]]
+file = "mods/rpl.pw.toml"
+hash = "abf6c18c88d6622d3e50fe693a38b35137444b249d1154cf2400ae3fdc6119fd"
+metafile = true
+
+[[files]]
+file = "mods/sable.pw.toml"
+hash = "bc4dc367b41e578d1f8d12498227396e44590a601a348614f714eb56e26e2f89"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "5f29a94b683b562376e98ac67297b7b2d9de2510f50a846d82c8fb9361d3cd18"
+metafile = true
+
+[[files]]
+file = "mods/simple-burnout-torch.pw.toml"
+hash = "3e53a6404146f2531a998dcffab820454ba500bf3fd773a42cdf8e5fa8a3e226"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "256a471607d8441b8aa6e686900bd88114503b016369820cd877acac16b212e1"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "a8c458ebb9a371759c12bb2117414e21cf8c6aeeca84d2a59670476c50c4347a"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "0e6c35ce51dd4d76abce290e51b0f4c6bbeab0451e94e15e56a02b4de96f1fd6"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "95f8925ee21fc4ffc1bb8b1997aa3cd88bec0c1777486e961ac757677c10c0bb"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "79cd57ccfda56544daae2d18125b795c4f84f0d81a818d2f3df2a5fd44623d33"
+metafile = true
+
+[[files]]
+file = "mods/spoiled.pw.toml"
+hash = "70a4176c157234a36d35e6223fa4d2528b8d817950dafbde9ec0894aab8c2525"
+metafile = true
+
+[[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "ba67a9fd88e46981e489a21da8d2a5deba60784e85dc634331f6ff50ff8b11b9"
+metafile = true
+
+[[files]]
+file = "mods/structurize.pw.toml"
+hash = "3ba79a6f2a5f4f939ed3f123c0c4b6fc839c8a013ce3f066149e47fb6e7e10c2"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "85a947323cd58738b6f1d5c565c442d077dba86ae389238e3f24328f78c81b2d"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "9498988b321febf23c8c3b250d0377031cf95bd46cf737d63f64c8a2fb2f1347"
+metafile = true
+
+[[files]]
+file = "mods/tough-as-nails.pw.toml"
+hash = "af2bb8b878e2e801c90e20bf754437b066f9be3c74ded7cb717afb63ae0209c3"
+metafile = true
+
+[[files]]
+file = "mods/villager-recruits.pw.toml"
+hash = "92c7d93321ed399fc4aa6e6d87363e3bc33e903792c90a1a25d132fc082483d7"
+metafile = true
+
+[[files]]
+file = "mods/wescraft-desire-paths.pw.toml"
+hash = "63120b60b831ff3ef76739d3df095ad257811c305cb148dd23955344292e4f6a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/ashen-16x-tough-as-nails-addon.pw.toml"
+hash = "2df584e17c942b7bc67ca6fc1d63ec286d535a2cf40f118ee1cc4aaf07a4e4fe"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/ashen-corpse-compat.pw.toml"
+hash = "f804d88b49ec49954cf056d66aa4d99c37294980c7e36609b382936002390808"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/ashen-custom-mobs-x-fresh-animations.pw.toml"
+hash = "34c7f5cccb6844cc7ec4eb37c8f3a1fd158671b171804178c08307daa21b5ccb"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/ashen-emissive-ores.pw.toml"
+hash = "45b0c86b2028a3ede8ea15cb9b78c16be7d84a95857d519036862b532d601000"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/ashen.pw.toml"
+hash = "0c8ebaf304dcdda2d5d254ea79a7dee666e8a0ea0a68b5543e2ed1a548efe873"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/emi-ashen-compatibility.pw.toml"
+hash = "67a95ff30fba57840cb79c6a916bb9af6f2dea445d7d7f1f190aec969090e831"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/farmers-delight-refabricated-ashen-compat.pw.toml"
+hash = "2826a651bb78f131d4e3e49cb8c85bcb17a0162c9d2cec840e052df8ae1aa626"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/fresh-animations.pw.toml"
+hash = "6beddc0864325f6d2f65b5fbaee64c42873d375d77314a284c09184627bb7c7d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/lets-do-brewery-ashen-compat.pw.toml"
+hash = "9732bc57bc7061e852b747622b9c119fa49d678b7644a4536ccae090a912e6fb"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/packed_packs.folderpack.json"
+hash = "ee9835cc3075d4b5e9fcf7b23fd61042cf595decffbfb46cf5e188e31974e907"
+
+[[files]]
+file = "resourcepacks/Caeldun - Ashen/serene-seasons-ashen-compat.pw.toml"
+hash = "a266876cbc16c1f822a9eb6baab6e96907f836dc12560e1da9ac3c7a363ed1f0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Excalibur/brewin-and-chewin-excalibur-support.pw.toml"
+hash = "facd21ca69c4b8a750e0b022ee5dfb63e1e0c1bb8f1ffd922a0347825bb69ac9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Excalibur/excal.pw.toml"
+hash = "41f7d5a1858573d82b436a91869d100d9eccacf830a265a7077ea08f35cb7c4c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Excalibur/excalibur-create-support.pw.toml"
+hash = "afdad7b7616ce9ce6891181541b93f99afffd6315c6afe7ce714582a2f56baea"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Excalibur/excalibur-farmers-delight-support.pw.toml"
+hash = "f53fe0f04ace1bb58fd6c8b0b621d8511ad67bbc71a40e0b081899b1a4be9ea4"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Excalibur/excalibur-fresh-animations.pw.toml"
+hash = "29b9d1cbe3b4e456e8b51f317142bd9ed82a7da61a7858b4a5fa05e36fc83a6c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Excalibur/excalibur-serene-seasons-support.pw.toml"
+hash = "ffa441308a16c6eb568c373e834fc9b7415ec52fb71eba65df14c3054a8b1e58"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Excalibur/fresh-animations.pw.toml"
+hash = "6beddc0864325f6d2f65b5fbaee64c42873d375d77314a284c09184627bb7c7d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Caeldun - Excalibur/packed_packs.folderpack.json"
+hash = "e0712e227364370cd950a9131c24d1b32eee611891a1e7ad98328260aca0d908"

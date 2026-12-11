@@ -1,0 +1,93 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "eras"
+	group: ""
+	icon: {
+		id: "minecraft:blaze_powder"
+		count: 1
+	}
+	id: "08FDCAEC13DE053C"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1929116FEEFD765D"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "create:andesite_alloy"
+				count: 1
+			}
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0ABB8C848A33E46A"
+					type: "ftbquests:checkmark"
+				}
+			]
+		}
+		{
+			id: "09C2090984B00794"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				id: "create:brass_ingot"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "094517567978A792"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"1929116FEEFD765D"
+			]
+		}
+		{
+			id: "7C306E81A214C828"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "create:blaze_burner"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "002DCF4840190348"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"09C2090984B00794"
+			]
+		}
+		{
+			id: "1255E1663A28E341"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				id: "minecraft:phantom_membrane"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "38880B80F56217E0"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"7C306E81A214C828"
+			]
+		}
+	]
+	images: [ ]
+}

@@ -1,0 +1,12 @@
+name = "Wescraft: Desire Paths"
+filename = "wescraft_desire_paths-0.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kZ5VllWJ/versions/9tqeYp6e/wescraft_desire_paths-0.2-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "2a52cfb9915b0f402fba4625fc791a51cba2660d75aa08abfabd6480ca4a2ba6ecc96fe62f19650e55a9172d5c967b67d7ff85f27856426b913dc0eef081f032"
+
+[update.modrinth]
+mod-id = "kZ5VllWJ"
+version = "9tqeYp6e"
