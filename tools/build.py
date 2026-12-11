@@ -23,7 +23,9 @@ if os.path.exists(f"{ROOT}/pack/pins.json"):
     pins = json.load(open(f"{ROOT}/pack/pins.json"))  # slug -> version id fixo
 wanted = [l.split("#")[0].strip() for l in open(f"{ROOT}/pack/mods.txt")]
 wanted = [w for w in wanted if w]
-lock, queue, seen = {}, list(wanted), set()
+# mods nossos (mods-proprios/) não estão no Modrinth: ficam no lock como estão
+lock = {k: v for k, v in json.load(open(f"{ROOT}/pack/lock.json")).items() if v.get("proprio")}
+queue, seen = list(wanted), set()
 while queue:
     pid = queue.pop(0)
     proj = get(f"https://api.modrinth.com/v2/project/{pid}")

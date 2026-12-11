@@ -1,0 +1,19 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "caeldun_mochila"
+version = "1.0.0"
+displayName = "Caeldun: mochila pela metade"
+description = "O que está dentro de uma Sophisticated Backpack pesa a metade no Encumbered."
+
+[[mixins]]
+config = "caeldun_mochila.mixins.json"
+
+[[dependencies.caeldun_mochila]]
+modId = "encumbered"
+type = "required"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"

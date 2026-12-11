@@ -661,5 +661,19 @@
   "sha512": "27b2cfd8fc3e7628ecb1e65f6ca57297044914b897bb3b8ea03e99c550c6d116d9dc2e270124d5452802f545000933ebaa80cb23d894830e2a0410d05112f760",
   "size": 1882482,
   "dep_of": "dependência"
+ },
+ "caeldun-mochila": {
+  "title": "Caeldun: mochila pela metade",
+  "version": "1.0.0",
+  "type": "release",
+  "client": "required",
+  "server": "required",
+  "file": "caeldun-mochila-1.0.0.jar",
+  "url": "https://raw.githubusercontent.com/aalps87/caeldun/main/mods-proprios/caeldun-mochila-1.0.0.jar",
+  "sha1": "f65e37ff80c2e832cfaf15bd9baa735fe5aea44b",
+  "sha512": "dd2330ada73718746769a8d2ed61fd15af5d32f4d5c59090adf870a574ce0f3e255fc3de3fabf52ee3635f4a72ee3fcddd7ad54b0c4db7624bee31836e20bed2",
+  "size": 4112,
+  "dep_of": null,
+  "proprio": true
  }
 }

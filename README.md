@@ -79,6 +79,7 @@ Configuração (uma vez): no painel, em *Configurações da conta → Credenciai
 | Só sede, sem temperatura; beber com a mão | `config/toughasnails/` |
 | Guerra só das 19:00 às 00:30 (horário de Brasília) | `config/opac_warfare-war.toml`, `blocked_windows` |
 | Exército (Villager Recruits) sem territórios próprios: claims e guerra ficam com o OPAC. Limpeza de flechas desligada (batia no Sable e enchia o log) | `config/recruits-server.toml`: `AllowClaiming`, `AllowArrowCleaning` |
+| Dentro da mochila (Sophisticated Backpacks) o peso cai pela metade; mochila na mochila, metade de novo. Mod nosso: código em `mods-proprios/caeldun-mochila/`, compile com `build.sh`, depois atualize `sha512`, `sha1` e `size` da entrada `caeldun-mochila` no `lock.json` | `mods-proprios/caeldun-mochila/src/caeldun/mochila/Peso.java` |
 | Peso (Encumbered), comida estraga (Spoiled), corpo no chão (Corpse) | configs padrão em `pack/overrides/config/` |
 
 Depois de mudar uma config: suba o `version.txt` e dê push. O servidor e os jogadores recebem sozinhos.
