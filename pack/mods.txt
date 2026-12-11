@@ -14,6 +14,7 @@ villager-recruits
 lightmans-currency
 # --- sobrevivência (peso, nutrição, sede, comida, morte, tochas)
 encumbered-player-weight
+sophisticated-backpacks  # o Encumbered pesa o que está dentro da mochila (1 por item, como todo item sem peso definido)
 diet-appleseed-edition
 tough-as-nails
 spoiled
