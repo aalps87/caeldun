@@ -10,6 +10,10 @@
 //  - Pedras listradas do Create (crimsite, asurine, ochrum, veridium) só ficam na terra delas.
 //  - O trabalho vai numa fila com limite de tempo por tick (4 ms) e pausa quando o servidor
 //    está atrasado, para não piorar o lag.
+//  - Chunks longe do mapa (|x| ou |z| acima de ORE_LIMITE_CHUNK) são ignorados. Lá ficam os
+//    "plots" do Sable (barcos e árvores com física, a ~20 milhões de blocos). A barreira de
+//    marcação dentro de um barco quebrava o barco quando ele se dividia (dez/2026: um barco
+//    sumiu ao quebrarem a vela). Barreiras antigas nesses chunks são removidas ao carregar.
 
 const OreChunkLoad = Java.loadClass('net.neoforged.neoforge.event.level.ChunkEvent$Load')
 const OreServerTick = Java.loadClass('net.neoforged.neoforge.event.tick.ServerTickEvent$Post')
@@ -79,6 +83,7 @@ const ORE_CONVERTE = 0.35
 const ORE_ORCAMENTO_MS = 4 // por tick (era 12; o spark mostrou o servidor já no limite com 4 jogadores)
 const ORE_LAG_MS = 60       // se o tick anterior passou disso, este tick não troca minério
 const ORE_FILA_MAX = 20000
+const ORE_LIMITE_CHUNK = 625000 // 10 milhões de blocos: muito além do mapa, antes dos plots do Sable
 
 const oreEstado = { pronto: false, mapa: null, stone: null, deepslate: null, barreira: null,
   tipoEstado: {}, pred: null, feitos: 0, pulados: 0, mudados: 0, ms: 0, ultimoLog: 0, sujo: false }
@@ -221,6 +226,7 @@ function oreAvancar(level, job, limite) {
 
 const MineriosErros = { n: 0 } // erro num handler não pode derrubar o servidor
 const oreAtual = { job: null }
+const oreLimpar = [] // chunks de plot do Sable que podem ter a barreira antiga
 const oreRitmo = { ultimo: 0 } // hora do tick anterior, para saber se o servidor está atrasado
 
 NativeEvents.onEvent(OreChunkLoad, event => { try {
@@ -229,15 +235,35 @@ NativeEvents.onEvent(OreChunkLoad, event => { try {
   if (String(level.getDimension()) != 'minecraft:overworld') return
   if (oreFila.length >= ORE_FILA_MAX) return
   let p = event.getChunk().getPos()
+  if (Math.abs(p.x) > ORE_LIMITE_CHUNK || Math.abs(p.z) > ORE_LIMITE_CHUNK) {
+    if (oreLimpar.length < 1000) oreLimpar.push([p.x, p.z])
+    return
+  }
   let k = p.x + ',' + p.z
   if (oreNaFila[k]) return
   oreNaFila[k] = true
   oreFila.push([p.x, p.z])
 } catch (e) { if (MineriosErros.n++ < 20) console.error('[minerios] erro: ' + e) } })
 
+// Tira a barreira de marcação de chunks de plot do Sable (só a do canto 0,0 da camada mais baixa).
+function oreLimparPlots(level) {
+  if (!oreEstado.pronto) orePreparar()
+  let ar = oreBloco('minecraft:air').defaultBlockState()
+  let minY = level.getMinBuildHeight()
+  for (let n = 0; n < 20 && oreLimpar.length > 0; n++) {
+    let p = oreLimpar.shift()
+    if (level.getChunkSource().getChunkNow(p[0], p[1]) == null) continue
+    let pos = new OreBlockPos(p[0] * 16, minY, p[1] * 16)
+    if (level.getBlockState(pos) != oreEstado.barreira) continue
+    level.setBlock(pos, ar, 2)
+    console.info('[minerios] barreira removida do plot do Sable no chunk ' + p[0] + ',' + p[1])
+  }
+}
+
 NativeEvents.onEvent(OreServerTick, event => { try {
   let antes = oreRitmo.ultimo
   oreRitmo.ultimo = Date.now()
+  if (oreLimpar.length > 0) oreLimparPlots(event.getServer().overworld())
   if (oreFila.length == 0 && oreAtual.job == null && !oreEstado.sujo) return
   if (antes > 0 && oreRitmo.ultimo - antes > ORE_LAG_MS) return // servidor atrasado: espera folga
   if (!oreEstado.pronto) orePreparar()
