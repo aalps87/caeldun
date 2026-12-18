@@ -69,7 +69,7 @@ Configuração (uma vez): no painel, em *Configurações da conta → Credenciai
 
 | Regra | Onde |
 |---|---|
-| Minérios por terra (no mundo seed 17: o jogo gera os minérios normais e o script troca por terra na primeira carga do chunk). Os modificadores de bioma que tiram minérios ficam em `docs/so_mapa_worldpainter/` e **não** podem ir para o mundo seed 17 | `kubejs/startup_scripts/terras_minerios.js` |
+| Minérios por terra (no mundo seed 17: o jogo gera os minérios normais e o script troca por terra numa varredura do mapa inteiro, só de madrugada (01:00–07:00) com o servidor vazio; progresso em `kubejs/config/minerios_varredura.json` na host). Os modificadores de bioma que tiram minérios ficam em `docs/so_mapa_worldpainter/` e **não** podem ir para o mundo seed 17 | `kubejs/startup_scripts/terras_minerios.js` |
 | Nome da terra na tela ao entrar nela; com bússola ou mapa na mão, aparece na barra de ação | `kubejs/startup_scripts/terras_aviso.js` |
 | Blazes só na Burning Isle; ovelhas só em Fearnmuir e Dunbarra | spawns dos biomas, `gen_worldgen.py` |
 | Plantação por terra: trigo no Breadbasket (Rainlands 1%), abóbora em Spiderholme, batata e beterraba em tudo (Outer 20%), céu aberto, 70% por passo | `kubejs/startup_scripts/plantacoes.js` |
@@ -87,7 +87,7 @@ Depois de mudar uma config: suba o `version.txt` e dê push. O servidor e os jog
 
 - **Streams Reflowing desligado para chunks novos** (só na host, `config/streamsreflowing.properties`: `generateStreams=false`, `generateLakes=false`). O mapa já está pré-gerado, então os rios dele não mudam. Os únicos chunks novos são os do Sable, que guarda navios e contraptions a ~20.480.000 blocos. O Streams Reflowing travava a thread principal planejando rios lá (dez/2026: uma árvore do Tree Physics, já removido, saiu voando e o servidor parou de responder). Não ligue de volta.
 - **Barcos com física (dez/2026):** o script de minérios marcava com uma barreira todo chunk do Overworld, inclusive os plots do Sable (~20 milhões de blocos). Quando um barco se dividia (ex.: quebrar a vela), o Sable tentava mover a barreira para baixo do mundo e o barco sumia. Desde a 0.2.12 o script ignora chunks além de 10 milhões de blocos e remove as barreiras antigas dos plots quando carregam.
-- **Lag (dez/2026, spark):** com 4 jogadores o tick ficava em ~40 ms de mediana e caía para 10 TPS; 44% era atualização de mobs. Na host: `simulation-distance=6` (era 8) e `view-distance=10` (era 12). O script de minérios usa no máximo 4 ms por tick e pausa quando o servidor está atrasado. A inicialização usa `-Xms128M -Xmx15115M` sem flags de GC: para mudar, é preciso pedir à BlazeHosting em *Inicialização → Solicitar alteração*.
+- **Lag (dez/2026, spark):** com 4 jogadores o tick ficava em ~40 ms de mediana e caía para 10 TPS; 44% era atualização de mobs. Na host: `simulation-distance=6` (era 8) e `view-distance=10` (era 12). O script de minérios fica parado com qualquer jogador online. A inicialização usa `-Xms128M -Xmx15115M` sem flags de GC: para mudar, é preciso pedir à BlazeHosting em *Inicialização → Solicitar alteração*.
 - `max-tick-time=-1` no `server.properties`: com isso, quando o servidor trava, não sai crash report com o estado das threads. Para investigar um travamento, ponha `60000` temporariamente.
 
 
