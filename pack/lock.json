@@ -103,32 +103,6 @@
   "size": 8073221,
   "dep_of": null
  },
- "encumbered-player-weight": {
-  "title": "Encumbered (Player Weight)",
-  "version": "1.21.1-1.0.0",
-  "type": "release",
-  "client": "required",
-  "server": "required",
-  "file": "encumbered-1.21.1-1.0.0.jar",
-  "url": "https://cdn.modrinth.com/data/TgzFvqFZ/versions/i9FA4wYi/encumbered-1.21.1-1.0.0.jar",
-  "sha1": "5a1e780f7a1dece3cdf8064dabc6a4921a98a8a1",
-  "sha512": "6a86d3c0d6171e53387ab1b4f5cc6bafa72e759608b3fa6f1e593773699f84ad1f16b5a38603d5157f6e562e8a8b775d087634ab4fbcb6f4bc87782b818559f4",
-  "size": 37896,
-  "dep_of": null
- },
- "diet-appleseed-edition": {
-  "title": "Diet - AppleSeed Edition",
-  "version": "3.1.0-1.21.1",
-  "type": "release",
-  "client": "required",
-  "server": "required",
-  "file": "appleseed-3.1.0-1.21.1.jar",
-  "url": "https://cdn.modrinth.com/data/uwTJPjNt/versions/xzqM8zgH/appleseed-3.1.0-1.21.1.jar",
-  "sha1": "28dddb981bb554fc33fbb15a66aa197db1124ddd",
-  "sha512": "898612644d6de3e60cd127881a507e9aa05d50b532f68eac374cca6072e8a87b71d2f7455600edab3a0011172b9ce43ef85858bd878fcf8ef54c738133852299",
-  "size": 822093,
-  "dep_of": null
- },
  "tough-as-nails": {
   "title": "Tough As Nails",
   "version": "10.1.0.13",
@@ -140,19 +114,6 @@
   "sha1": "38046bbfcd35cb1eb2bd17d9a9c3428b9750a82a",
   "sha512": "ee6984b6b97f9a4ee03103ea3caaaeb373bbd39eca5e4bd268f62c21e3e365c3ff91a707ab0f15b3352d0052d44d78903fab20ae6d9d259a4b19f1eb49954659",
   "size": 429636,
-  "dep_of": null
- },
- "spoiled": {
-  "title": "Spoiled",
-  "version": "6.3.0",
-  "type": "beta",
-  "client": "required",
-  "server": "required",
-  "file": "Spoiled-neoforge-1.21.1-6.3.0.jar",
-  "url": "https://cdn.modrinth.com/data/FsHyEZFS/versions/ATkEvOWh/Spoiled-neoforge-1.21.1-6.3.0.jar",
-  "sha1": "7b076f5af4b9cbd33d3a1ad360de0c234157dfe0",
-  "sha512": "63195a82c7e595c108f8ea4b37a879135992b3eaaf24d9a0bb498c284d62abbd9aed45d55f899cf52d72105ac0e526fb47967278efe41f6825e9c444976eeee4",
-  "size": 105355,
   "dep_of": null
  },
  "corpse": {
@@ -519,19 +480,6 @@
   "size": 76369,
   "dep_of": "dependência"
  },
- "cloudworks-api": {
-  "title": "CloudWorks API",
-  "version": "1.0.5",
-  "type": "release",
-  "client": "required",
-  "server": "required",
-  "file": "CloudWorksAPI-1.0.5-1.21.1.jar",
-  "url": "https://cdn.modrinth.com/data/tcetgI0m/versions/yxbzWnNK/CloudWorksAPI-1.0.5-1.21.1.jar",
-  "sha1": "47478697acec4b18cd6507e516f217a934345dff",
-  "sha512": "7a4aaca423a184d46eed17e3608eb581d8228dedfc1d0b72d62c4268cbd0400a072103c230d78668563e531039548bd270682db05d02b8882d9dd7b7dfb6ae3a",
-  "size": 278422,
-  "dep_of": "dependência"
- },
  "glitchcore": {
   "title": "GlitchCore",
   "version": "2.1.0.2",
@@ -662,18 +610,43 @@
   "size": 1882482,
   "dep_of": "dependência"
  },
- "caeldun-mochila": {
-  "title": "Caeldun: mochila pela metade",
-  "version": "1.0.0",
+ "diagonal-fences": {
+  "title": "Diagonal Fences",
+  "version": "v21.1.1-1.21.1-NeoForge",
   "type": "release",
   "client": "required",
   "server": "required",
-  "file": "caeldun-mochila-1.0.0.jar",
-  "url": "https://raw.githubusercontent.com/aalps87/caeldun/main/mods-proprios/caeldun-mochila-1.0.0.jar",
-  "sha1": "f65e37ff80c2e832cfaf15bd9baa735fe5aea44b",
-  "sha512": "dd2330ada73718746769a8d2ed61fd15af5d32f4d5c59090adf870a574ce0f3e255fc3de3fabf52ee3635f4a72ee3fcddd7ad54b0c4db7624bee31836e20bed2",
-  "size": 4112,
-  "dep_of": null,
-  "proprio": true
+  "file": "DiagonalFences-v21.1.1-1.21.1-NeoForge.jar",
+  "url": "https://cdn.modrinth.com/data/IKARgflD/versions/bgR1e0O5/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar",
+  "sha1": "d77da342ec4fcdea694911cba068e310a0230621",
+  "sha512": "856e035193eb99264321e6d971881bad14baeb7196cb3ae75463457802dfb4d967eaec27a046e1290f074721fc1cd85d59adfd773a287b159a7baac1435c09d1",
+  "size": 171557,
+  "dep_of": null
+ },
+ "diagonal-walls": {
+  "title": "Diagonal Walls",
+  "version": "v21.1.2-1.21.1-NeoForge",
+  "type": "release",
+  "client": "required",
+  "server": "required",
+  "file": "DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar",
+  "url": "https://cdn.modrinth.com/data/FQgc8dib/versions/2k3GCxEt/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar",
+  "sha1": "f2aed3ac68f5cc5e41ccc9d493f2706b0df53296",
+  "sha512": "69495235948a9786b6c99eac06cf2a406f478b4425f08699b205da667a3a8a7f9cd3e7ac643199a01487d3a7319b275e014d2a81885008845d2ec798664620f0",
+  "size": 167853,
+  "dep_of": null
+ },
+ "puzzles-lib": {
+  "title": "Puzzles Lib",
+  "version": "21.1.66",
+  "type": "release",
+  "client": "optional",
+  "server": "optional",
+  "file": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+  "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+  "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07",
+  "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
+  "size": 1451120,
+  "dep_of": "dependência"
  }
 }

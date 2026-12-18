@@ -12,12 +12,9 @@ open-parties-and-claims-warfare
 # --- exército: soldados contratáveis (territórios dele desligados; OPAC manda nos claims)
 villager-recruits
 lightmans-currency
-# --- sobrevivência (peso, nutrição, sede, comida, morte, tochas)
-encumbered-player-weight
-sophisticated-backpacks  # o que vai dentro pesa a metade no Encumbered: mod nosso em mods-proprios/caeldun-mochila
-diet-appleseed-edition
+# --- sobrevivência (sede, morte, tochas)
+sophisticated-backpacks
 tough-as-nails
-spoiled
 corpse
 simple-burnout-torch
 # --- terreno (geração natural: continentes, ilhas, biomas, riachos)
@@ -31,6 +28,8 @@ farmers-delight
 naturalist
 in-control
 wescraft-desire-paths
+diagonal-fences  # cercas e muros na diagonal
+diagonal-walls
 gold-panning
 # --- cervejaria
 lets-do-brewery-farmcharm-compat

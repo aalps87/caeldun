@@ -12,7 +12,7 @@
 	]
 	chapter.14A03ABB575399D4.title: "Agricultura e estações"
 	chapter.2901D89C864CDFEB.chapter_subtitle: [
-		"Sede, peso, dieta, comida que estraga, tochas e morte."
+		"Sede, tochas e morte."
 	]
 	chapter.2901D89C864CDFEB.title: "Sobrevivência"
 	chapter.2960A29ECF70CC46.chapter_subtitle: [
@@ -290,19 +290,10 @@
 	quest.3AB984819DA42D81.quest_desc: [
 		"O &eFarmer's Delight&r traz panela, frigideira, tábua de corte e dezenas de pratos."
 		""
-		"Prato elaborado alimenta mais e conta para vários grupos da dieta ao mesmo tempo."
+		"Prato elaborado alimenta mais."
 	]
 	quest.3AB984819DA42D81.quest_subtitle: "Farmer's Delight"
 	quest.3AB984819DA42D81.title: "Cozinha"
-	quest.3B78B6489AFA0FBA.quest_desc: [
-		"A comida é dividida em grupos: &afrutas&r, &egrãos&r, &cproteínas&r, &2vegetais&r e &daçúcares&r."
-		""
-		"Comer de todos os grupos dá bônus. Comer sempre a mesma coisa faz os grupos caírem e tira esses bônus."
-		""
-		"O botão da dieta fica na tela do inventário. A dica do item (tooltip) mostra a que grupo ele pertence."
-	]
-	quest.3B78B6489AFA0FBA.quest_subtitle: "Diet: variar a comida dá bônus"
-	quest.3B78B6489AFA0FBA.title: "Dieta"
 	quest.3DD47245C1276932.quest_desc: [
 		"Quando você entra numa terra (ou entra no servidor), o &enome dela aparece no meio da tela&r, com o que ela produz."
 		""
@@ -379,15 +370,6 @@
 	]
 	quest.58A7D553568DA8DD.quest_subtitle: "Nada de fazenda no subsolo"
 	quest.58A7D553568DA8DD.title: "Céu aberto e mais devagar"
-	quest.5B88D02E04A81B36.quest_desc: [
-		"Tudo o que você carrega pesa. Quanto mais pesado, mais lento você anda."
-		""
-		"&eAcima de 50&r de peso você já sente. &cAcima de 100&r fica muito lento, não consegue correr direito e afunda na água."
-		""
-		"Para mover muita coisa, use &ecavalos, burros, mulas, carroças e navios&r, ou deixe o Create transportar para você."
-	]
-	quest.5B88D02E04A81B36.quest_subtitle: "Encumbered"
-	quest.5B88D02E04A81B36.title: "Peso"
 	quest.5C65073D061D2002.quest_desc: [
 		"&eBraeleaf&r seca na fornalha. Com papel vira um rolo, e o rolo se acende numa fogueira."
 	]
@@ -497,15 +479,4 @@
 	]
 	quest.7C306E81A214C828.quest_subtitle: "Fogo vem da Burning Isle"
 	quest.7C306E81A214C828.title: "Era da artilharia"
-	quest.7FAD36D671A4741E.quest_desc: [
-		"Comida &cestraga com o tempo&r e vira carne podre. A dica do item mostra quanto falta."
-		""
-		"Fora da despensa, a comida dura &c1 dia&r. Pilhas de idades diferentes não se juntam."
-		""
-		"Na despensa ela dura mais: &e2 dias&r num &earmário&r (Farmer's Delight) e &e4 dias&r num &ebarril&r."
-		""
-		"Plante, crie animais e mantenha a despensa cheia: estocar demais ainda estraga."
-	]
-	quest.7FAD36D671A4741E.quest_subtitle: "Spoiled"
-	quest.7FAD36D671A4741E.title: "Comida estraga"
 }

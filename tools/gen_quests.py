@@ -110,7 +110,7 @@ C.append(("bem_vindo", "Bem-vindo ao Caeldun", "minecraft:filled_map",
 ]))
 
 C.append(("sobrevivencia", "Sobrevivência", "minecraft:potion",
-          "Sede, peso, dieta, comida que estraga, tochas e morte.", [
+          "Sede, tochas e morte.", [
     ("sede", "Sede", "minecraft:potion", "Tough as Nails, só a sede", [
         "Além da fome, você tem uma barra de &bsede&r. Ela cai quando você se cansa (correr, pular, quebrar blocos).",
         "",
@@ -119,29 +119,6 @@ C.append(("sobrevivencia", "Sobrevivência", "minecraft:potion",
         "Dá para beber direto da fonte: &eagache e clique com a mão vazia na água&r. Cada gole mata pouca sede, então carregue garrafas de água para a viagem.",
         "",
         "A &7temperatura&r do Tough as Nails está &cdesligada&r: frio e calor não te machucam.",
-    ]),
-    ("peso", "Peso", "minecraft:chest", "Encumbered", [
-        "Tudo o que você carrega pesa. Quanto mais pesado, mais lento você anda.",
-        "",
-        "&eAcima de 50&r de peso você já sente. &cAcima de 100&r fica muito lento, não consegue correr direito e afunda na água.",
-        "",
-        "Para mover muita coisa, use &ecavalos, burros, mulas, carroças e navios&r, ou deixe o Create transportar para você.",
-    ]),
-    ("dieta", "Dieta", "minecraft:golden_carrot", "Diet: variar a comida dá bônus", [
-        "A comida é dividida em grupos: &afrutas&r, &egrãos&r, &cproteínas&r, &2vegetais&r e &daçúcares&r.",
-        "",
-        "Comer de todos os grupos dá bônus. Comer sempre a mesma coisa faz os grupos caírem e tira esses bônus.",
-        "",
-        "O botão da dieta fica na tela do inventário. A dica do item (tooltip) mostra a que grupo ele pertence.",
-    ]),
-    ("estraga", "Comida estraga", "minecraft:rotten_flesh", "Spoiled", [
-        "Comida &cestraga com o tempo&r e vira carne podre. A dica do item mostra quanto falta.",
-        "",
-        "Fora da despensa, a comida dura &c1 dia&r. Pilhas de idades diferentes não se juntam.",
-        "",
-        "Na despensa ela dura mais: &e2 dias&r num &earmário&r (Farmer's Delight) e &e4 dias&r num &ebarril&r.",
-        "",
-        "Plante, crie animais e mantenha a despensa cheia: estocar demais ainda estraga.",
     ]),
     ("tochas", "Tochas apagam", "minecraft:torch", "Simple Burnout Torch", [
         "&cA tocha comum apaga sozinha&r com o tempo e vira uma tocha apagada, sem luz.",
@@ -270,7 +247,7 @@ C.append(("agricultura", "Agricultura e estações", "minecraft:wheat",
     ("farmers_delight", "Cozinha", "farmersdelight:cooking_pot", "Farmer's Delight", [
         "O &eFarmer's Delight&r traz panela, frigideira, tábua de corte e dezenas de pratos.",
         "",
-        "Prato elaborado alimenta mais e conta para vários grupos da dieta ao mesmo tempo.",
+        "Prato elaborado alimenta mais.",
     ]),
     ("cervejaria", "Cervejaria", "minecraft:honey_bottle", "Brewery e Brewin' and Chewin'", [
         "Dá para fazer &ecerveja, cidra, hidromel&r e outras bebidas, além de queijos e petiscos.",
