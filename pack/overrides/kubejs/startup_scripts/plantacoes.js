@@ -59,7 +59,7 @@ NativeEvents.onEvent(CropGrowPre, event => { try {
   let id = String(state.getBlock().builtInRegistryHolder().key().location())
   let regra = REGRAS[id]
   if (!regra) {
-    if (!state.getTags().anyMatch(t => t.equals(BlockTags.CROPS))) return // kelp, bambu, cacto, frutinhas etc.: sem regra
+    if (!state.is(BlockTags.CROPS)) return // kelp, bambu, cacto, frutinhas etc.: sem regra
     regra = SO_BREADBASKET
   }
 

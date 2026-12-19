@@ -648,5 +648,31 @@
   "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
   "size": 1451120,
   "dep_of": "dependência"
+ },
+ "lithium": {
+  "title": "Lithium",
+  "version": "mc1.21.1-0.15.4-neoforge",
+  "type": "release",
+  "client": "optional",
+  "server": "optional",
+  "file": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+  "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+  "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
+  "sha512": "2735da2088b88a8bdcd4ad02a2b6fffbfd3925557cefd4fa54b5477dfb9e582ea7f521300c060f57dff1325dd21bff276b7333363ad3371ed6893e3de9eca9cd",
+  "size": 774220,
+  "dep_of": null
+ },
+ "c2me-neoforge": {
+  "title": "Concurrent Chunk Management Engine (NeoForge)",
+  "version": "0.4.0-alpha.0.124+1.21.1",
+  "type": "alpha",
+  "client": "optional",
+  "server": "required",
+  "file": "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+  "url": "https://cdn.modrinth.com/data/COlSi5iR/versions/VACgDPOc/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+  "sha1": "469497c209e77742a85020845a361851f14d99e2",
+  "sha512": "ad5675893a856663659b4d73285d154615e6c1924fef0f52513e3f07895ba474e3629778087aa8ec0edcfd802c21ee773f6483397bde858ff30a2b62887b208b",
+  "size": 3717706,
+  "dep_of": null
  }
 }

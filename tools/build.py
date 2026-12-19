@@ -117,7 +117,7 @@ PACK_VERSION = open(f"{ROOT}/pack/version.txt").read().strip() if os.path.exists
 NEOFORGE = open(f"{ROOT}/pack/neoforge-version.txt").read().split()[-1]
 OVR = f"{ROOT}/pack/overrides"
 ENV = {"required": "required", "optional": "optional", "unsupported": "unsupported", "unknown": "optional"}
-CLIENT_OPTIONAL = {"chunky"}  # só faz sentido no servidor
+CLIENT_OPTIONAL = {"chunky", "c2me-neoforge"}  # só faz sentido no servidor
 CLIENT_FORCE = {"lithostitched"}  # Modrinth diz "só servidor", mas queremos no cliente também
 if "--mrpack" in sys.argv:
     files = []

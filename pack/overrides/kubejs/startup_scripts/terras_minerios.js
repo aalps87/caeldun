@@ -10,7 +10,10 @@
 //  - Pedras listradas do Create (crimsite, asurine, ochrum, veridium) só ficam na terra delas.
 //  - Só roda de madrugada (ORE_HORA_INI até ORE_HORA_FIM, horário de Brasília) e com o servidor
 //    vazio. Com qualquer jogador online fica parado. Nesse horário varre o mapa inteiro, chunk por
-//    chunk (as regiões de ORE_REGIOES), a ~45 ms por tick. O ponto onde parou fica em
+//    chunk (as regiões de ORE_REGIOES), com até ORE_ORCAMENTO_MS por tick. A thread principal nunca
+//    espera: a leitura do disco e o carregamento vão em segundo plano (até ORE_PARALELO chunks) e o
+//    script só confere a cada tick se ficaram prontos. Em 19/12/2026 a versão que esperava a
+//    leitura (.join()) travou o servidor por 20 h. O ponto onde parou fica em
 //    kubejs/config/minerios_varredura.json, e a próxima madrugada continua dali. Quando chega ao fim,
 //    para de vez. Enquanto a varredura não termina, quem jogar num chunk ainda não visitado vê os
 //    minérios originais.
@@ -26,6 +29,7 @@ const OreRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
 const OreBlockPos = Java.loadClass('net.minecraft.core.BlockPos')
 const OreIdMap = Java.loadClass('java.util.IdentityHashMap')
 const OreChunkPos = Java.loadClass('net.minecraft.world.level.ChunkPos')
+const OreTicket = Java.loadClass('net.minecraft.server.level.TicketType')
 
 const ORE_ILHAS = [
   [623, -1876, 'spider'], [-4197, 2535, 'outer'], [1598, 3470, 'bread'],
@@ -85,7 +89,9 @@ const ORE_TIPICO = {
 }
 const ORE_CONVERTE = 0.35
 
-const ORE_ORCAMENTO_MS = 45 // por tick, só de madrugada e sem ninguém (o tick tem 50 ms)
+const ORE_ORCAMENTO_MS = 35 // por tick, só de madrugada e sem ninguém (o tick tem 50 ms)
+const ORE_PARALELO = 16    // chunks lendo/carregando ao mesmo tempo
+const ORE_TIMEOUT_MS = 120000 // chunk que não carrega nesse tempo é largado (volta na próxima varredura)
 const ORE_HORA_INI = 1      // 01:00 de Brasília (a guerra acaba 00:30)
 const ORE_HORA_FIM = 7      // até 06:59
 const ORE_LIMITE_CHUNK = 625000 // 10 milhões de blocos: muito além do mapa, antes dos plots do Sable
@@ -231,13 +237,15 @@ function oreAvancar(level, job, limite) {
 }
 
 const MineriosErros = { n: 0 } // erro num handler não pode derrubar o servidor
-const oreAtual = { job: null }
+const oreAtual = { job: null, item: null }
 const oreLimpar = [] // chunks de plot do Sable que podem ter a barreira antiga
 
 // cursor da varredura, em chunks, linha por linha (z) dentro do retângulo das regiões
 const ORE_CX0 = ORE_REGIOES.x0 * 32, ORE_CX1 = ORE_REGIOES.x1 * 32 + 31
 const ORE_CZ0 = ORE_REGIOES.z0 * 32, ORE_CZ1 = ORE_REGIOES.z1 * 32 + 31
-const oreVarre = { lido: false, cx: ORE_CX0, cz: ORE_CZ0, fim: false, salvo: 0, sem: 0 }
+const oreVarre = { lido: false, cx: ORE_CX0, cz: ORE_CZ0, acabou: false, fim: false, salvo: 0, sem: 0, largados: 0 }
+// chunks em andamento, na ordem do cursor: { cx, cz, fase: 'ler' | 'carregar' | 'pronto', fut, ticket, t0 }
+const oreLista = []
 
 function oreLerProgresso() {
   oreVarre.lido = true
@@ -251,17 +259,32 @@ function oreLerProgresso() {
 function oreSalvarProgresso() {
   oreVarre.salvo = Date.now()
   if (typeof JsonIO == 'undefined') return
-  let j = oreAtual.job // chunk pela metade: salva ele, para refazer se o servidor reiniciar
-  JsonIO.write(ORE_PROGRESSO, { cx: j ? j.cx : oreVarre.cx, cz: j ? j.cz : oreVarre.cz, fim: oreVarre.fim,
+  let i = oreLista[0] // o mais antigo ainda não terminado: recomeça dele se o servidor reiniciar
+  JsonIO.write(ORE_PROGRESSO, { cx: i ? i.cx : oreVarre.cx, cz: i ? i.cz : oreVarre.cz, fim: oreVarre.fim,
     feitos: oreEstado.feitos, pulados: oreEstado.pulados, mudados: oreEstado.mudados })
 }
 function oreProximo() {
   if (++oreVarre.cx > ORE_CX1) { oreVarre.cx = ORE_CX0; oreVarre.cz++ }
-  if (oreVarre.cz > ORE_CZ1) oreVarre.fim = true
+  if (oreVarre.cz > ORE_CZ1) oreVarre.acabou = true
 }
 function oreMadrugada() {
   let h = (new Date().getUTCHours() + 21) % 24 // Brasília = UTC-3, sem horário de verão
   return h >= ORE_HORA_INI && h < ORE_HORA_FIM
+}
+function oreSoltar(fonte, item) {
+  if (item.ticket) fonte.removeRegionTicket(OreTicket.FORCED, new OreChunkPos(item.cx, item.cz), 0, new OreChunkPos(item.cx, item.cz))
+  item.ticket = false
+  let k = oreLista.indexOf(item)
+  if (k >= 0) oreLista.splice(k, 1)
+}
+// Para tudo (entrou alguém ou acabou a madrugada): solta os chunks e volta o cursor para o mais
+// antigo não terminado, para nada ficar pulado.
+function orePausar(fonte) {
+  if (oreLista.length == 0 && oreAtual.job == null) return
+  if (oreLista.length > 0) { oreVarre.cx = oreLista[0].cx; oreVarre.cz = oreLista[0].cz; oreVarre.acabou = false }
+  while (oreLista.length > 0) oreSoltar(fonte, oreLista[0])
+  oreAtual.job = null; oreAtual.item = null
+  oreSalvarProgresso()
 }
 
 NativeEvents.onEvent(OreChunkLoad, event => { try {
@@ -288,12 +311,42 @@ function oreLimparPlots(level) {
   }
 }
 
+// Põe chunks novos na fila e avança leitura/carregamento sem esperar nada.
+function oreAndar(level, fonte, agora) {
+  while (oreLista.length < ORE_PARALELO && !oreVarre.acabou) {
+    let item = { cx: oreVarre.cx, cz: oreVarre.cz, fase: 'ler', fut: null, ticket: false, t0: agora }
+    oreProximo()
+    if (fonte.getChunkNow(item.cx, item.cz) != null) item.fase = 'pronto'
+    else item.fut = fonte.chunkMap.read(new OreChunkPos(item.cx, item.cz)) // só pede; quem lê é a thread de IO
+    oreLista.push(item)
+  }
+  for (let i = oreLista.length - 1; i >= 0; i--) {
+    let item = oreLista[i]
+    if (item.fase == 'ler') {
+      if (!item.fut.isDone()) continue
+      let existe = false
+      try { existe = item.fut.getNow(null).isPresent() } catch (e) { existe = false }
+      if (!existe) { oreVarre.sem++; oreSoltar(fonte, item); continue } // getChunk aqui geraria terreno novo
+      let pos = new OreChunkPos(item.cx, item.cz)
+      fonte.addRegionTicket(OreTicket.FORCED, pos, 0, pos) // carrega em segundo plano até status FULL
+      item.ticket = true; item.fase = 'carregar'; item.t0 = agora
+    } else if (item.fase == 'carregar') {
+      if (fonte.getChunkNow(item.cx, item.cz) != null) item.fase = 'pronto'
+      else if (agora - item.t0 > ORE_TIMEOUT_MS) {
+        oreVarre.largados++
+        console.warn('[minerios] chunk ' + item.cx + ',' + item.cz + ' não carregou em ' + ORE_TIMEOUT_MS / 1000 + ' s; largado')
+        oreSoltar(fonte, item)
+      }
+    }
+  }
+}
+
 NativeEvents.onEvent(OreServerTick, event => { try {
   let server = event.getServer()
   if (oreLimpar.length > 0) oreLimparPlots(server.overworld())
   if (oreVarre.fim) return
   if (server.getPlayerCount() > 0 || !oreMadrugada()) {
-    if (oreEstado.sujo) { oreSalvarProgresso(); oreEstado.sujo = false }
+    if (oreLista.length > 0 || oreAtual.job != null) orePausar(server.overworld().getChunkSource())
     return
   }
   if (!oreVarre.lido) { oreLerProgresso(); if (oreVarre.fim) return }
@@ -302,19 +355,16 @@ NativeEvents.onEvent(OreServerTick, event => { try {
   let fonte = level.getChunkSource()
   let inicio = Date.now()
   let limite = inicio + ORE_ORCAMENTO_MS
-  while (Date.now() < limite && !oreVarre.fim) {
+  oreAndar(level, fonte, inicio)
+  while (Date.now() < limite) {
     if (oreAtual.job == null) {
-      let cx = oreVarre.cx, cz = oreVarre.cz
-      oreProximo()
-      // só chunks que existem no disco: getChunk num chunk inexistente geraria terreno novo
-      if (fonte.getChunkNow(cx, cz) == null && !fonte.chunkMap.read(new OreChunkPos(cx, cz)).join().isPresent()) {
-        oreVarre.sem++
-        continue
-      }
-      oreAtual.job = oreIniciar(level, level.getChunk(cx, cz))
-      if (oreAtual.job == null) { oreEstado.pulados++; continue }
-    } else {
-      level.getChunk(oreAtual.job.cx, oreAtual.job.cz) // recarrega se descarregou entre ticks
+      let item = null
+      for (let i = 0; i < oreLista.length; i++) if (oreLista[i].fase == 'pronto') { item = oreLista[i]; break }
+      if (item == null) break
+      let chunk = fonte.getChunkNow(item.cx, item.cz)
+      let job = chunk == null ? null : oreIniciar(level, chunk)
+      if (job == null) { if (chunk != null) oreEstado.pulados++; oreSoltar(fonte, item); continue }
+      oreAtual.job = job; oreAtual.item = item
     }
     let r
     try {
@@ -325,9 +375,10 @@ NativeEvents.onEvent(OreServerTick, event => { try {
     }
     if (r === false) break
     if (r === true) { oreEstado.feitos++; oreEstado.mudados += oreAtual.job.n }
-    oreAtual.job = null
+    oreSoltar(fonte, oreAtual.item)
+    oreAtual.job = null; oreAtual.item = null
   }
-  oreEstado.sujo = true
+  if (oreVarre.acabou && oreLista.length == 0 && oreAtual.job == null) oreVarre.fim = true
   oreEstado.ms += Date.now() - inicio
   let agora = Date.now()
   if (oreVarre.fim || agora - oreVarre.salvo > 30000) oreSalvarProgresso()
@@ -336,7 +387,7 @@ NativeEvents.onEvent(OreServerTick, event => { try {
     let total = (ORE_CX1 - ORE_CX0 + 1) * (ORE_CZ1 - ORE_CZ0 + 1)
     let pos = (oreVarre.cz - ORE_CZ0) * (ORE_CX1 - ORE_CX0 + 1) + (oreVarre.cx - ORE_CX0)
     console.info('[minerios] varredura ' + (oreVarre.fim ? 'COMPLETA' : (100 * pos / total).toFixed(1) + '%')
-      + ' (chunk ' + oreVarre.cx + ',' + oreVarre.cz + '), feitos: ' + oreEstado.feitos + ' (+' + oreEstado.pulados
-      + ' já feitos, ' + oreVarre.sem + ' fora do disco), blocos trocados: ' + oreEstado.mudados)
+      + ' (chunk ' + oreVarre.cx + ',' + oreVarre.cz + ', ' + oreLista.length + ' em andamento), feitos: ' + oreEstado.feitos
+      + ' (+' + oreEstado.pulados + ' já feitos, ' + oreVarre.sem + ' fora do disco, ' + oreVarre.largados + ' largados), blocos trocados: ' + oreEstado.mudados)
   }
 } catch (e) { if (MineriosErros.n++ < 20) console.error('[minerios] erro: ' + e) } })

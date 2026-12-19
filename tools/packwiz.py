@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = f"{ROOT}/build/packwiz"
 MC = "1.21.1"
 # iguais ao build.py
-CLIENT_OPTIONAL = {"chunky"}       # só faz sentido no servidor
+CLIENT_OPTIONAL = {"chunky", "c2me-neoforge"}       # só faz sentido no servidor
 CLIENT_FORCE = {"lithostitched"}   # Modrinth diz "só servidor", mas queremos no cliente também
 
 

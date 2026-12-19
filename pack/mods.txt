@@ -45,6 +45,8 @@ emi
 packed-packs  # pastas de textura (Caeldun - Excalibur / Ashen), veja pack/resourcepacks.json
 jade
 # --- desempenho
+lithium
+c2me-neoforge  # chunks em várias threads; alpha, só no servidor (CLIENT_OPTIONAL em tools/packwiz.py e build.py)
 spark
 modernfix
 ferrite-core
