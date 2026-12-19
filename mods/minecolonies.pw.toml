@@ -1,0 +1,12 @@
+name = "minecolonies"
+filename = "minecolonies-1.1.1445-1.21.1-snapshot.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10125/844/minecolonies-1.1.1445-1.21.1-snapshot.jar"
+hash-format = "sha512"
+hash = "dfea6d6c75cf248f4113c55604897d7ceed733d19a0b1ba4ec36eb1c19a1b54e99be9948c639fd5b60169b0a18c729d0bfd50bf8adb087778c881d232d50fe50"
+
+[update.curseforge]
+project-id = 245506
+file-id = 10125844

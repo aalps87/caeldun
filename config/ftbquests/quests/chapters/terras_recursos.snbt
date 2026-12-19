@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "terras_recursos"
+	group: ""
+	icon: {
+		id: "minecraft:iron_pickaxe"
+		count: 1
+	}
+	id: "662DFB3DD1DBC904"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "246128F7C7D35A73"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:raw_iron"
+				count: 1
+			}
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1769B6A0396D7D74"
+					type: "ftbquests:checkmark"
+				}
+			]
+		}
+		{
+			id: "139EA96CC452FDD3"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:quartz"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1BAB48AB43CD2B54"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"246128F7C7D35A73"
+			]
+		}
+		{
+			id: "570050EFBA263E59"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "minecraft:iron_ingot"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6759FC215FC05464"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"139EA96CC452FDD3"
+			]
+		}
+		{
+			id: "55DE65D34779D747"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				id: "minecraft:copper_ingot"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "311A15FF56816BC3"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"570050EFBA263E59"
+			]
+		}
+		{
+			id: "5D9F93C2C4C41F9E"
+			x: 0.0d
+			y: 6.0d
+			icon: {
+				id: "create:raw_zinc"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "12D4FDC5342F0DA6"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"55DE65D34779D747"
+			]
+		}
+		{
+			id: "0B87237707485F1F"
+			x: 2.0d
+			y: 7.5d
+			icon: {
+				id: "minecraft:diamond"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "207F344764E74649"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"5D9F93C2C4C41F9E"
+			]
+		}
+		{
+			id: "559C8DC97A35FC2A"
+			x: 0.0d
+			y: 9.0d
+			icon: {
+				id: "minecraft:blaze_rod"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "64A135FAD0E81047"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"0B87237707485F1F"
+			]
+		}
+		{
+			id: "24200C82F489368C"
+			x: 2.0d
+			y: 10.5d
+			icon: {
+				id: "minecraft:white_wool"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "18189FC1CB5D30F4"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"559C8DC97A35FC2A"
+			]
+		}
+		{
+			id: "426032D9BD6CD489"
+			x: 0.0d
+			y: 12.0d
+			icon: {
+				id: "minecraft:bowl"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7A00A9044BE991C5"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"24200C82F489368C"
+			]
+		}
+	]
+	images: [ ]
+}

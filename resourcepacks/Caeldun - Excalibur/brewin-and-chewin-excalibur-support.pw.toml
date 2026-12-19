@@ -1,0 +1,8 @@
+name = "brewin-and-chewin-excalibur-support"
+filename = "BrewinAndChewin-Excalibur_Support_1.21_v1.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/J4JZ8Vsr/versions/r4CA6YOh/BrewinAndChewin-Excalibur_Support_1.21_v1.1.zip"
+hash-format = "sha512"
+hash = "0f044b338c5f3a6df087785c8ef86073e19523513af61d2742ea0efda0c108431acdd9060e7fbbb0d2ef6ee6606b960940ff864b1f2faffb24363d2177ca85dd"

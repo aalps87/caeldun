@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:grapes",
+          "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:red_grapes",
+          "weight": 25
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:white_grapes",
+          "weight": 25
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:grapevine_cutting",
+          "weight": 10
+        }
+      ]
+    }
+  ]
+}

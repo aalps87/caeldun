@@ -1,0 +1,113 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: ""
+	icon: {
+		id: "create:cogwheel"
+		count: 1
+	}
+	id: "06ACB54122D40FE4"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "30DB399EE3C44CF4"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "create:goggles"
+				count: 1
+			}
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "452BBF6BD7CEC21E"
+					type: "ftbquests:checkmark"
+				}
+			]
+		}
+		{
+			id: "62A73EA4BAB5DB7F"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				id: "create:water_wheel"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "192CE821868C6C88"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"30DB399EE3C44CF4"
+			]
+		}
+		{
+			id: "1CD740A926134B2B"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "create:andesite_alloy"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "669717363B6D0816"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"62A73EA4BAB5DB7F"
+			]
+		}
+		{
+			id: "5E83DAB7DBBE78D7"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				id: "create:crushed_raw_iron"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "26B428E9794061A9"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"1CD740A926134B2B"
+			]
+		}
+		{
+			id: "691F5910EC22F671"
+			x: 0.0d
+			y: 6.0d
+			icon: {
+				id: "minecraft:oak_boat"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5EAB0FB464F7D203"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"5E83DAB7DBBE78D7"
+			]
+		}
+	]
+	images: [ ]
+}

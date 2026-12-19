@@ -1,0 +1,8 @@
+name = "emi-ashen-compatibility"
+filename = "EMI_Addon.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8DXgxYaX/versions/wm2rjPNb/EMI_Addon.zip"
+hash-format = "sha512"
+hash = "ff47cf92dfe6499091f104c364a7c61325da64ebf87d51da77f27897249c8f2b633838047c7e4ad3861fd48fe31d62cd9111e22da3597fd095ec527cae85df9c"

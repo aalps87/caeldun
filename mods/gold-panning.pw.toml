@@ -1,0 +1,12 @@
+name = "Gold Panning"
+filename = "gold_panning-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uL2f0xBC/versions/GD3chNjK/gold_panning-2.0.0.jar"
+hash-format = "sha512"
+hash = "e0225907421dd3b16355a4d46c3bf0d9bc6410773c536b40a201fdb9cce868be9c7a3d40962d09fe74c74b6a5be2f8de4981701ad026df40c65441840938ff24"
+
+[update.modrinth]
+mod-id = "uL2f0xBC"
+version = "GD3chNjK"

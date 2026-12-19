@@ -1,0 +1,53 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "economia"
+	group: ""
+	icon: {
+		id: "lightmanscurrency:coin_gold"
+		count: 1
+	}
+	id: "4A5953A9B87B1B0B"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2EE3D7C6F32B4DFF"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "lightmanscurrency:coin_gold"
+				count: 1
+			}
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "30CA12D537CD2E01"
+					type: "ftbquests:checkmark"
+				}
+			]
+		}
+		{
+			id: "7180B03699B39AF0"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				id: "lightmanscurrency:display_case"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "41297746EFBBAB4D"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"2EE3D7C6F32B4DFF"
+			]
+		}
+	]
+	images: [ ]
+}

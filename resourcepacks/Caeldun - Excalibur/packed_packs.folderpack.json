@@ -1,0 +1,12 @@
+{
+ "module": true,
+ "packIds": [
+  "file/Caeldun - Excalibur/Excalibur_Create Addon_Forge_v2.1.zip",
+  "file/Caeldun - Excalibur/FarnersDelightExcaliburSupport_1.21.1.zip",
+  "file/Caeldun - Excalibur/BrewinAndChewin-Excalibur_Support_1.21_v1.1.zip",
+  "file/Caeldun - Excalibur/Excalibur Serene Seasons.zip",
+  "file/Caeldun - Excalibur/EFA_1.10.4 Hotfix 3.zip",
+  "file/Caeldun - Excalibur/FreshAnimations_v1.11.2_1.20+.zip",
+  "file/Caeldun - Excalibur/Excalibur_V26.3_01.zip"
+ ]
+}

@@ -1,0 +1,5 @@
+{
+  "_comentario": "voo_liberado: troque para true na data combinada e rode /reload no servidor.",
+  "voo_liberado": false,
+  "data_prevista_voo": "AAAA-MM-DD"
+}

@@ -1,0 +1,8 @@
+name = "ashen-corpse-compat"
+filename = "Ashen - Corpse Compat.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/cWCofxRA/versions/X0C6ShyT/Ashen%20-%20Corpse%20Compat.zip"
+hash-format = "sha512"
+hash = "5bd77c1f805f419914be2c5bf47bd66ebd6866978f2d561273613de439b135f48dfad6a783cfea8f523038cb73eb6cfdc53c74b5cf26a4dcbaf53875786bb623"

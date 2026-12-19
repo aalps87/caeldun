@@ -1,0 +1,113 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bem_vindo"
+	group: ""
+	icon: {
+		id: "minecraft:filled_map"
+		count: 1
+	}
+	id: "5A108F8B700E95BC"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2DCC26E8708A8D2C"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:filled_map"
+				count: 1
+			}
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "55CDAC29C2ED5B69"
+					type: "ftbquests:checkmark"
+				}
+			]
+		}
+		{
+			id: "4B74D3970725B842"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:compass"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6E6EC4A07AC363C6"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"2DCC26E8708A8D2C"
+			]
+		}
+		{
+			id: "3DD47245C1276932"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "minecraft:spyglass"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "18481CFB4FC539AF"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"4B74D3970725B842"
+			]
+		}
+		{
+			id: "0F66E71E753671C5"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				id: "minecraft:barrier"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "64FECC3D2B98E48D"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"3DD47245C1276932"
+			]
+		}
+		{
+			id: "17CB17B08D91007E"
+			x: 0.0d
+			y: 6.0d
+			icon: {
+				id: "minecraft:book"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "64E15D9663E25AAA"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"0F66E71E753671C5"
+			]
+		}
+	]
+	images: [ ]
+}

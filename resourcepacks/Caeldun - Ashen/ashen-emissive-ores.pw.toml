@@ -1,0 +1,8 @@
+name = "ashen-emissive-ores"
+filename = "Ashen_Emissive_Ores.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UfUPgvmI/versions/hr44Uvck/Ashen_Emissive_Ores.zip"
+hash-format = "sha512"
+hash = "6f7a69f992c1fb02641fc0beada4fbbcf37d5b9af2428c275aedd9ec9eab20b1a738085e5557832596c5430f336c9de9b6aafa62c0860000a46882243cbe2a9e"

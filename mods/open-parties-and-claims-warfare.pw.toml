@@ -1,0 +1,12 @@
+name = "Open Parties and Claims: Warfare"
+filename = "opac-warfare-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kOE5HGwC/versions/2gZyS2qd/opac-warfare-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "4043b7d83f9ccac2b829b60cd54485e66a3afba4c3e23569c36ddedd2b3ffe78396706f31d58263cb9e7d6f02cb352a6bfe34c6f6ec1ff2d2f7612d6a564e1d2"
+
+[update.modrinth]
+mod-id = "kOE5HGwC"
+version = "2gZyS2qd"

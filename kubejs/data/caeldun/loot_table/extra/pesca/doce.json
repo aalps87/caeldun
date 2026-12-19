@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:raw_trout",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:raw_perch",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "caeldun:raw_pike",
+          "weight": 15
+        }
+      ]
+    }
+  ]
+}

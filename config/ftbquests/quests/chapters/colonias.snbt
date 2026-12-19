@@ -1,0 +1,73 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "colonias"
+	group: ""
+	icon: {
+		id: "minecolonies:blockhuttownhall"
+		count: 1
+	}
+	id: "75F4AA83B57AC1D2"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7AAC2107F6A461DD"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecolonies:supplycampdeployer"
+				count: 1
+			}
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5A8828058B562F49"
+					type: "ftbquests:checkmark"
+				}
+			]
+		}
+		{
+			id: "234ED970DFEC93F4"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				id: "minecolonies:blockhutbuilder"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2B306D17172E6584"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"7AAC2107F6A461DD"
+			]
+		}
+		{
+			id: "60CFFFA84F06A7C0"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "minecolonies:blockhutlumberjack"
+				count: 1
+			}
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "564919ABC97CCD8B"
+					type: "ftbquests:checkmark"
+				}
+			]
+			dependencies: [
+				"234ED970DFEC93F4"
+			]
+		}
+	]
+	images: [ ]
+}
